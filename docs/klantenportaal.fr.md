@@ -10,7 +10,8 @@ d'ADM-Concept, vos tickets (questions et signalements à ADM-Concept) et les not
 ## Ouvrir le portail
 
 Dans le menu, en bas à gauche, cliquez sur **Portail client**. Le portail s'ouvre dans un **nouvel onglet** ; CleanOps reste
-ouvert dans l'onglet où vous étiez. Vous ne devez pas vous reconnecter : CleanOps transmet votre connexion.
+ouvert dans l'onglet où vous étiez. Vous ne devez pas vous reconnecter : CleanOps transmet votre connexion. Le portail s'ouvre
+dans la langue de votre écran, et les e-mails du portail suivent cette langue.
 
 Le portail fait partie d'ADM One, la plateforme d'ADM-Concept. Ce que vous y voyez et pouvez faire, ADM-Concept le décide.
 

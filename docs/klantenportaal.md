@@ -10,7 +10,8 @@ ADM-Concept, uw tickets (vragen en meldingen aan ADM-Concept) en de release note
 ## Het portaal openen
 
 Klik links onderaan in het menu op **Klantenportaal**. Het portaal opent in een **nieuw tabblad**; CleanOps blijft open in het
-tabblad waar u was. U hoeft niet opnieuw aan te melden: CleanOps geeft uw aanmelding mee.
+tabblad waar u was. U hoeft niet opnieuw aan te melden: CleanOps geeft uw aanmelding mee. Het portaal opent in de taal van uw
+scherm, en de mails van het portaal volgen die taal.
 
 Het portaal hoort bij ADM One, het platform van ADM-Concept. Wat u daar ziet en mag, beslist ADM-Concept.
 
