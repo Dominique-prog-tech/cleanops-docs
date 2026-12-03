@@ -26,9 +26,10 @@ het materiaal, de tijd, de lijnen onder *Materiaal en uren*, het bedrag en de be
 Een bedrag dat de medewerker wel typte maar nog niet bewaarde, gaat eerst mee: de klant tekent voor wat hij op het
 scherm zag.
 
-Onder **Tekst op de factuur** staat de tekst die op de factuur komt (vanaf app-versie 1.4.9). De medewerker past ze aan, en
-met **Tekst invoegen** zet hij er een standaardtekst achter. Die teksten maakt het kantoor aan onder
-[Factuurteksten](../beheer/factuurteksten.md), in de taal van de klant. Een gewijzigde tekst gaat mee bij het tekenen.
+Onder **Tekst voor op de factuur** staat de tekst die op de factuur komt, zodat de klant ook die nakijkt. Hier wijzigt
+niemand hem: de medewerker vult hem vooraf in op de werkorder (zie
+[Tekst voor op de factuur](werkorder.md#tekst-voor-op-de-factuur), vanaf app-versie 1.4.13). Staat er geen tekst, dan
+staat de titel er ook niet. In app-versie 1.4.9 tot 1.4.12 paste de medewerker de tekst nog hier aan.
 
 ### 2. Tekenen
 
@@ -101,6 +102,11 @@ Ja, zolang de werkorder niet gefactureerd is. Open de werkorder in de app en tik
 Laat het kantoor de handtekening intrekken op de werkorder (zie
 [Getekend door de klant](../werkorders.md#getekend-door-de-klant)). Daarna kan het kantoor de werkorder verbeteren, en
 kan de klant opnieuw tekenen.
+
+**De klant wil bij het nakijken een andere tekst op de factuur.**
+Sluit het nakijken met het kruisje bovenaan, pas de tekst aan onder **Tekst voor op de factuur** op de werkorder en laat
+de klant opnieuw nakijken. Na het tekenen wijzigt enkel het kantoor de tekst nog, in de **Factuuropmerking** van de
+werkorder.
 
 **Waar vind ik de getekende bon op kantoor?**
 Op de werkorder, met **Getekende bon (pdf)** in de kaart Getekend door de klant, en bij de bijlagen. In

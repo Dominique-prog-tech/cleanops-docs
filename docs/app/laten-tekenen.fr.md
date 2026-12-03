@@ -22,9 +22,11 @@ L'application montre le client, l'adresse et le numéro de l'ordre de travail, p
 demandé, la remarque, le matériel, le temps, les lignes sous *Matériel et heures*, le montant et le mode de paiement. Le client vérifie ce qui a été fait. Le
 collaborateur appuie sur **D'accord, signer**.
 
-Sous **Texte sur la facture** figure le texte qui viendra sur la facture (à partir de la version 1.4.9 de l'application). Le
-collaborateur l'adapte, et **Insérer un texte** y ajoute un texte standard. Le bureau crée ces textes sous
-[Textes de facture](../beheer/factuurteksten.fr.md), dans la langue du client. Un texte modifié part avec la signature.
+Sous **Texte pour la facture** figure le texte qui viendra sur la facture, pour que le client le vérifie aussi. Personne
+ne le modifie ici : le collaborateur le remplit à l'avance sur l'ordre de travail (voir
+[Texte pour la facture](werkorder.fr.md#texte-pour-la-facture), à partir de la version 1.4.13 de l'application). S'il n'y
+a pas de texte, le titre n'apparaît pas non plus. Dans les versions 1.4.9 à 1.4.12, le collaborateur adaptait encore le
+texte ici.
 
 ![L'écran Signature du client à la vérification : Résidence Les Tilleuls avec l'adresse et l'ordre de travail 900144, la Mission, le Temps, le Montant de 98,50 et le Mode de paiement Payconiq, et en bas D'accord, signer](../images/app-nakijken-fr.png "Vérifier"){ width="560" }
 
@@ -104,6 +106,11 @@ client**.
 Demandez au bureau de retirer la signature sur l'ordre de travail (voir
 [Signé par le client](../werkorders.fr.md#signe-par-le-client)). Le bureau peut ensuite corriger l'ordre, et le client
 peut signer à nouveau.
+
+**À la vérification, le client veut un autre texte sur la facture.**
+Fermez la vérification avec la croix en haut, adaptez le texte sous **Texte pour la facture** sur l'ordre de travail et
+faites vérifier le client à nouveau. Après la signature, seul le bureau modifie encore le texte, dans le **Commentaire
+facture** de l'ordre de travail.
 
 **Où trouver le bon signé au bureau ?**
 Sur l'ordre de travail, avec **Bon signé (PDF)** dans la carte Signé par le client, et parmi les pièces jointes. Dans la

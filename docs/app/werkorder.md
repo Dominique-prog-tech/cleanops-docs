@@ -1,10 +1,10 @@
 ---
-description: "De werkorder in de mobiele app van CleanOps: de teller, notities, foto's en de betaling ter plaatse."
+description: "De werkorder in de mobiele app van CleanOps: de teller, de tekst voor op de factuur, notities, foto's en de betaling ter plaatse."
 ---
 
 # De werkorder
 
-Op de werkorder registreert de medewerker zijn tijd, noteert hij wat het kantoor moet weten, neemt hij foto's en noteert
+Op de werkorder registreert de medewerker zijn tijd, vult hij de tekst voor op de factuur in, noteert hij wat het kantoor moet weten, neemt hij foto's en noteert
 hij een betaling ter plaatse. Hoe hij de werkorder opent, leest u in [De planning](planning.md).
 
 ## De teller
@@ -22,11 +22,25 @@ Er loopt hoogstens één teller tegelijk. Start de medewerker een teller op een 
 Vergat hij te starten of te stoppen, dan geeft hij met **Tijd toevoegen** of **Tijd rechtzetten** de tijd met de hand
 in. Op kantoor ziet u alles op het tabblad [Tijd](../werkorders.md#tijd) van de werkorder.
 
+## Tekst voor op de factuur
+
+Vanaf versie 1.4.13. Onder **Tekst voor op de factuur** staat de tekst die op de factuur komt. De klant leest hem bij het
+[aftekenen](laten-tekenen.md). De medewerker tikt op **Invullen**, of op **Wijzigen** als er al een tekst staat, typt de
+tekst (hoogstens 2000 tekens) en tikt op **Bewaren**. Met **Tekst invoegen** zet hij er een standaardtekst achter. Die
+teksten maakt het kantoor aan onder [Factuurteksten](../beheer/factuurteksten.md), in de taal van de klant; daarna past
+hij de tekst vrij aan.
+
+Op kantoor is dit de **Factuuropmerking** van de werkorder. Zonder bereik onthoudt de app de tekst en verstuurt hij hem
+zodra er weer verbinding is; tot dan kan de klant nog niet tekenen, zodat hij tekent voor de tekst die echt op de factuur
+komt. Heeft de klant getekend, dan wijzigt de medewerker de tekst niet meer. Het kantoor kan dat nog, tot de werkorder
+gefactureerd is.
+
 ## Notities
 
-Onder **Notities** schrijft de medewerker op wat het kantoor of een collega moet weten: "deksel zat vast, koevoet
-meenemen". Hij tikt op **Notitie toevoegen**, typt zijn tekst (hoogstens 2000 tekens) en tikt op **Bewaren**. Elke
-notitie staat er met de naam van wie ze schreef en het moment. Een notitie van het kantoor staat er met **Kantoor**.
+Onder **Notities voor intern gebruik** (tot versie 1.4.12: **Notities**) schrijft de medewerker op wat het kantoor of een
+collega moet weten: "deksel zat vast, koevoet meenemen". Hij tikt op **Notitie toevoegen**, typt zijn tekst (hoogstens
+2000 tekens) en tikt op **Bewaren**. Elke notitie staat er met de naam van wie ze schreef en het moment. Een notitie van
+het kantoor staat er met **Kantoor**. Notities komen nooit bij de klant: niet op de leveringsbon en niet op de factuur.
 
 Op kantoor ziet u ze op het tabblad [Notities](../werkorders.md#notities) van de werkorder, met **door** en de naam van
 de medewerker.

@@ -1,10 +1,10 @@
 ---
-description: "L'ordre de travail dans l'application mobile CleanOps : le chrono, les notes, les photos et le paiement sur place."
+description: "L'ordre de travail dans l'application mobile CleanOps : le chrono, le texte pour la facture, les notes, les photos et le paiement sur place."
 ---
 
 # L'ordre de travail
 
-Sur l'ordre de travail, le collaborateur enregistre son temps, note ce que le bureau doit savoir, prend des photos et
+Sur l'ordre de travail, le collaborateur enregistre son temps, remplit le texte pour la facture, note ce que le bureau doit savoir, prend des photos et
 note un paiement sur place. Comment il ouvre l'ordre de travail est décrit dans [Le planning](planning.fr.md).
 
 ## Le chrono
@@ -22,11 +22,25 @@ Un seul chrono tourne à la fois. Si le collaborateur démarre un chrono sur un 
 s'arrête. S'il a oublié de démarrer ou d'arrêter, il encode le temps à la main avec **Ajouter du temps** ou **Corriger
 le temps**. Au bureau, vous voyez tout dans l'onglet [Temps](../werkorders.fr.md#temps) de l'ordre de travail.
 
+## Texte pour la facture
+
+À partir de la version 1.4.13. Sous **Texte pour la facture** figure le texte qui viendra sur la facture. Le client le lit
+au moment de [signer](laten-tekenen.fr.md). Le collaborateur appuie sur **Remplir**, ou sur **Modifier** si un texte
+existe déjà, tape le texte (2000 caractères au plus) et appuie sur **Enregistrer**. **Insérer un texte** y ajoute un texte
+standard. Le bureau crée ces textes sous [Textes de facture](../beheer/factuurteksten.fr.md), dans la langue du client ;
+le collaborateur adapte ensuite librement le texte.
+
+Au bureau, c'est le **Commentaire facture** de l'ordre de travail. Sans réseau, l'application garde le texte et l'envoie
+dès que la connexion revient ; d'ici là, le client ne peut pas encore signer, de sorte qu'il signe pour le texte qui
+figure réellement sur la facture. Une fois que le client a signé, le collaborateur ne modifie plus le texte. Le bureau le
+peut encore, tant que l'ordre de travail n'est pas facturé.
+
 ## Notes
 
-Sous **Notes**, le collaborateur écrit ce que le bureau ou un collègue doit savoir : « couvercle bloqué, prendre un
-pied-de-biche ». Il appuie sur **Ajouter une note**, tape son texte (2000 caractères au plus) et appuie sur
-**Enregistrer**. Chaque note figure avec le nom de son auteur et le moment. Une note du bureau figure avec **Bureau**.
+Sous **Notes à usage interne** (jusqu'à la version 1.4.12 : **Notes**), le collaborateur écrit ce que le bureau ou un
+collègue doit savoir : « couvercle bloqué, prendre un pied-de-biche ». Il appuie sur **Ajouter une note**, tape son texte
+(2000 caractères au plus) et appuie sur **Enregistrer**. Chaque note figure avec le nom de son auteur et le moment. Une
+note du bureau figure avec **Bureau**. Les notes ne vont jamais au client : ni sur le bon de livraison, ni sur la facture.
 
 Au bureau, vous les voyez dans l'onglet [Notes](../werkorders.fr.md#notes) de l'ordre de travail, avec **par** et le
 nom du collaborateur.
