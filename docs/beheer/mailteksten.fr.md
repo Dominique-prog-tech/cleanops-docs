@@ -81,6 +81,12 @@ de crédit :
     Pour une note de crédit, le montant figure sans signe moins : la phrase indique déjà qu'il s'agit d'une note de
     crédit.
 
+Pour **Devis** et **Rappel de devis**, `{{document.duedate}}` est la date jusqu'à laquelle le devis est valable. Si le
+devis n'imprime pas ses totaux, `{{document.total}}` reste vide. S'y ajoute `{{document.onlinelink}}` : un paragraphe avec
+le lien pour accepter ou refuser le devis en ligne (voir [Faire accepter en ligne](../offertes.fr.md#faire-accepter-en-ligne)).
+Si le devis n'est pas en ligne, cet emplacement reste vide. Si la variable manque dans votre texte alors que le devis est
+en ligne, CleanOps ajoute le paragraphe à la fin.
+
 Pour **Rapport caméra**, il existe `{{document.date}}` (la date du rapport) et `{{site.address}}` (l'adresse d'exécution), en
 plus des variables du client, de votre entreprise, de l'expéditeur et de la date du jour.
 

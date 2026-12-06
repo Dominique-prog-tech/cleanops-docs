@@ -114,8 +114,8 @@ réactiver une version antérieure et créer un ordre de travail à partir du de
 
 ## Les autres boutons
 
-**Statut…**, **Créer un ordre de travail**, **Facture d'acompte**, **Commencer une nouvelle version** et **Dupliquer…** se
-trouvent sous **Plus…** en bas de la fiche, pour que les boutons tiennent sur une seule ligne.
+**Statut…**, **Créer un ordre de travail**, **Devis en ligne…**, **Facture d'acompte**, **Commencer une nouvelle version**
+et **Dupliquer…** se trouvent sous **Plus…** en bas de la fiche, pour que les boutons tiennent sur une seule ligne.
 
 | Bouton | Ce qu'il fait |
 |---|---|
@@ -123,6 +123,7 @@ trouvent sous **Plus…** en bas de la fiche, pour que les boutons tiennent sur 
 | Envoyer par e-mail… | Envoie le devis au client avec le PDF — voir [Envoyer par e-mail](#envoyer-par-e-mail). |
 | Envoyer un rappel… | Remplace **Envoyer par e-mail…** tant que le devis est **Envoyé**. Renvoie le devis avec le texte de rappel — voir [Un rappel](#un-rappel). |
 | Créer un ordre de travail | Crée un ordre de travail à l'adresse du client, avec la description et les lignes du devis comme travail et le montant hors TVA. Les pièces jointes du devis sont reprises. Le devis passe à **Accepté**. Si un ordre de travail a déjà été créé à partir de ce devis, le nouveau ne reçoit pas de montant et CleanOps l'indique. |
+| Devis en ligne… | Met le devis sur une page où le client l'accepte ou le refuse — voir [Faire accepter en ligne](#faire-accepter-en-ligne). |
 | Facture d'acompte | Uniquement sur un devis **accepté**, si vous pouvez facturer. Un pourcentage ou un montant hors TVA, réparti sur les taux de TVA du devis — la fenêtre montre la répartition avant la création. La facturation propose cet acompte pour le travail de ce devis ; voir [Facturation](facturatie.fr.md#un-acompte-sur-un-devis). |
 | Dupliquer… | Crée un nouveau devis avec son propre numéro à partir de celui-ci, pour le même client ou un autre. Les lignes, la description et les remarques pour le client sont reprises ; la référence et la remarque interne non. Le doublon porte votre nom comme utilisateur. |
 | Aperçu | Affiche le devis en PDF, dans la langue du client. **Télécharger** l'enregistre. À la fin figurent, sur une page à part, les conditions générales de la [fiche d'entreprise](beheer/bedrijfsfiche.fr.md#conditions-generales) dans la langue du devis — si elles y sont remplies. L'aperçu montre le devis enregistré : si vous avez modifié quelque chose qui n'est pas encore enregistré, CleanOps demande d'abord si vous voulez enregistrer, puis affiche l'aperçu. Pour un devis déjà envoyé au client, cette question enregistre dans une **nouvelle version** ; pour écraser la version, annulez et utilisez **Écraser la version**. |
@@ -183,6 +184,104 @@ l'e-mail a été remis, le texte tel qu'il est parti (**Afficher le texte**) et 
 
 ![L'onglet E-mails d'un devis : un e-mail avec le statut Remis, l'objet, À, le PDF envoyé et Afficher le texte](images/offerte-mails-fr.png "E-mails")
 
+## Faire accepter en ligne
+
+Avec **Plus… → Devis en ligne…**, vous mettez le devis sur une page où le client le consulte et l'accepte ou le refuse
+directement. Pour accepter, le client tape son nom et coche son accord. Sa réponse arrive d'elle-même sur le devis.
+
+![La fenêtre Devis en ligne pour un devis de Camping Zonnedal : en ligne depuis, valable jusqu'au, combien de fois la page a été ouverte, le lien avec Copier et Voir comme le client, et les boutons Présenter à nouveau, Envoyer par e-mail…, Retirer et Fermer](images/offerte-online-fr.png "Devis en ligne")
+
+### Mettre le devis en ligne
+
+1. Ouvrez le devis et cliquez sur **Plus… → Devis en ligne…**.
+2. La fenêtre indique ce que le client reçoit. Cliquez sur **Mettre en ligne**.
+3. La fenêtre affiche le lien. Envoyez-le au client avec **Envoyer par e-mail…**, ou copiez-le avec **Copier**.
+
+La mise en ligne n'est possible que si :
+
+- le devis est enregistré : si vous avez modifié quelque chose qui n'est pas encore enregistré, CleanOps demande d'abord
+  d'enregistrer ;
+- c'est la **version actuelle** ;
+- le devis est **Brouillon** ou **Envoyé** ;
+- la date **Valable jusqu'au** n'est pas dépassée. Sinon, modifiez-la d'abord.
+
+Si ce n'est pas possible, CleanOps dit pourquoi dès que vous cliquez sur **Devis en ligne…**.
+
+Le lien reste ouvert jusqu'à la fin du jour **Valable jusqu'au**. Sans date, il reste ouvert 30 jours. La fenêtre indique
+jusqu'à quand.
+
+### Ce que voit le client
+
+- La page est dans la langue du client, avec le numéro et la description du devis. Le devis complet est joint en PDF à
+  votre e-mail.
+- Le total n'y figure que si le devis imprime ses totaux (**Totaux** sous **Sur l'impression**). Sinon, la fenêtre indique
+  que le total n'apparaît pas sur la page.
+- Si votre [fiche d'entreprise](beheer/bedrijfsfiche.fr.md#conditions-generales) contient des conditions générales dans la
+  langue du client, le client les accepte aussi.
+- Le client ne peut répondre qu'une fois. Ensuite, le lien n'affiche plus que sa réponse.
+
+**Voir comme le client ↗** ouvre la page telle que le client la voit, avec une barre jaune au-dessus. Les boutons n'y
+fonctionnent pas : vous n'acceptez donc rien par erreur. N'envoyez jamais ce lien au client.
+
+### Le lien dans l'e-mail
+
+Si le devis est en ligne, **Envoyer par e-mail…** met le lien dans l'e-mail, dans un paragraphe à part : *Vous pouvez aussi
+consulter ce devis en ligne et l'accepter ou le refuser directement*. C'est aussi le cas pour **Envoyer un rappel…**.
+L'emplacement de ce paragraphe dépend de `{{document.onlinelink}}` dans le texte de l'e-mail (voir
+[Textes d'e-mail](beheer/mailteksten.fr.md#les-variables)). Si cette variable manque dans votre propre texte, le paragraphe
+vient à la fin. Si le devis n'est pas en ligne, il n'y a pas de paragraphe.
+
+**Envoyer par e-mail…** dans la fenêtre Devis en ligne ferme la fenêtre et ouvre la fenêtre d'envoi habituelle.
+
+### Ouvert
+
+Tant que le client n'a pas répondu, une ligne grise figure en haut du devis, par exemple :
+*En ligne depuis le 06/12/2026, valable jusqu'au 23/12/2026. Ouvert le 07/12/2026 à 09:14, 2 fois (dernière fois le
+08/12/2026 à 16:40).*
+
+- Une ouverture ne compte que lorsque quelqu'un fait quelque chose sur la page : faire défiler, toucher ou cliquer. Ainsi,
+  un logiciel de sécurité qui teste le lien à l'avance ne compte pas.
+- Il est écrit **ouvert**, pas lu. CleanOps ne sait pas non plus qui a ouvert la page : un lien peut être transféré.
+- Si vous ouvrez le lien vous-même, cela compte aussi. **Voir comme le client** ne compte pas.
+- Si vous présentez une nouvelle version, le comptage recommence.
+- Si CleanOps ne peut pas le vérifier à ce moment-là, rien n'est indiqué sur l'ouverture. Cela ne veut donc pas dire que
+  personne n'a ouvert la page.
+
+### Présenter une nouvelle version
+
+Si vous créez une nouvelle version d'un devis en ligne, le lien affiche encore la version précédente. La fenêtre indique
+quelle version est en ligne. Cliquez sur **Présenter à nouveau** : la nouvelle version vient derrière le même lien, et le
+client n'a pas besoin d'un nouveau lien.
+
+### Retirer
+
+**Retirer** met le devis hors ligne. Le client ne peut alors plus l'accepter ni le refuser ; qui ouvre le lien reçoit un
+message. Un lien retiré ne revient pas : si vous remettez le devis en ligne plus tard, un nouveau lien est créé.
+
+### La réponse du client
+
+Quand le client répond, CleanOps la traite de lui-même :
+
+- **Accepté** — le devis passe à **Accepté**. Aucun ordre de travail n'est créé automatiquement : utilisez
+  **Plus… → Créer un ordre de travail**.
+- **Refusé** — le devis passe à **Perdu**.
+
+En haut du devis figurent alors qui a répondu et quand, par exemple *Accepté en ligne par Els Peeters le 08/12/2026 à
+16:42.* Le nom est celui que le client a tapé. CleanOps vous envoie aussi un e-mail, à l'adresse e-mail de votre
+[fiche d'entreprise](beheer/bedrijfsfiche.fr.md). S'il n'y a pas d'adresse, aucun e-mail ne part ; le devis affiche quand
+même la réponse.
+
+Avec la réponse, CleanOps conserve comme preuve ce que le client a vu et fait : son choix, le nom qu'il a tapé, le moment,
+l'adresse IP et le navigateur, le texte d'accord, le titre et le montant tels qu'il les a vus, et la langue.
+
+![Le devis de Tuincentrum De Linde avec en haut, en vert : Accepté en ligne par Els Peeters, avec la date et l'heure](images/offerte-online-aanvaard-fr.png "Accepté en ligne")
+
+!!! warning "Un message jaune : la réponse n'a pas été appliquée"
+    Parfois, CleanOps ne peut pas appliquer la réponse au devis, par exemple parce que vous l'avez entre-temps mis vous-même
+    sur **Accepté** ou **Perdu**, que vous avez retiré le lien, ou qu'il existe une version plus récente qui n'est pas
+    encore en ligne. La réponse figure alors en jaune en haut du devis, avec la raison, et le statut ne change pas. Le
+    client a pourtant vu « Merci » et pense que c'est réglé : contactez-le.
+
 ## Travaux supplémentaires de l'app
 
 Si un collaborateur voit sur place un travail qui ne figure pas dans la mission, il le propose dans l'
@@ -207,6 +306,17 @@ une photo —, les **E-mails** (voir ci-dessus) et l'**Historique** : qui a modi
 **Je ne vois pas de bouton Envoyer par e-mail… ou Envoyer un rappel….**
 Vous consultez une version plus ancienne, ou vous n'avez pas le droit de modifier les devis. L'un des deux figure toujours :
 **Envoyer un rappel…** pour un devis **Envoyé**, sinon **Envoyer par e-mail…**.
+
+**Je ne vois pas Devis en ligne… sous Plus….**
+Vous consultez une version antérieure, ou vous n'avez pas le droit de modifier les devis.
+
+**Le client dit qu'il a accepté, mais le devis est toujours Envoyé.**
+Regardez en haut du devis. S'il y a un message jaune, la réponse n'a pas été appliquée ; la raison y figure. S'il n'y a
+rien, aucune réponse n'est arrivée : le client a peut-être fermé la page avant de cliquer sur **Accepter le devis**.
+
+**Il est écrit « Pas encore ouvert » : le client n'a-t-il pas reçu l'e-mail ?**
+Pas forcément. Cela dit seulement que personne n'a rien fait sur la page. Vérifiez sous **E-mails**, dans **Journal**, si
+l'e-mail a été délivré.
 
 **Pourquoi le total ne figure-t-il pas dans l'e-mail ?**
 Le devis n'imprime pas ses totaux (la case sous **Sur l'impression**). L'e-mail le tait aussi, et la fenêtre indique que

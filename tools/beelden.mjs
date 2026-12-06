@@ -721,6 +721,24 @@ const SCHOTEN = [
       await p.getByText(/Tuincentrum De Linde · (nr|n°)/).first().waitFor({ state: 'visible', timeout: 15000 });
       await p.getByText(/^(Versies|Versions) \(2\)$/).first().click();
     } },
+  // Offerte online (06/12/2026). ⚠️ NIET uit "Demo vullen": de demovuller kan geen pagina bij ADM One zetten. Wat er nodig is, met de
+  // hand in de demo: offerte 3 (Camping Zonnedal, concept) online gezet via Meer… → Offerte online…, en een antwoord op offerte 1 v2
+  // (Tuincentrum De Linde) met een VERZONNEN naam — de testaanvaarding droeg een echte naam, die in de demodatabank vervangen is door
+  // "Els Peeters". Ontbreekt dat, dan vindt het recept zijn merkteken niet en weigert het het beeld. ⚠️ Het recept klikt NOOIT op
+  // Online zetten, Opnieuw voorleggen of Intrekken.
+  { naam: 'offerte-online', route: '/offertes', verwacht: tekstTaal('Bekijk zoals de klant', 'Voir comme le client'),
+    na: async p => {
+      await openRij(p, 'CAMPING ZONNEDAL');
+      await p.getByText(/Camping Zonnedal · (nr|n°)/).first().waitFor({ state: 'visible', timeout: 15000 });
+      await p.getByRole('button', { name: /^(Meer…|Plus…)$/ }).click();
+      await p.getByRole('menuitem', { name: /^(Offerte online…|Devis en ligne…)$/ }).click();
+      // "Geopend" komt live van ADM One (time-out 4 s): wachten, maar zonder die regel is het venster nog altijd juist.
+      await p.locator('[data-online="geopend"]').first().waitFor({ state: 'visible', timeout: 8000 }).catch(() => {});
+      await p.waitForTimeout(600);
+    } },
+  { naam: 'offerte-online-aanvaard', route: '/offertes',
+    verwacht: tekstTaal('Online aanvaard door Els Peeters', 'Accepté en ligne par Els Peeters'),
+    na: async p => { await openRij(p, 'TUINCENTRUM DE LINDE'); } },
   // Facturatie + Facturen (vrijgave 02/10/2026): de demofacturen komen uit de ECHTE factuurmotor
   // (DemoDataGenerator.VerzinFacturenAsync): 20260001 Camping Zonnedal (nl), 20260002 Dubois Marie (fr), 20260003 voorschot Hoeve
   // Ter Beke, 20260004 Sporthal De Ring + creditnota 20269001 (werkorder terug te factureren). Te factureren blijven: De Linde en

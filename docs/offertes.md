@@ -112,8 +112,8 @@ maken en een werkorder maken uit de offerte.
 
 ## De andere knoppen
 
-**Status…**, **Werkorder maken**, **Voorschotfactuur**, **Nieuwe versie beginnen** en **Dupliceren…** staan onder
-**Meer…** onderaan de fiche, zodat de knoppen op één rij blijven.
+**Status…**, **Werkorder maken**, **Offerte online…**, **Voorschotfactuur**, **Nieuwe versie beginnen** en **Dupliceren…**
+staan onder **Meer…** onderaan de fiche, zodat de knoppen op één rij blijven.
 
 | Knop | Wat hij doet |
 |---|---|
@@ -121,6 +121,7 @@ maken en een werkorder maken uit de offerte.
 | Mailen… | Mailt de offerte met de PDF naar de klant — zie [Mailen](#mailen). |
 | Herinnering mailen… | Staat er in de plaats van **Mailen…** zolang de offerte op **Verstuurd** staat. Mailt de offerte opnieuw, met de herinneringstekst — zie [Een herinnering](#een-herinnering). |
 | Werkorder maken | Maakt een werkorder op het adres van de klant, met de omschrijving en de lijnen van de offerte als werk en het bedrag zonder btw. De bijlagen van de offerte gaan mee. De offerte komt op **Aanvaard**. Is er al een werkorder uit deze offerte gemaakt, dan krijgt de nieuwe geen bedrag en zegt CleanOps dat. |
+| Offerte online… | Zet de offerte op een pagina waar de klant ze aanvaardt of weigert — zie [Online laten aanvaarden](#online-laten-aanvaarden). |
 | Voorschotfactuur | Enkel op een **aanvaarde** offerte, als u mag factureren. Een percentage of een bedrag zonder btw, verdeeld over de btw-tarieven van de offerte — het venster toont de verdeling vóór u aanmaakt. De facturatie stelt dit voorschot voor bij het werk van deze offerte; zie [Facturatie](facturatie.md#een-voorschot-op-een-offerte). |
 | Dupliceren… | Maakt een nieuwe offerte met een eigen nummer op basis van deze, voor dezelfde of een andere klant. De lijnen, de omschrijving en de opmerkingen voor de klant gaan mee; de referentie en de interne opmerking niet. U staat als gebruiker op het duplicaat. |
 | Afdrukvoorbeeld | Toont de offerte als PDF, in de taal van de klant. **Downloaden** bewaart ze. Achteraan staan, op een eigen blad, de algemene voorwaarden uit de [bedrijfsfiche](beheer/bedrijfsfiche.md#algemene-voorwaarden) in de taal van de offerte — als ze daar ingevuld zijn. Het voorbeeld toont de bewaarde offerte: hebt u iets gewijzigd dat nog niet bewaard is, dan vraagt CleanOps eerst of u wilt bewaren, en toont daarna het voorbeeld. Bij een offerte die al naar de klant is, bewaart die vraag in een **nieuwe versie**; wilt u de versie overschrijven, annuleer dan en gebruik **Versie overschrijven**. |
@@ -179,6 +180,100 @@ afgeleverd is, de tekst zoals ze vertrok (**Tekst tonen**) en de PDF die meeging
 
 ![Het tabblad Mails van een offerte: een mail met de status Afgeleverd, het onderwerp, Aan, de verstuurde PDF en Tekst tonen](images/offerte-mails.png "Mails")
 
+## Online laten aanvaarden
+
+Met **Meer… → Offerte online…** zet u de offerte op een pagina waar de klant ze bekijkt en meteen aanvaardt of weigert.
+Om te aanvaarden typt de klant zijn naam en vinkt hij zijn akkoord aan. Zijn antwoord komt vanzelf op de offerte terecht.
+
+![Het venster Offerte online voor een offerte van Camping Zonnedal: online sinds, geldig tot, hoe vaak de pagina geopend werd, de link met Kopiëren en Bekijk zoals de klant, en de knoppen Opnieuw voorleggen, Mailen…, Intrekken en Sluiten](images/offerte-online.png "Offerte online")
+
+### De offerte online zetten
+
+1. Open de offerte en klik op **Meer… → Offerte online…**.
+2. Het venster zegt wat de klant krijgt. Klik op **Online zetten**.
+3. Het venster toont de link. Stuur hem naar de klant met **Mailen…**, of kopieer hem met **Kopiëren**.
+
+Online zetten kan enkel als:
+
+- de offerte bewaard is: hebt u iets gewijzigd dat nog niet bewaard is, dan vraagt CleanOps eerst te bewaren;
+- het de **actuele versie** is;
+- de offerte op **Concept** of **Verstuurd** staat;
+- de datum bij **Geldig tot** niet voorbij is. Pas hem anders eerst aan.
+
+Kan het niet, dan zegt CleanOps waarom zodra u op **Offerte online…** klikt.
+
+De link blijft open tot het einde van de dag bij **Geldig tot**. Staat daar geen datum, dan blijft hij 30 dagen open. Het
+venster toont tot wanneer.
+
+### Wat de klant ziet
+
+- De pagina staat in de taal van de klant, met het nummer en de omschrijving van de offerte. De volledige offerte zit als PDF
+  bij uw mail.
+- Het totaal staat er enkel als de offerte haar totalen afdrukt (**Totalen** onder **Op de afdruk**). Anders zegt het venster
+  dat het totaal niet op de pagina staat.
+- Hebt u algemene voorwaarden in de taal van de klant op de [bedrijfsfiche](beheer/bedrijfsfiche.md#algemene-voorwaarden), dan
+  gaat de klant ook daarmee akkoord.
+- De klant kan één keer antwoorden. Daarna toont de link enkel nog zijn antwoord.
+
+Met **Bekijk zoals de klant ↗** opent u de pagina zoals de klant ze ziet, met een gele balk erboven. De knoppen werken daar
+niet: zo aanvaardt u niets per ongeluk. Stuur die link nooit naar de klant.
+
+### De link in de mail
+
+Staat de offerte online, dan zet **Mailen…** de link in de mail, in een eigen alinea: *U kunt deze offerte ook online
+bekijken en meteen aanvaarden of weigeren*. Dat geldt ook voor **Herinnering mailen…**. Waar die alinea staat, bepaalt
+`{{document.onlinelink}}` in de mailtekst (zie [Mailteksten](beheer/mailteksten.md#de-plaatshouders)). Ontbreekt die
+plaatshouder in uw eigen tekst, dan komt de alinea onderaan. Staat de offerte niet online, dan komt er geen alinea.
+
+**Mailen…** in het venster Offerte online sluit het venster en opent het gewone mailvenster.
+
+### Geopend
+
+Zolang de klant niet geantwoord heeft, staat er bovenaan de offerte een grijze regel, bijvoorbeeld:
+*Online sinds 06/12/2026, geldig tot 23/12/2026. Geopend op 07/12/2026 om 09:14, 2 keer (laatst op 08/12/2026 om 16:40).*
+
+- Een opening telt pas wanneer iemand op de pagina iets doet: scrollen, tikken of klikken. Zo telt een beveiliging die de
+  link vooraf test, niet mee.
+- Er staat **geopend**, niet gelezen. CleanOps weet ook niet wie de pagina opende: een link kan doorgestuurd worden.
+- Opent u de link zelf, dan telt dat mee. **Bekijk zoals de klant** telt niet.
+- Legt u een nieuwe versie voor, dan begint de telling opnieuw.
+- Kan CleanOps het op dat moment niet nagaan, dan staat er niets over het openen. Dat betekent dus niet dat niemand de pagina
+  opende.
+
+### Een nieuwe versie voorleggen
+
+Maakt u een nieuwe versie van een offerte die online staat, dan toont de link nog de vorige versie. Het venster zegt welke
+versie online staat. Klik op **Opnieuw voorleggen**: de nieuwe versie komt achter dezelfde link, en de klant hoeft geen
+nieuwe link te krijgen.
+
+### Intrekken
+
+Met **Intrekken** haalt u de offerte offline. De klant kan ze dan niet meer aanvaarden of weigeren; wie de link opent,
+krijgt een melding. Een ingetrokken link komt niet terug: zet u de offerte later opnieuw online, dan komt er een nieuwe link.
+
+### Het antwoord van de klant
+
+Antwoordt de klant, dan verwerkt CleanOps dat vanzelf:
+
+- **Aanvaard** — de offerte komt op **Aanvaard**. Een werkorder wordt niet vanzelf gemaakt: dat doet u met
+  **Meer… → Werkorder maken**.
+- **Geweigerd** — de offerte komt op **Verloren**.
+
+Bovenaan de offerte staat dan wie antwoordde en wanneer, bijvoorbeeld *Online aanvaard door Els Peeters op 08/12/2026 om
+16:42.* De naam is die welke de klant typte. CleanOps stuurt u ook een mail, naar het e-mailadres op uw
+[bedrijfsfiche](beheer/bedrijfsfiche.md). Staat daar geen adres, dan komt er geen mail; de offerte toont het antwoord wel.
+
+Bij het antwoord bewaart CleanOps als bewijs wat de klant zag en deed: zijn keuze, de naam die hij typte, het tijdstip, het
+IP-adres en de browser, de akkoordtekst, de titel en het bedrag zoals hij ze zag, en de taal.
+
+![De offerte van Tuincentrum De Linde met bovenaan in het groen: Online aanvaard door Els Peeters, met datum en uur](images/offerte-online-aanvaard.png "Online aanvaard")
+
+!!! warning "Een gele melding: het antwoord werd niet toegepast"
+    Soms kan CleanOps het antwoord niet op de offerte zetten, bijvoorbeeld omdat u ze intussen zelf op **Aanvaard** of
+    **Verloren** zette, de link introk, of er een nieuwere versie bestaat die nog niet online staat. Dan staat het antwoord
+    in het geel bovenaan de offerte, met de reden, en verandert de status niet. De klant zag wel "Bedankt" en denkt dat het
+    geregeld is: neem contact met hem op.
+
 ## Meerwerk uit de app
 
 Ziet een medewerker ter plaatse werk dat niet in de opdracht staat, dan stelt hij het voor in de
@@ -203,6 +298,17 @@ een foto —, **Mails** (zie hierboven) en **Logboek**: wie wat wijzigde en wann
 **Ik zie geen knop Mailen… of Herinnering mailen….**
 U bekijkt een oudere versie, of u hebt niet het recht om offertes te bewerken. Er staat altijd één van de twee: op een
 offerte op **Verstuurd** **Herinnering mailen…**, anders **Mailen…**.
+
+**Ik zie geen Offerte online… onder Meer….**
+U bekijkt een oudere versie, of u hebt niet het recht om offertes te bewerken.
+
+**De klant zegt dat hij aanvaard heeft, maar de offerte staat nog op Verstuurd.**
+Kijk bovenaan de offerte. Staat er een gele melding, dan werd het antwoord niet toegepast; de reden staat erbij. Staat er
+niets, dan kwam er geen antwoord binnen: misschien sloot de klant de pagina vóór hij op **Offerte aanvaarden** klikte.
+
+**Staat er "Nog niet geopend", heeft de klant de mail dan niet gekregen?**
+Niet noodzakelijk. Het zegt enkel dat niemand op de pagina iets deed. Kijk bij **Mails** onder **Journaal** of de mail
+afgeleverd werd.
 
 **Waarom staat het totaal niet in de mail?**
 De offerte drukt haar totalen niet af (het vinkje onder **Op de afdruk**). Dan verzwijgt de mail het ook, en het venster

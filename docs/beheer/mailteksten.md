@@ -77,6 +77,12 @@ kopiëren. Bij het mailen vult CleanOps ze in met de gegevens van het document. 
     Een bedrag komt zonder munt in de mail. Schrijf dus "€ {{document.total}}" of "{{document.total}} euro".
     Bij een creditnota staat het bedrag zonder minteken: de zin zegt al dat het om een creditnota gaat.
 
+Bij **Offerte** en **Offerteherinnering** is `{{document.duedate}}` de datum tot wanneer de offerte geldig is. Drukt de
+offerte haar totalen niet af, dan blijft `{{document.total}}` leeg. Daarbij komt `{{document.onlinelink}}`:
+een alinea met de link om de offerte online te aanvaarden of te weigeren (zie
+[Online laten aanvaarden](../offertes.md#online-laten-aanvaarden)). Staat de offerte niet online, dan blijft die plaats
+leeg. Ontbreekt de variabele in uw tekst terwijl de offerte online staat, dan zet CleanOps de alinea onderaan.
+
 Bij **Cameraverslag** zijn er `{{document.date}}` (de datum van het verslag) en `{{site.address}}` (het uitvoeringsadres),
 naast de variabelen van de klant, uw bedrijf, de verzender en de datum van vandaag.
 
