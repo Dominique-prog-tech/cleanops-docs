@@ -32,7 +32,8 @@
   v.src = q.get('clip');
   v.addEventListener('canplaythrough', () => { document.getElementById('merk').textContent = 'tabletclip-klaar'; }, { once: true });
   v.addEventListener('error', () => { document.getElementById('merk').textContent = 'tabletclip-FOUT'; });
-  window.speelClip = () => v.play();
+  // tempo: >1 speelt een lange clip sneller af, zodat hij binnen zijn scène past (draaiboek.mjs, toonClip).
+  window.speelClip = (tempo) => { v.playbackRate = tempo || 1; return v.play(); };
 </script>
 </body>
 </html>

@@ -74,14 +74,18 @@ async function toonKaart(p, soort) {
 //   ffmpeg -i ruw.mp4 -vf "fps=30,scale=1376:1032:flags=lanczos" -c:v libx264 -crf 16 -pix_fmt yuv420p -an filmclips/app-dag-nl.mp4
 // ⚠️ De simulator neemt op met een wisselende beeldsnelheid (± 6 b/s bij stilstand) en een draai-tag: fps=30 en scale zetten dat recht.
 const CLIPS = new URL('./filmclips/', import.meta.url).pathname;
-async function toonClip(p, naam) {
+// `doel` (seconden, optioneel): een clip die langer is dan zijn scène speelt sneller af (hoogstens ×2,2), anders valt de
+// handeling weg onder de volgende scène. Zet er een `aanloop` bij zodat de stem midden in de handeling valt.
+async function toonClip(p, naam, doel) {
   const clip = `${naam}-${await taalUitCookie(p)}.mp4`;
   if (!existsSync(`${CLIPS}${clip}`)) throw new Error(`tabletclip ${clip} ontbreekt in ${CLIPS} — eerst opnemen in de simulator`);
   await p.goto(`file://${CLIPS}tablet.html?clip=${encodeURIComponent(clip)}`);
   await p.locator('#merk').filter({ hasText: /tabletclip-(klaar|FOUT)/ }).waitFor({ state: 'attached', timeout: 10000 });
   if (/FOUT/.test(await p.locator('#merk').textContent())) throw new Error(`tabletclip ${clip} speelt niet`);
   await p.mouse.move(1900, 1060);
-  await p.evaluate(() => window.speelClip());
+  const duur = await p.evaluate(() => document.getElementById('v').duration);
+  const tempo = doel ? Math.min(2.2, Math.max(1, duur / doel)) : 1;
+  await p.evaluate(t => window.speelClip(t), tempo);
   await p.waitForTimeout(400);
 }
 
@@ -874,21 +878,21 @@ export const FILMS = [
         } },
       { naam: 'app-teller', kop: { nl: 'Op de baan', fr: 'Sur le terrain' },
         doe: async (p) => { await toonClip(p, 'app-teller'); },
-        merk: /tabletclip-klaar/,
+        merk: /tabletclip-klaar/, aanloop: 1.5,
         rondleiding: {
           nl: 'Ter plaatse loopt de teller.',
           fr: 'Sur place, le chrono tourne.',
         } },
       { naam: 'app-attest', kop: { nl: 'Op de baan', fr: 'Sur le terrain' },
-        doe: async (p) => { await toonClip(p, 'app-attest'); },
-        merk: /tabletclip-klaar/,
+        doe: async (p) => { await toonClip(p, 'app-attest', 11); },
+        merk: /tabletclip-klaar/, aanloop: 4,
         rondleiding: {
           nl: 'De medewerker neemt foto\'s, vult het verwerkingsattest in en schrijft het cameraverslag.',
           fr: 'Le collaborateur prend des photos, remplit l’attestation de traitement et rédige le rapport caméra.',
         } },
       { naam: 'app-offline', kop: { nl: 'Op de baan', fr: 'Sur le terrain' },
-        doe: async (p) => { await toonClip(p, 'app-offline'); },
-        merk: /tabletclip-klaar/,
+        doe: async (p) => { await toonClip(p, 'app-offline', 9); },
+        merk: /tabletclip-klaar/, aanloop: 3,
         rondleiding: {
           nl: 'Ook zonder bereik, in een kelder: alles vertrekt zodra er weer verbinding is.',
           fr: 'Même sans réseau, au fond d’une cave : tout part dès que la connexion revient.',
@@ -897,21 +901,21 @@ export const FILMS = [
       // 4 · De klant tekent — ⚠️ het urenvoorstel vraagt een uurtarief of starttarief op de bedrijfsfiche (film-voorbereiding.mjs).
       { naam: 'app-uren', kop: { nl: 'De klant tekent', fr: 'Le client signe' },
         doe: async (p) => { await toonClip(p, 'app-uren'); },
-        merk: /tabletclip-klaar/,
+        merk: /tabletclip-klaar/, aanloop: 1.5,
         rondleiding: {
           nl: 'Is het werk klaar, dan stelt de app de uren voor uit de gemeten tijd.',
           fr: 'Le travail terminé, l’application propose les heures à partir du temps mesuré.',
         } },
       { naam: 'app-nakijken', kop: { nl: 'De klant tekent', fr: 'Le client signe' },
-        doe: async (p) => { await toonClip(p, 'app-nakijken'); },
-        merk: /tabletclip-klaar/,
+        doe: async (p) => { await toonClip(p, 'app-nakijken', 10); },
+        merk: /tabletclip-klaar/, aanloop: 3,
         rondleiding: {
           nl: 'De klant kijkt alles na, ook de tekst voor zijn factuur, en tekent op het toestel.',
           fr: 'Le client vérifie tout, y compris le texte de sa facture, et signe sur l’écran.',
         } },
       { naam: 'app-getekend', kop: { nl: 'De klant tekent', fr: 'Le client signe' },
-        doe: async (p) => { await toonClip(p, 'app-getekend'); },
-        merk: /tabletclip-klaar/,
+        doe: async (p) => { await toonClip(p, 'app-getekend', 10); },
+        merk: /tabletclip-klaar/, aanloop: 2.5,
         rondleiding: {
           nl: 'Meteen is er een getekende leveringsbon, en staat de werkorder klaar om te factureren.',
           fr: 'Un bon de livraison signé est créé aussitôt, et l’ordre de travail est prêt à être facturé.',
@@ -919,8 +923,8 @@ export const FILMS = [
 
       // 5 · Meerwerk — het voorstel komt uit de app-clip (Tom stelt het voor bij Tuincentrum De Linde); op kantoor wordt het een offerte.
       { naam: 'app-meerwerk', kop: { nl: 'Meerwerk', fr: 'Les travaux supplémentaires' },
-        doe: async (p) => { await toonClip(p, 'app-meerwerk'); },
-        merk: /tabletclip-klaar/,
+        doe: async (p) => { await toonClip(p, 'app-meerwerk', 10); },
+        merk: /tabletclip-klaar/, aanloop: 3.5,
         rondleiding: {
           nl: 'Ziet de ploeg werk dat niet in de opdracht stond, dan stelt ze het voor in de app, met foto\'s.',
           fr: 'Si l’équipe découvre un travail qui n’était pas prévu, elle le propose dans l’application, photos à l’appui.',
