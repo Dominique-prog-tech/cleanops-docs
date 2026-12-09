@@ -695,8 +695,10 @@ const SCHOTEN = [
   // Linde, twee versies: haar merkteken is de klant MET nummer, zoals enkel de fiche hem toont (KlantZoeker.KlantTekst).
   // Sinds 03/10/2026 tonen de lijsten de NAAM van de klant en niet de zoeknaam (CustomerDisplay) — het merkteken volgt.
   { naam: 'offertes-lijst', route: '/offertes', verwacht: /Sporthal De Ring/ },
+  // ⚠️ Op de OMSCHRIJVING en niet op de klant (09/12/2026): sinds de demo ook twee meerwerkoffertes bij De Linde maakt (nummers 5
+  // en 6, dus bovenaan), opende "de eerste rij van De Linde" het verkeerde. Zo ook offerte-mails en offerte-versies hieronder.
   { naam: 'offerte-fiche', route: '/offertes', verwacht: /Tuincentrum De Linde · (nr|n°)/,
-    na: async p => { await openRij(p, 'TUINCENTRUM DE LINDE'); } },
+    na: async p => { await openRij(p, 'Ruimen septische put en vetput'); } },
   // Mailen (mailpakket laag 4, 07/10/2026): het venster op de CONCEPT-offerte van Camping Zonnedal (hoofdadres als Aan, het
   // facturatieadres als cc-vinkje). Een Nederlandstalige klant, dus ook in de Franse ronde de Nederlandse bijlagenaam. ⚠️ Het recept
   // klikt NOOIT op Versturen.
@@ -710,22 +712,23 @@ const SCHOTEN = [
   // Het tabblad Mails op de verstuurde offerte van De Linde (versie 2): de mail die de demo in het logboek zette (afgeleverd, met de PDF).
   { naam: 'offerte-mails', route: '/offertes', verwacht: tekstTaal('Afgeleverd', 'Remis'),
     na: async p => {
-      await openRij(p, 'TUINCENTRUM DE LINDE');
+      await openRij(p, 'Ruimen septische put en vetput');
       await p.getByText(/Tuincentrum De Linde · (nr|n°)/).first().waitFor({ state: 'visible', timeout: 15000 });
       await p.getByRole('tab', { name: /^(Journaal|Journal)$/ }).click();   // sinds 22/10/2026 onder het tabblad Journaal
       await p.getByText(/^(Mails|E-mails)$/).first().click();
     } },
   { naam: 'offerte-versies', route: '/offertes', verwacht: tekstTaal('actueel', 'actuelle'),
     na: async p => {
-      await openRij(p, 'TUINCENTRUM DE LINDE');
+      await openRij(p, 'Ruimen septische put en vetput');
       await p.getByText(/Tuincentrum De Linde · (nr|n°)/).first().waitFor({ state: 'visible', timeout: 15000 });
       await p.getByText(/^(Versies|Versions) \(2\)$/).first().click();
     } },
-  // Offerte online (06/12/2026). ⚠️ NIET uit "Demo vullen": de demovuller kan geen pagina bij ADM One zetten. Wat er nodig is, met de
-  // hand in de demo: offerte 3 (Camping Zonnedal, concept) online gezet via Meer… → Offerte online…, en een antwoord op offerte 1 v2
-  // (Tuincentrum De Linde) met een VERZONNEN naam — de testaanvaarding droeg een echte naam, die in de demodatabank vervangen is door
-  // "Els Peeters". Ontbreekt dat, dan vindt het recept zijn merkteken niet en weigert het het beeld. ⚠️ Het recept klikt NOOIT op
-  // Online zetten, Opnieuw voorleggen of Intrekken.
+  // Offerte online (06/12/2026). Voor offerte-online: met de hand in de demo, want de demovuller kan geen pagina bij ADM One zetten —
+  // offerte 3 (Camping Zonnedal, concept) online gezet via Meer… → Offerte online…. Ontbreekt dat, dan vindt het recept zijn
+  // merkteken niet en weigert het het beeld. ⚠️ Het recept klikt NOOIT op Online zetten, Opnieuw voorleggen of Intrekken.
+  // offerte-online-aanvaard komt sinds 09/12/2026 wél uit "Demo vullen": het meerwerk "Wortels uit de afvoer frezen" bij De Linde, met
+  // een verzonnen link en het antwoord van "Els Peeters" via de echte dienst (DemoDataGenerator.VerzinMeerwerkUitDeAppAsync). Tot dan
+  // stond dat antwoord met de hand op offerte 1 v2.
   { naam: 'offerte-online', route: '/offertes', verwacht: tekstTaal('Bekijk zoals de klant', 'Voir comme le client'),
     na: async p => {
       await openRij(p, 'CAMPING ZONNEDAL');
@@ -738,7 +741,7 @@ const SCHOTEN = [
     } },
   { naam: 'offerte-online-aanvaard', route: '/offertes',
     verwacht: tekstTaal('Online aanvaard door Els Peeters', 'Accepté en ligne par Els Peeters'),
-    na: async p => { await openRij(p, 'TUINCENTRUM DE LINDE'); } },
+    na: async p => { await openRij(p, 'Wortels uit de afvoer frezen'); } },
   // Facturatie + Facturen (vrijgave 02/10/2026): de demofacturen komen uit de ECHTE factuurmotor
   // (DemoDataGenerator.VerzinFacturenAsync): 20260001 Camping Zonnedal (nl), 20260002 Dubois Marie (fr), 20260003 voorschot Hoeve
   // Ter Beke, 20260004 Sporthal De Ring + creditnota 20269001 (werkorder terug te factureren). Te factureren blijven: De Linde en

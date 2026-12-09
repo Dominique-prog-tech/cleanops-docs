@@ -11,8 +11,8 @@
 //      volgende rappel" op het dashboard, hoofdstuk 8). De demo laat het uurtarief bewust leeg (Dominique, 09/11/2026), en 14 dagen
 //      wachttijd is de gewone instelling; daarom hier, en enkel lokaal.
 //   2. De factuur voor Hoeve Ter Beke (de Peppol-klant van de demo), geboekt en nog niet verstuurd: de film verstuurt ze (hoofdstuk 6).
-// Wat NIET hier staat en met de hand gebeurt: de app-clips in de simulator (draaiboek.mjs, toonClip) en de offerte die online
-// aanvaard is (hoofdstuk 5).
+// Wat NIET hier staat en met de hand gebeurt: de app-clips in de simulator (draaiboek.mjs, toonClip). Het meerwerk van hoofdstuk 5
+// (het voorstel in concept en de online aanvaarde offerte) komt sinds 09/12/2026 uit "Demo vullen" (VerzinMeerwerkUitDeAppAsync).
 
 import { chromium } from './films-instellingen.mjs';
 import { PAKKET, BASIS } from './app.mjs';

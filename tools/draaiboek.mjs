@@ -930,23 +930,27 @@ export const FILMS = [
           fr: 'Si l’équipe découvre un travail qui n’était pas prévu, elle le propose dans l’application, photos à l’appui.',
         } },
       { naam: 'meerwerk-offerte', kop: { nl: 'Meerwerk', fr: 'Les travaux supplémentaires' },
-        // De offerte in Concept die het voorstel uit de app werd; het menu Meer… open op "Offerte online…" (niet aangeklikt).
+        // De offerte in Concept die het voorstel uit de app werd (Demo vullen: Toms gebroken deksel, de tekst van de app-clip); het menu
+        // Meer… open op "Offerte online…" (niet aangeklikt).
         doe: async (p) => {
           await p.goto(`${BASIS}/offertes/meerwerk`); await p.waitForLoadState('networkidle');
           const r = rij(p, 'Tuincentrum De Linde');
           await r.waitFor({ state: 'visible', timeout: 15000 }); await beweegNaar(p, r); await r.dblclick();
-          await p.getByText(/Meerwerk uit de app op werkorder|Travaux supplémentaires de l.application/).first().waitFor({ timeout: 15000 });
+          // Wachten op de structuur (de herkomstregel). ⚠️ De merk hieronder draagt \s+ en niet een spatie: een regex loopt over de RUWE
+          // tekst, en daar staan tussen "op" en "werkorder" een regeleinde en twintig spaties uit de Razor-opmaak (het scherm toont er
+          // één). Met een spatie: 0 treffers en de scène viel (gemeten 09/12/2026).
+          await p.locator('[data-herkomst="app"]').first().waitFor({ state: 'visible', timeout: 15000 });
           await p.waitForTimeout(800);
           await klik(p, p.getByRole('button', { name: /^(Meer…|Plus…)$/ }).first()); await p.waitForTimeout(500);
           await beweegNaar(p, p.getByText(/^(Offerte online…|Devis en ligne…)$/).first());
         },
-        merk: /Meerwerk uit de app op werkorder|Travaux supplémentaires de l.application/,
+        merk: /Meerwerk uit de app op\s+werkorder|Supplément de l.app sur\s+l.ordre de travail/,
         rondleiding: {
           nl: 'Op kantoor wordt het een offerte: u vult de prijzen in en zet ze online.',
           fr: 'Au bureau, cela devient un devis : vous complétez les prix et vous le mettez en ligne.',
         } },
       { naam: 'online-aanvaard', kop: { nl: 'Meerwerk', fr: 'Les travaux supplémentaires' },
-        // ⚠️ VRAAGT EEN OFFERTE DIE ONLINE AANVAARD IS (de groene regel "Online aanvaard door …"): zie film-voorbereiding.mjs.
+        // De online aanvaarde offerte ("Wortels uit de afvoer frezen", door Els Peeters) komt uit Demo vullen (VerzinMeerwerkUitDeAppAsync).
         doe: async (p) => {
           await p.keyboard.press('Escape');
           await p.goto(`${BASIS}/offertes`); await zoekveldKlaar(p);
