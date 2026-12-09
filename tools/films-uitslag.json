@@ -1037,5 +1037,155 @@
     "gepubliceerdOp": "2026-10-27T06:38:16.98",
     "gepubliceerdeHash": "756203ce9f387d56",
     "embed": "https://iframe.mediadelivery.net/embed/791117/4168b576-7bc3-4c9d-ba01-188699a52424"
+  },
+  "cleanops-rondleiding-nl": {
+    "film": "cleanops",
+    "taal": "nl-BE",
+    "pagina": null,
+    "lengte": 241.36,
+    "uitvoering": "rondleiding",
+    "routes": [
+      "/planning",
+      "/offertes/meerwerk",
+      "/offertes",
+      "/facturatie",
+      "/facturen",
+      "/contracten"
+    ],
+    "app": {
+      "sha": "18ca4d0b7bdec9b0eb60f84a4bb24cd312e6d436",
+      "vuil": true
+    },
+    "titel": "Rondleiding door CleanOps: van het telefoontje tot de factuur, en de volgende beurt",
+    "omschrijving": "Een rondleiding door CleanOps: een klant belt, het werk komt op het planbord, de ploeg werkt ter plaatse met de app, de klant tekent, meerwerk wordt een offerte, het kantoor factureert, en een contract brengt de volgende beurt.",
+    "hash": "7f668dea011cad29",
+    "guid": null,
+    "hoofdstukken": [
+      {
+        "titel": "Opening",
+        "start": 2.13,
+        "eind": 12.76
+      },
+      {
+        "titel": "Een klant belt",
+        "start": 16.64,
+        "eind": 43.03
+      },
+      {
+        "titel": "De planning",
+        "start": 47.97,
+        "eind": 64.23
+      },
+      {
+        "titel": "Op de baan",
+        "start": 66.3,
+        "eind": 94.74
+      },
+      {
+        "titel": "De klant tekent",
+        "start": 97.58,
+        "eind": 120.53
+      },
+      {
+        "titel": "Meerwerk",
+        "start": 125.37,
+        "eind": 152.06
+      },
+      {
+        "titel": "Factureren",
+        "start": 155.25,
+        "eind": 185.96
+      },
+      {
+        "titel": "De volgende beurt",
+        "start": 192.38,
+        "eind": 213.92
+      },
+      {
+        "titel": "Elke ochtend",
+        "start": 217.39,
+        "eind": 227.49
+      },
+      {
+        "titel": "Slot",
+        "start": 230.58,
+        "eind": 237.35
+      }
+    ]
+  },
+  "cleanops-rondleiding-fr": {
+    "film": "cleanops",
+    "taal": "fr-BE",
+    "pagina": null,
+    "lengte": 232.28,
+    "uitvoering": "rondleiding",
+    "routes": [
+      "/planning",
+      "/offertes/meerwerk",
+      "/offertes",
+      "/facturatie",
+      "/facturen",
+      "/contracten"
+    ],
+    "app": {
+      "sha": "18ca4d0b7bdec9b0eb60f84a4bb24cd312e6d436",
+      "vuil": true
+    },
+    "titel": "Visite guidée de CleanOps : du coup de téléphone jusqu’à la facture, et le prochain passage",
+    "omschrijving": "Une visite de CleanOps : un client appelle, le travail arrive sur le tableau de planning, l’équipe travaille sur place avec l’application, le client signe, les travaux supplémentaires deviennent un devis, le bureau facture, et un contrat amène le prochain passage.",
+    "hash": "744617692d2abbc9",
+    "guid": null,
+    "hoofdstukken": [
+      {
+        "titel": "Ouverture",
+        "start": 2.13,
+        "eind": 14.24
+      },
+      {
+        "titel": "Un client appelle",
+        "start": 18.14,
+        "eind": 43.06
+      },
+      {
+        "titel": "Le planning",
+        "start": 48.01,
+        "eind": 63.43
+      },
+      {
+        "titel": "Sur le terrain",
+        "start": 65.49,
+        "eind": 92.23
+      },
+      {
+        "titel": "Le client signe",
+        "start": 95.06,
+        "eind": 117.09
+      },
+      {
+        "titel": "Les travaux supplémentaires",
+        "start": 121.92,
+        "eind": 147.77
+      },
+      {
+        "titel": "La facturation",
+        "start": 150.99,
+        "eind": 178.25
+      },
+      {
+        "titel": "Le prochain passage",
+        "start": 185.06,
+        "eind": 204.89
+      },
+      {
+        "titel": "Chaque matin",
+        "start": 208.48,
+        "eind": 218.51
+      },
+      {
+        "titel": "Fin",
+        "start": 221.59,
+        "eind": 228.26
+      }
+    ]
   }
 }

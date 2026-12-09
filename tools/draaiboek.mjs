@@ -41,6 +41,8 @@ const zoekveldKlaar = async (p) => {
 const venster = (p) => p.locator('.dxbl-modal:visible, [role=dialog]:visible').filter({ hasText: /\S/ }).last();
 
 // Een rij in een lijst, op een tekst die erin staat.
+// De dagroute in de rondleiding: enkel met de Google-sleutel op de hub (zie de scène 'dagroute'). Gemeten 09/12/2026: nog niet.
+const DAGROUTE_KLAAR = false;
 const rij = (p, tekst) => p.locator('.dxbl-grid-table tbody tr:visible', { hasText: tekst }).first();
 
 
@@ -851,6 +853,10 @@ export const FILMS = [
           nl: 'en ziet op elke kaart of de klant verwittigd is.',
           fr: 'et chaque carte indique si le client a été averti.',
         } },
+      // ⚠️ ACHTER DAGROUTE_KLAAR (09/12/2026): zonder Google-sleutel op de hub valt de scène, en een opname mag niet afhangen van een
+      // omgevingsvariabele in een kladmap. Staat de sleutel er (adm-platform/docs/api-routes.md, GoogleRoutes:ApiKey), zet dan
+      // DAGROUTE_KLAAR bovenaan op true en neem opnieuw op.
+      ...(DAGROUTE_KLAAR ? [
       { naam: 'dagroute', kop: { nl: 'De planning', fr: 'Le planning' },
         // ⚠️ OPTIMALE ROUTE VRAAGT DE GOOGLE-SLEUTEL OP DE HUB (adm-platform/docs/api-routes.md: zonder sleutel geeft elke aanvraag 503).
         //    Gemeten 09/12/2026: de hub antwoordt nog altijd NotConfigured, ook voor productie. Tot die sleutel er staat, toont het venster
@@ -867,6 +873,7 @@ export const FILMS = [
           nl: 'De dagroute zet de adressen van een chauffeur in de kortste volgorde.',
           fr: 'L’itinéraire optimal met les adresses d’un chauffeur dans l’ordre le plus court.',
         } },
+      ] : []),
 
       // 3 · Op de baan — de app, als Tom Verbeke (clips uit de simulator)
       { naam: 'app-dag', kop: { nl: 'Op de baan', fr: 'Sur le terrain' },
@@ -907,8 +914,9 @@ export const FILMS = [
           fr: 'Le travail terminé, l’application propose les heures à partir du temps mesuré.',
         } },
       { naam: 'app-nakijken', kop: { nl: 'De klant tekent', fr: 'Le client signe' },
-        doe: async (p) => { await toonClip(p, 'app-nakijken', 10); },
-        merk: /tabletclip-klaar/, aanloop: 3,
+        // Doel 9 en aanloop 4 (09/12/2026): met de echte Franse stem (4,5 s) stopte de clip op doel 10 / aanloop 3 net vóór "Signer".
+        doe: async (p) => { await toonClip(p, 'app-nakijken', 9); },
+        merk: /tabletclip-klaar/, aanloop: 4,
         rondleiding: {
           nl: 'De klant kijkt alles na, ook de tekst voor zijn factuur, en tekent op het toestel.',
           fr: 'Le client vérifie tout, y compris le texte de sa facture, et signe sur l’écran.',
