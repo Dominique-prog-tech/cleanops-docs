@@ -1059,7 +1059,7 @@
     "titel": "Rondleiding door CleanOps: van het telefoontje tot de factuur, en de volgende beurt",
     "omschrijving": "Een rondleiding door CleanOps: een klant belt, het werk komt op het planbord, de ploeg werkt ter plaatse met de app, de klant tekent, meerwerk wordt een offerte, het kantoor factureert, en een contract brengt de volgende beurt.",
     "hash": "7f668dea011cad29",
-    "guid": null,
+    "guid": "20b65a46-1b64-46a8-b056-02298a33c7d2",
     "hoofdstukken": [
       {
         "titel": "Opening",
@@ -1111,7 +1111,11 @@
         "start": 230.58,
         "eind": 237.35
       }
-    ]
+    ],
+    "thumbnail": "https://vz-a5b00b36-fda.b-cdn.net/20b65a46-1b64-46a8-b056-02298a33c7d2/thumbnail.jpg",
+    "gepubliceerdOp": "2026-12-09T20:03:18.898",
+    "gepubliceerdeHash": "7f668dea011cad29",
+    "embed": "https://iframe.mediadelivery.net/embed/791117/20b65a46-1b64-46a8-b056-02298a33c7d2"
   },
   "cleanops-rondleiding-fr": {
     "film": "cleanops",
@@ -1134,7 +1138,7 @@
     "titel": "Visite guidée de CleanOps : du coup de téléphone jusqu’à la facture, et le prochain passage",
     "omschrijving": "Une visite de CleanOps : un client appelle, le travail arrive sur le tableau de planning, l’équipe travaille sur place avec l’application, le client signe, les travaux supplémentaires deviennent un devis, le bureau facture, et un contrat amène le prochain passage.",
     "hash": "744617692d2abbc9",
-    "guid": null,
+    "guid": "ff79cbcb-4cb9-44b2-a090-1339a5c45f49",
     "hoofdstukken": [
       {
         "titel": "Ouverture",
@@ -1186,6 +1190,10 @@
         "start": 221.59,
         "eind": 228.26
       }
-    ]
+    ],
+    "thumbnail": "https://vz-a5b00b36-fda.b-cdn.net/ff79cbcb-4cb9-44b2-a090-1339a5c45f49/thumbnail.jpg",
+    "gepubliceerdOp": "2026-12-09T20:05:35.604",
+    "gepubliceerdeHash": "744617692d2abbc9",
+    "embed": "https://iframe.mediadelivery.net/embed/791117/ff79cbcb-4cb9-44b2-a090-1339a5c45f49"
   }
 }
