@@ -1,0 +1,38 @@
+<!doctype html>
+<!--
+  De app op een tablet, voor de rondleidingsfilm (draaiboek.mjs, film `cleanops`, uitvoering `rondleiding`) — 09/12/2026.
+  De filmmotor neemt enkel een browser op, en de CleanOps-app heeft geen webversie. Daarom speelt een scène een opname van de
+  iPad-simulator ("CleanOps iPad 13", liggend, 1376×1032 punten) af in dit kader, en neemt de motor die pagina op zoals elke
+  browserscène. Geen wijziging aan de motor nodig (proef 09/12/2026, 2 scènes, Mac-stem).
+    ?clip=app-dag-nl.mp4     een clip uit deze map (H.264, 30 b/s, omgezet met ffmpeg: zie draaiboek.mjs, toonClip)
+  #merk toont "tabletclip-klaar" zodra de clip zonder haperen kan spelen, of "tabletclip-FOUT"; het draaiboek wacht daarop
+  en start de clip pas dan (window.speelClip), zodat het eerste beeld niet zwart is.
+  De clips zelf staan NIET in git (geen mp4 in git, .gitignore); ze worden per opnameronde opnieuw gemaakt.
+-->
+<html lang="nl">
+<head>
+<meta charset="utf-8">
+<title>CleanOps</title>
+<style>
+  * { box-sizing: border-box; }
+  html, body { margin: 0; width: 1920px; height: 1080px; overflow: hidden; }
+  body { background: radial-gradient(1200px 700px at 50% 40%, #ffffff 0%, #f1f8f7 70%, #e3f2ef 100%);
+         display: grid; place-items: center; }
+  /* 90 % van de schermgrootte van de simulator: rond het toestel blijft lucht, ook onder en boven. */
+  .toestel { background: #16191d; border-radius: 40px; padding: 20px; box-shadow: 0 28px 56px rgba(0, 0, 0, .22); }
+  video { display: block; width: 1238px; height: 929px; border-radius: 18px; background: #000; }
+  #merk { position: absolute; left: -9999px; }
+</style>
+</head>
+<body>
+<div class="toestel"><video id="v" muted playsinline preload="auto"></video></div>
+<span id="merk"></span>
+<script>
+  const q = new URLSearchParams(location.search), v = document.getElementById('v');
+  v.src = q.get('clip');
+  v.addEventListener('canplaythrough', () => { document.getElementById('merk').textContent = 'tabletclip-klaar'; }, { once: true });
+  v.addEventListener('error', () => { document.getElementById('merk').textContent = 'tabletclip-FOUT'; });
+  window.speelClip = () => v.play();
+</script>
+</body>
+</html>

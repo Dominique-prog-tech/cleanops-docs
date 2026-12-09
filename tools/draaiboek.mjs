@@ -13,6 +13,7 @@
 // ⚠️ "Aan de slag" BEWAART NIETS. De scène 'bewaren' wijzigt de naam enkel om de vraag "Toch weggaan?" te tonen; de film
 // eindigt met die wijziging onbewaard, en de browser sluit.
 
+import { existsSync } from 'node:fs';
 import { BASIS } from './aansturing.mjs';
 import { beweegNaar, klik, tabblad } from '/Users/dominique/projects/adm-appkit/tools/schermmachinerie/browser.mjs';
 
@@ -41,6 +42,60 @@ const venster = (p) => p.locator('.dxbl-modal:visible, [role=dialog]:visible').f
 
 // Een rij in een lijst, op een tekst die erin staat.
 const rij = (p, tekst) => p.locator('.dxbl-grid-table tbody tr:visible', { hasText: tekst }).first();
+
+
+// ── Hulp voor de rondleiding (film `cleanops`, 09/12/2026) ─────────────────────────────────────────────────────────────
+// De schermtaal uit de cultuurcookie, zoals bij CreditSoft. Een kaart of tabletclip is een file://-pagina zonder <html lang> van de
+// app, dus fr(p) kan daar niet. Geen terugval: een onbekende waarde laat de scène vallen.
+async function taalUitCookie(p) {
+  const k = (await p.context().cookies()).find(c => c.name === '.AspNetCore.Culture');
+  const w = decodeURIComponent(k?.value ?? '');
+  if (/fr-BE/.test(w)) return 'fr';
+  if (/nl-BE/.test(w)) return 'nl';
+  throw new Error(`taal van de opname onbekend (cultuurcookie: "${w}")`);
+}
+
+// De link op de slotkaart: het gesprek van twintig minuten. Vaste adressen op cleanops.eu, live sinds 09/12/2026 17:26 (content-hub,
+// cleanops-website c9ad39d: 302 naar /demo/ en /fr/demo/). Zonder https:// en zonder slash op het einde: leesbaar en over te tikken.
+const RONDLEIDING_LINK = { nl: 'www.cleanops.eu/gesprek', fr: 'www.cleanops.eu/fr/entretien' };
+const KAARTEN = new URL('./filmkaarten/', import.meta.url).pathname;
+async function toonKaart(p, soort) {
+  const taal = await taalUitCookie(p);
+  await p.goto(`file://${KAARTEN}kaart.html?soort=${soort}&taal=${taal}&link=${encodeURIComponent(RONDLEIDING_LINK[taal])}`);
+  await p.locator('.kaart[data-klaar="ja"]').waitFor({ timeout: 5000 });
+  await p.mouse.move(1900, 1060);                          // de cursor uit het midden van de kaart
+  await p.waitForTimeout(900);                             // de kaart schuift in (0,9 s)
+}
+
+// De app op een tablet: een clip uit de iPad-simulator in filmclips/tablet.html (zie daar). Per scène en per taal één clip,
+// `<naam>-<taal>.mp4`. Een ontbrekende clip is een FOUT, geen lege scène: de ronde stopt en zegt welke.
+// Een clip maken (de app draait in de simulator, als Tom Verbeke, in de taal van de film):
+//   xcrun simctl io <udid> recordVideo --codec=h264 --force ruw.mp4          (stoppen met Ctrl-C)
+//   ffmpeg -i ruw.mp4 -vf "fps=30,scale=1376:1032:flags=lanczos" -c:v libx264 -crf 16 -pix_fmt yuv420p -an filmclips/app-dag-nl.mp4
+// ⚠️ De simulator neemt op met een wisselende beeldsnelheid (± 6 b/s bij stilstand) en een draai-tag: fps=30 en scale zetten dat recht.
+const CLIPS = new URL('./filmclips/', import.meta.url).pathname;
+async function toonClip(p, naam) {
+  const clip = `${naam}-${await taalUitCookie(p)}.mp4`;
+  if (!existsSync(`${CLIPS}${clip}`)) throw new Error(`tabletclip ${clip} ontbreekt in ${CLIPS} — eerst opnemen in de simulator`);
+  await p.goto(`file://${CLIPS}tablet.html?clip=${encodeURIComponent(clip)}`);
+  await p.locator('#merk').filter({ hasText: /tabletclip-(klaar|FOUT)/ }).waitFor({ state: 'attached', timeout: 10000 });
+  if (/FOUT/.test(await p.locator('#merk').textContent())) throw new Error(`tabletclip ${clip} speelt niet`);
+  await p.mouse.move(1900, 1060);
+  await p.evaluate(() => window.speelClip());
+  await p.waitForTimeout(400);
+}
+
+// De gegevens van de rondleiding per taal (DemoDataGenerator, sinds 09/12/2026 met Toms dag van vandaag). NL: Tuincentrum De Linde
+// (gsm 0471 23 45 67, contract met uitvoerder Pieter Claeys); FR: Dubois Marie aan de lijn (gsm 0478 12 34 56) en Résidence Les
+// Tilleuls voor het contract en de facturatie. Het planbord en de dagroute zijn in beide talen die van Tom Verbeke.
+const rondleiding = async (p) => (await taalUitCookie(p)) === 'fr'
+  ? { zoek: '0478 12', aanDeLijn: 'Dubois Marie', omschrijving: 'La fosse septique déborde', instructies: 'Appeler en arrivant, la clé est chez la voisine.',
+      klant: 'Résidence Les Tilleuls', kort: 'Tilleuls' }
+  : { zoek: '0471 23', aanDeLijn: 'Tuincentrum De Linde', omschrijving: 'Wateroverlast: de put loopt over', instructies: 'Bellen bij aankomst, de sleutel ligt aan het onthaal.',
+      klant: 'Tuincentrum De Linde', kort: 'Linde' };
+
+// De dag op het planbord als in data-cel ("Tom Verbeke|09/12"), naar de klok van de Mac — dezelfde als die van de lokale app.
+const bordDag = (d = new Date()) => `${String(d.getDate()).padStart(2, '0')}/${String(d.getMonth() + 1).padStart(2, '0')}`;
 
 export const FILMS = [
   // ── 1. AAN DE SLAG (proeffilm, 26/10/2026) ─────────────────────────────────────────────────────────────────────
@@ -664,6 +719,351 @@ export const FILMS = [
         merk: /(Factuur|Facture) 2026\d{4}/,
         nl: 'Factuur boeken geeft de factuur haar nummer. CleanOps opent ze meteen, met het afdrukvoorbeeld om ze te mailen of te downloaden.',
         fr: 'Comptabiliser donne son numéro à la facture. CleanOps l’ouvre aussitôt, avec l’aperçu pour l’envoyer par e-mail ou la télécharger.' },
+    ],
+  }],
+  // ── DE RONDLEIDING (09/12/2026) ────────────────────────────────────────────────────────────────────────────────────
+  // ± 3½ min voor een prospect die ja zei op een eerste contact, meegestuurd in een persoonlijk bericht. Scenario:
+  // content-hub/merken/cleanops/rondleiding-film.md, NL en FR goedgekeurd door Dominique op 09/12/2026. ⚠️ DE ZINNEN STAAN ER
+  // LETTERLIJK; wijzig ze daar, niet hier. Een scenarioalinea is over meerdere scènes verdeeld, op een zinsgrens (in hoofdstuk 2 één
+  // keer op een komma: slepen / verwittigd), omdat de stem pas begint als de handeling klaar is.
+  //
+  // Opnemen:  node tools/films.mjs cleanops --uitvoering=rondleiding [--taal=fr]
+  // Als Demo kantoor, niet als beheerder: zie films-instellingen.mjs. Merkkaart en slotkaart: filmkaarten/kaart.html.
+  // De app (hoofdstuk 3, 4 en het begin van 5): clips uit de iPad-simulator in filmclips/tablet.html — zie toonClip hierboven.
+  //
+  // ⚠️ VÓÓR ELKE TAAL EEN VERSE DEMO ("Demo vullen"), want de film wijzigt gegevens (een werkorder ingepland, een klant op OK,
+  //    een factuur verstuurd), en daarna de voorbereiding: tools/film-voorbereiding.mjs (uurtarief en rappelwachttijd op de
+  //    bedrijfsfiche, de factuur voor Hoeve Ter Beke, de app-clips). Het werkorderpaneel van hoofdstuk 1 bewaart NIETS.
+  ['cleanops', {
+    pagina: null,                                  // hoort op cleanops.eu/rondleiding/, niet in de handleiding
+    titel: {
+      nl: 'Rondleiding door CleanOps: van het telefoontje tot de factuur, en de volgende beurt',
+      fr: 'Visite guidée de CleanOps : du coup de téléphone jusqu’à la facture, et le prochain passage',
+    },
+    omschrijving: {
+      nl: 'Een rondleiding door CleanOps: een klant belt, het werk komt op het planbord, de ploeg werkt ter plaatse met de app, de '
+        + 'klant tekent, meerwerk wordt een offerte, het kantoor factureert, en een contract brengt de volgende beurt.',
+      fr: 'Une visite de CleanOps : un client appelle, le travail arrive sur le tableau de planning, l’équipe travaille sur place avec '
+        + 'l’application, le client signe, les travaux supplémentaires deviennent un devis, le bureau facture, et un contrat amène le '
+        + 'prochain passage.',
+    },
+    uitvoeringen: {
+      rondleiding: { stem: true, talen: [{ ui: 'nl-BE', tekst: 'nl' }, { ui: 'fr-BE', tekst: 'fr' }] },
+    },
+    scenes: [
+      { naam: 'opening', kop: { nl: 'Opening', fr: 'Ouverture' },
+        doe: async (p) => { await toonKaart(p, 'opening-merk'); },
+        merk: /CleanOps/,
+        rondleiding: {
+          nl: 'CleanOps is software voor ruim- en rioolreinigingsdiensten in België en Nederland. In een paar minuten ziet u hoe een opdracht erin loopt: van het telefoontje tot de factuur.',
+          fr: 'CleanOps est un logiciel pour les entreprises de débouchage et d’assainissement, en Belgique et aux Pays-Bas. En quelques minutes, vous allez voir comment une intervention y avance : du coup de téléphone jusqu’à la facture.',
+        } },
+
+      // 1 · Een klant belt — het paneel Nieuwe werkorder, NIET bewaard (de scène 'bord' sluit het met Weggaan).
+      { naam: 'nieuw', kop: { nl: 'Een klant belt', fr: 'Un client appelle' },
+        doe: async (p) => {
+          await p.goto(`${BASIS}/planning`); await p.waitForSelector('.pb-bord', { timeout: 15000 }); await p.waitForTimeout(900);
+          await klik(p, p.getByRole('button', { name: /^(Nieuwe werkorder|Nouvel ordre de travail)$/ }));
+          await p.getByPlaceholder(/Naam, telefoon of klantnummer|Nom, téléphone ou numéro de client/).first().waitFor({ state: 'visible', timeout: 10000 });
+          await p.waitForTimeout(500);
+        },
+        merk: /Voor welke klant\?|Pour quel client \?/,
+        rondleiding: {
+          nl: 'Alles begint met een telefoontje.',
+          fr: 'Tout commence par un coup de téléphone.',
+        } },
+      { naam: 'klant', kop: { nl: 'Een klant belt', fr: 'Un client appelle' },
+        doe: async (p) => {
+          const r = await rondleiding(p);
+          await klik(p, p.getByPlaceholder(/Naam, telefoon of klantnummer|Nom, téléphone ou numéro de client/).first());
+          await p.keyboard.type(r.zoek, { delay: 80 });
+          const kies = p.getByRole('button', { name: /^(kies|choisir)$/ }).first();
+          await kies.waitFor({ state: 'visible', timeout: 10000 }); await p.waitForTimeout(700);
+          await klik(p, kies); await p.waitForTimeout(900);
+          await klik(p, p.locator('.dxbl-fl-item', { hasText: /^\s*(Omschrijving|Description)/ }).locator('input').first());
+          await p.keyboard.type(r.omschrijving, { delay: 28 });
+          await klik(p, p.locator('.dxbl-fl-item', { hasText: /Instructies werknemer|Instructions au collaborateur/ }).locator('textarea').first());
+          await p.keyboard.type(r.instructies, { delay: 20 });
+          await p.waitForTimeout(400);
+        },
+        merk: /Tuincentrum De Linde|Dubois Marie/,
+        rondleiding: {
+          nl: 'Zonder het planbord te verlaten, vindt u de klant op zijn telefoonnummer en noteert u het werk: een omschrijving voor de factuur, instructies voor de chauffeur.',
+          fr: 'Sans quitter le tableau de planning, vous retrouvez le client par son numéro et vous notez le travail : une description pour la facture, des instructions pour le chauffeur.',
+        } },
+      { naam: 'dringend', kop: { nl: 'Een klant belt', fr: 'Un client appelle' },
+        doe: async (p) => { await klik(p, p.getByText(/^(Dringend|Urgent)$/).first()); await p.waitForTimeout(600); },
+        merk: /Dringend|Urgent/,
+        rondleiding: {
+          nl: 'Moet het snel, dan vinkt u Dringend aan.',
+          fr: 'Si c’est pressé, vous cochez Urgent.',
+        } },
+
+      // 2 · De planning
+      { naam: 'bord', kop: { nl: 'De planning', fr: 'Le planning' },
+        doe: async (p) => {
+          // Het paneel dicht ZONDER bewaren: Annuleren vraagt "Niet bewaard — Toch weggaan?".
+          await klik(p, p.getByRole('button', { name: /^(Annuleren|Annuler)$/ }).last());
+          const weg = p.getByRole('button', { name: /^(Weggaan|Quitter)$/ });
+          if (await weg.waitFor({ state: 'visible', timeout: 3000 }).then(() => true, () => false)) { await p.waitForTimeout(400); await klik(p, weg); }
+          await p.waitForTimeout(700);
+          await beweegNaar(p, p.locator('.pb-kenteken', { hasText: '1-DEM-002' }).first());
+        },
+        merk: /1-DEM-002/,                               // het kenteken onder Tom Verbeke: data, geen schermtitel
+        rondleiding: {
+          nl: 'Op het planbord ziet u de week, per medewerker en zijn voertuig.',
+          fr: 'Le tableau de planning montre la semaine, par collaborateur et par véhicule.',
+        } },
+      { naam: 'slepen', kop: { nl: 'De planning', fr: 'Le planning' },
+        // Janssens Koen (Nog in te plannen) naar Pieter Claeys, op de eerste dag na vandaag die het bord toont (anders vandaag).
+        doe: async (p) => {
+          const telling = () => p.locator('.pb-voorraad .pb-telling').textContent().then(t => Number(t.trim()));
+          const voor = await telling();
+          const cellen = await p.locator('[data-cel^="Pieter Claeys|"]').evaluateAll(a => a.map(x => x.dataset.cel));
+          const vandaag = `Pieter Claeys|${bordDag()}`;
+          const doel = cellen[cellen.indexOf(vandaag) + 1] ?? vandaag;
+          const kaart = p.locator('.pb-vkaart', { hasText: 'Janssens Koen' }).first();
+          await beweegNaar(p, kaart);
+          await kaart.dragTo(p.locator(`[data-cel="${doel}"]`));
+          await p.waitForFunction(n => Number(document.querySelector('.pb-voorraad .pb-telling')?.textContent.trim()) === n, voor - 1, { timeout: 10000 });
+          await p.waitForTimeout(800);
+        },
+        merk: /Afvoer keuken ontstoppen/,
+        rondleiding: {
+          nl: 'U sleept het werk naar een dag,',
+          fr: 'Vous glissez le travail vers un jour,',
+        } },
+      { naam: 'verwittigd', kop: { nl: 'De planning', fr: 'Le planning' },
+        // Van Damme Els staat in de demo op NOK (DemoDataGenerator, Toms dag van vandaag); één klik zet haar op OK.
+        doe: async (p) => {
+          const knop = p.locator('.pb-kaart', { hasText: 'Van Damme Els' }).locator('[data-verwittigd][data-ok="false"]').first();
+          await beweegNaar(p, knop); await p.waitForTimeout(500);
+          await klik(p, knop);
+          await p.locator('.pb-kaart', { hasText: 'Van Damme Els' }).locator('[data-verwittigd][data-ok="true"]').first().waitFor({ timeout: 10000 });
+          await p.waitForTimeout(600);
+        },
+        merk: /Van Damme Els/,
+        rondleiding: {
+          nl: 'en ziet op elke kaart of de klant verwittigd is.',
+          fr: 'et chaque carte indique si le client a été averti.',
+        } },
+      { naam: 'dagroute', kop: { nl: 'De planning', fr: 'Le planning' },
+        // ⚠️ OPTIMALE ROUTE VRAAGT DE GOOGLE-SLEUTEL OP DE HUB (adm-platform/docs/api-routes.md: zonder sleutel geeft elke aanvraag 503).
+        //    Gemeten 09/12/2026: de hub antwoordt nog altijd NotConfigured, ook voor productie. Tot die sleutel er staat, toont het venster
+        //    "De routeberekening is nog niet ingesteld" — en dan hoort deze scène niet in een opname (zie de melding van de sessie).
+        doe: async (p) => {
+          await klik(p, p.locator(`[data-route="Tom Verbeke|${bordDag()}"]`));
+          await p.locator('[data-dagroute-knop="optimaal"]').waitFor({ state: 'visible', timeout: 10000 }); await p.waitForTimeout(900);
+          await klik(p, p.locator('[data-dagroute-knop="optimaal"]'));
+          await p.locator('[data-dagroute-totaal]').waitFor({ state: 'visible', timeout: 15000 });
+          await p.waitForTimeout(700);
+        },
+        merk: /Dagroute van Tom Verbeke|Itinéraire du jour de Tom Verbeke/,
+        rondleiding: {
+          nl: 'De dagroute zet de adressen van een chauffeur in de kortste volgorde.',
+          fr: 'L’itinéraire optimal met les adresses d’un chauffeur dans l’ordre le plus court.',
+        } },
+
+      // 3 · Op de baan — de app, als Tom Verbeke (clips uit de simulator)
+      { naam: 'app-dag', kop: { nl: 'Op de baan', fr: 'Sur le terrain' },
+        doe: async (p) => { await toonClip(p, 'app-dag'); },
+        merk: /tabletclip-klaar/,
+        rondleiding: {
+          nl: 'De ploeg ziet haar dag in de app, met de route naar elke klant.',
+          fr: 'L’équipe voit sa journée dans l’application, avec l’itinéraire vers chaque client.',
+        } },
+      { naam: 'app-teller', kop: { nl: 'Op de baan', fr: 'Sur le terrain' },
+        doe: async (p) => { await toonClip(p, 'app-teller'); },
+        merk: /tabletclip-klaar/,
+        rondleiding: {
+          nl: 'Ter plaatse loopt de teller.',
+          fr: 'Sur place, le chrono tourne.',
+        } },
+      { naam: 'app-attest', kop: { nl: 'Op de baan', fr: 'Sur le terrain' },
+        doe: async (p) => { await toonClip(p, 'app-attest'); },
+        merk: /tabletclip-klaar/,
+        rondleiding: {
+          nl: 'De medewerker neemt foto\'s, vult het verwerkingsattest in en schrijft het cameraverslag.',
+          fr: 'Le collaborateur prend des photos, remplit l’attestation de traitement et rédige le rapport caméra.',
+        } },
+      { naam: 'app-offline', kop: { nl: 'Op de baan', fr: 'Sur le terrain' },
+        doe: async (p) => { await toonClip(p, 'app-offline'); },
+        merk: /tabletclip-klaar/,
+        rondleiding: {
+          nl: 'Ook zonder bereik, in een kelder: alles vertrekt zodra er weer verbinding is.',
+          fr: 'Même sans réseau, au fond d’une cave : tout part dès que la connexion revient.',
+        } },
+
+      // 4 · De klant tekent — ⚠️ het urenvoorstel vraagt een uurtarief of starttarief op de bedrijfsfiche (film-voorbereiding.mjs).
+      { naam: 'app-uren', kop: { nl: 'De klant tekent', fr: 'Le client signe' },
+        doe: async (p) => { await toonClip(p, 'app-uren'); },
+        merk: /tabletclip-klaar/,
+        rondleiding: {
+          nl: 'Is het werk klaar, dan stelt de app de uren voor uit de gemeten tijd.',
+          fr: 'Le travail terminé, l’application propose les heures à partir du temps mesuré.',
+        } },
+      { naam: 'app-nakijken', kop: { nl: 'De klant tekent', fr: 'Le client signe' },
+        doe: async (p) => { await toonClip(p, 'app-nakijken'); },
+        merk: /tabletclip-klaar/,
+        rondleiding: {
+          nl: 'De klant kijkt alles na, ook de tekst voor zijn factuur, en tekent op het toestel.',
+          fr: 'Le client vérifie tout, y compris le texte de sa facture, et signe sur l’écran.',
+        } },
+      { naam: 'app-getekend', kop: { nl: 'De klant tekent', fr: 'Le client signe' },
+        doe: async (p) => { await toonClip(p, 'app-getekend'); },
+        merk: /tabletclip-klaar/,
+        rondleiding: {
+          nl: 'Meteen is er een getekende leveringsbon, en staat de werkorder klaar om te factureren.',
+          fr: 'Un bon de livraison signé est créé aussitôt, et l’ordre de travail est prêt à être facturé.',
+        } },
+
+      // 5 · Meerwerk — het voorstel komt uit de app-clip (Tom stelt het voor bij Tuincentrum De Linde); op kantoor wordt het een offerte.
+      { naam: 'app-meerwerk', kop: { nl: 'Meerwerk', fr: 'Les travaux supplémentaires' },
+        doe: async (p) => { await toonClip(p, 'app-meerwerk'); },
+        merk: /tabletclip-klaar/,
+        rondleiding: {
+          nl: 'Ziet de ploeg werk dat niet in de opdracht stond, dan stelt ze het voor in de app, met foto\'s.',
+          fr: 'Si l’équipe découvre un travail qui n’était pas prévu, elle le propose dans l’application, photos à l’appui.',
+        } },
+      { naam: 'meerwerk-offerte', kop: { nl: 'Meerwerk', fr: 'Les travaux supplémentaires' },
+        // De offerte in Concept die het voorstel uit de app werd; het menu Meer… open op "Offerte online…" (niet aangeklikt).
+        doe: async (p) => {
+          await p.goto(`${BASIS}/offertes/meerwerk`); await p.waitForLoadState('networkidle');
+          const r = rij(p, 'Tuincentrum De Linde');
+          await r.waitFor({ state: 'visible', timeout: 15000 }); await beweegNaar(p, r); await r.dblclick();
+          await p.getByText(/Meerwerk uit de app op werkorder|Travaux supplémentaires de l.application/).first().waitFor({ timeout: 15000 });
+          await p.waitForTimeout(800);
+          await klik(p, p.getByRole('button', { name: /^(Meer…|Plus…)$/ }).first()); await p.waitForTimeout(500);
+          await beweegNaar(p, p.getByText(/^(Offerte online…|Devis en ligne…)$/).first());
+        },
+        merk: /Meerwerk uit de app op werkorder|Travaux supplémentaires de l.application/,
+        rondleiding: {
+          nl: 'Op kantoor wordt het een offerte: u vult de prijzen in en zet ze online.',
+          fr: 'Au bureau, cela devient un devis : vous complétez les prix et vous le mettez en ligne.',
+        } },
+      { naam: 'online-aanvaard', kop: { nl: 'Meerwerk', fr: 'Les travaux supplémentaires' },
+        // ⚠️ VRAAGT EEN OFFERTE DIE ONLINE AANVAARD IS (de groene regel "Online aanvaard door …"): zie film-voorbereiding.mjs.
+        doe: async (p) => {
+          await p.keyboard.press('Escape');
+          await p.goto(`${BASIS}/offertes`); await zoekveldKlaar(p);
+          const r = p.locator('.dxbl-grid-table tbody tr:visible', { hasText: 'Tuincentrum De Linde' }).filter({ hasText: /Aanvaard|Accepté/ }).first();
+          await beweegNaar(p, r); await r.dblclick();
+          await p.getByText(/Online aanvaard door|Accepté en ligne par/).first().waitFor({ timeout: 15000 });
+          await p.waitForTimeout(800);
+          await klik(p, p.getByRole('button', { name: /^(Meer…|Plus…)$/ }).first()); await p.waitForTimeout(500);
+          await beweegNaar(p, p.getByText(/^(Werkorder maken|Créer un ordre de travail)$/).first());
+        },
+        merk: /Online aanvaard door|Accepté en ligne par/,
+        rondleiding: {
+          nl: 'De klant aanvaardt ze met zijn naam, en u maakt er een nieuwe werkorder van.',
+          fr: 'Le client l’accepte en indiquant son nom, et vous en faites un nouvel ordre de travail.',
+        } },
+
+      // 6 · Factureren
+      { naam: 'facturatie', kop: { nl: 'Factureren', fr: 'La facturation' },
+        doe: async (p) => {
+          await p.keyboard.press('Escape');
+          await p.goto(`${BASIS}/facturatie`);
+          const r = rij(p, (await rondleiding(p)).klant);
+          await r.waitFor({ state: 'visible', timeout: 15000 }); await p.waitForTimeout(600); await beweegNaar(p, r);
+        },
+        merk: /Tuincentrum De Linde|Résidence Les Tilleuls/,
+        rondleiding: {
+          nl: 'Op Facturatie staat per klant het uitgevoerde werk.',
+          fr: 'Dans Facturation, le travail exécuté est classé par client.',
+        } },
+      { naam: 'ontbreekt', kop: { nl: 'Factureren', fr: 'La facturation' },
+        doe: async (p) => {
+          await klik(p, rij(p, (await rondleiding(p)).klant).getByRole('button', { name: /^(Factureren…|Facturer…)$/ }));
+          await venster(p).waitFor({ state: 'visible', timeout: 10000 }); await p.waitForTimeout(900);
+          await beweegNaar(p, venster(p).getByText(/cameraverslag ontbreekt|rapport caméra manquant/).first());
+        },
+        merk: /cameraverslag ontbreekt|rapport caméra manquant/,
+        rondleiding: {
+          nl: 'Ontbreekt er een attest of een cameraverslag, dan ziet u dat in het rood.',
+          fr: 'S’il manque une attestation ou un rapport caméra, vous le voyez en rouge.',
+        } },
+      { naam: 'versturen', kop: { nl: 'Factureren', fr: 'La facturation' },
+        // De factuur voor Hoeve Ter Beke (Peppol, 0208:0123457145) zet film-voorbereiding.mjs klaar. In Development simuleert CleanOps
+        // de aflevering: er vertrekt niets.
+        doe: async (p) => {
+          await p.keyboard.press('Escape'); await p.waitForTimeout(400);
+          await p.goto(`${BASIS}/facturen`); await zoekveldKlaar(p);
+          const r = p.locator('.dxbl-grid-table tbody tr:visible', { hasText: 'Hoeve Ter Beke' }).first();
+          await beweegNaar(p, r); await r.dblclick();
+          await klik(p, p.getByRole('button', { name: /^(Versturen…|Envoyer…)$/ }).first());
+          await p.getByText(/Via Peppol versturen|Envoyer par Peppol/).first().waitFor({ timeout: 15000 });
+          await p.waitForTimeout(700);
+        },
+        merk: /Via Peppol versturen|Envoyer par Peppol/,
+        rondleiding: {
+          nl: 'Versturen kiest zelf de weg: via Peppol naar een onderneming op het netwerk, anders per mail met de pdf.',
+          fr: 'Envoyer choisit lui-même la voie : par Peppol vers une entreprise présente sur le réseau, sinon par e-mail avec le PDF.',
+        } },
+      { naam: 'afgeleverd', kop: { nl: 'Factureren', fr: 'La facturation' },
+        doe: async (p) => {
+          // De knop in het venster heet "Versturen"; het venster zelf "Via Peppol versturen — Factuur …" (PeppolVenster).
+          await klik(p, venster(p).getByRole('button', { name: /^(Versturen|Envoyer)$/ }));
+          await p.getByText(/Peppol\s*:\s*(Afgeleverd|Remis)/).first().waitFor({ timeout: 20000 });
+          await p.waitForTimeout(900);
+        },
+        merk: /Peppol\s*:\s*(Afgeleverd|Remis)/,
+        rondleiding: {
+          nl: 'Het attest kan mee met de factuurmail.',
+          fr: 'L’attestation peut partir avec la facture.',
+        } },
+
+      // 7 · De volgende beurt — het voorbeeldcontract met uitvoerder Pieter Claeys (DemoDataGenerator, 09/12/2026)
+      { naam: 'contract', kop: { nl: 'De volgende beurt', fr: 'Le prochain passage' },
+        doe: async (p) => {
+          // Eerst zoeken: zonder zoekterm stond de rij van De Linde wel in de tabel, maar niet "zichtbaar" voor Playwright (repetitie 09/12/2026).
+          const d = await rondleiding(p);
+          await p.goto(`${BASIS}/contracten`); await zoekveldKlaar(p);
+          await p.keyboard.type(d.kort, { delay: 110 }); await p.waitForTimeout(1200);
+          const r = rij(p, d.klant);
+          await beweegNaar(p, r); await r.dblclick();
+          await p.waitForSelector('.adm-fiche', { timeout: 15000 }); await p.waitForTimeout(900);
+          await beweegNaar(p, p.locator('.adm-fiche').getByText(/^(Ritme en planning|Rythme.*)$/).first());
+        },
+        // De berekende volgende beurten: data. De uitvoerder (Pieter Claeys) staat in een invoerveld, en dat leest een merkteken niet.
+        merk: /(Volgende beurten|Prochains passages)\s*:\s*\d{2}\/\d{2}\/20\d{2}/,
+        rondleiding: {
+          nl: 'Komt u geregeld terug, voor een put of een vetput, dan legt een contract het ritme vast.',
+          fr: 'Si vous revenez régulièrement, pour une fosse ou un dégraisseur, un contrat fixe la fréquence.',
+        } },
+      { naam: 'beurten', kop: { nl: 'De volgende beurt', fr: 'Le prochain passage' },
+        doe: async (p) => { await beweegNaar(p, p.locator('.adm-fiche').getByText(/\d{2}\/\d{2}\/20\d{2}/).last()); },
+        merk: /\d{2}\/\d{2}\/20\d{2}/,
+        rondleiding: {
+          nl: 'CleanOps maakt de werkorders voor de komende beurten zelf, telkens negentig dagen vooruit.',
+          fr: 'CleanOps crée lui-même les ordres de travail des prochains passages, toujours quatre-vingt-dix jours à l’avance.',
+        } },
+      { naam: 'uitvoerder', kop: { nl: 'De volgende beurt', fr: 'Le prochain passage' },
+        doe: async (p) => { await klik(p, tabblad(p, /^\s*(Werkorders|Ordres de travail)\b/)); await p.waitForTimeout(1300); },
+        merk: /PCL|Pieter Claeys/,
+        rondleiding: {
+          nl: 'Met een vaste uitvoerder staan ze meteen in zijn rij op het planbord.',
+          fr: 'Avec un exécutant attitré, ils arrivent directement sur sa ligne du planning.',
+        } },
+
+      // 8 · Elke ochtend — ⚠️ "Toe aan een volgende rappel" is enkel gevuld met rappelwachttijd 0 (film-voorbereiding.mjs).
+      { naam: 'dashboard', kop: { nl: 'Elke ochtend', fr: 'Chaque matin' },
+        doe: async (p) => { await p.goto(`${BASIS}/`); await p.waitForLoadState('networkidle'); await p.waitForTimeout(1200); },
+        merk: /Camping Zonnedal/,                        // de post die toe is aan een volgende rappel: data
+        rondleiding: {
+          nl: 'En elke ochtend toont het dashboard wat er ligt: het werk van vandaag, wat nog ingepland moet worden, wat te factureren is, en wie toe is aan een volgende rappel.',
+          fr: 'Et chaque matin, le tableau de bord montre ce qui vous attend : le travail du jour, ce qui reste à planifier, ce qui est à facturer, et qui est prêt pour un rappel suivant.',
+        } },
+
+      // 9 · Slot
+      { naam: 'slot', kop: { nl: 'Slot', fr: 'Fin' },
+        doe: async (p) => { await toonKaart(p, 'slot'); },
+        merk: /CleanOps/,
+        aanloop: 1.2, adem: 2.5,
+        rondleiding: {
+          nl: 'De alles-in-één tool voor uw ruimdienst. Wilt u zien hoe dit voor uw bedrijf werkt? Plan een gesprek van twintig minuten.',
+          fr: 'L’outil tout-en-un pour votre entreprise de débouchage. Vous voulez voir ce que cela donnerait chez vous ? Prenons vingt minutes pour en parler.',
+        } },
     ],
   }],
 ];

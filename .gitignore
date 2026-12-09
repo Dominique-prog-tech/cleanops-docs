@@ -9,3 +9,5 @@ Thumbs.db
 tools/.films-uit/
 tools/.films-stem/
 _appkit
+# De simulatorclips voor de rondleiding (tools/filmclips/tablet.html): per opnameronde opnieuw gemaakt, niet in git.
+tools/filmclips/*.mp4
