@@ -1069,6 +1069,8 @@ export const FILMS = [
         rondleiding: {
           nl: 'En elke ochtend toont het dashboard wat er ligt: het werk van vandaag, wat nog ingepland moet worden, wat te factureren is, en wie toe is aan een volgende rappel.',
           fr: 'Et chaque matin, le tableau de bord montre ce qui vous attend : le travail du jour, ce qui reste à planifier, ce qui est à facturer, et qui est prêt pour un rappel suivant.',
+          // ⚠️ UITSPRAAK (10/12/2026): de huisstem zei "rappppel". De ondertitel blijft "rappel"; enkel de stem leest dit.
+          uitspraak: { nl: 'En elke ochtend toont het dashboard wat er ligt: het werk van vandaag, wat nog ingepland moet worden, wat te factureren is, en wie toe is aan een volgende rappèl.' },
         } },
 
       // 9 · Slot
