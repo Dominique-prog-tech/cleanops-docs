@@ -1042,7 +1042,7 @@
     "film": "cleanops",
     "taal": "nl-BE",
     "pagina": null,
-    "lengte": 241.36,
+    "lengte": 243.52,
     "uitvoering": "rondleiding",
     "routes": [
       "/planning",
@@ -1053,69 +1053,70 @@
       "/contracten"
     ],
     "app": {
-      "sha": "18ca4d0b7bdec9b0eb60f84a4bb24cd312e6d436",
+      "sha": "6f7ae2e75e8c1a38e2d7bb68be910e7067c184ce",
       "vuil": true
     },
     "titel": "Rondleiding door CleanOps: van het telefoontje tot de factuur, en de volgende beurt",
     "omschrijving": "Een rondleiding door CleanOps: een klant belt, het werk komt op het planbord, de ploeg werkt ter plaatse met de app, de klant tekent, meerwerk wordt een offerte, het kantoor factureert, en een contract brengt de volgende beurt.",
-    "hash": "7f668dea011cad29",
-    "guid": "20b65a46-1b64-46a8-b056-02298a33c7d2",
+    "hash": "b4911f7ba899a650",
+    "guid": "9f8bbee1-c717-42e8-8161-d02ff2fc453e",
     "hoofdstukken": [
       {
         "titel": "Opening",
-        "start": 2.13,
-        "eind": 12.76
+        "start": 2.14,
+        "eind": 12.77
       },
       {
         "titel": "Een klant belt",
-        "start": 16.64,
-        "eind": 43.03
+        "start": 16.67,
+        "eind": 43.04
       },
       {
         "titel": "De planning",
-        "start": 47.97,
-        "eind": 64.23
+        "start": 48,
+        "eind": 64.27
       },
       {
         "titel": "Op de baan",
-        "start": 66.3,
+        "start": 66.29,
         "eind": 94.74
       },
       {
         "titel": "De klant tekent",
         "start": 97.58,
-        "eind": 120.53
+        "eind": 121.54
       },
       {
         "titel": "Meerwerk",
-        "start": 125.37,
-        "eind": 152.06
+        "start": 126.38,
+        "eind": 153.35
       },
       {
         "titel": "Factureren",
-        "start": 155.25,
-        "eind": 185.96
+        "start": 156.56,
+        "eind": 187.39
       },
       {
         "titel": "De volgende beurt",
-        "start": 192.38,
-        "eind": 213.92
+        "start": 194.56,
+        "eind": 216.09
       },
       {
         "titel": "Elke ochtend",
-        "start": 217.39,
-        "eind": 227.49
+        "start": 219.56,
+        "eind": 229.66
       },
       {
         "titel": "Slot",
-        "start": 230.58,
-        "eind": 237.35
+        "start": 232.75,
+        "eind": 239.52
       }
     ],
-    "thumbnail": "https://vz-a5b00b36-fda.b-cdn.net/20b65a46-1b64-46a8-b056-02298a33c7d2/thumbnail_36dd0450.jpg",
-    "gepubliceerdOp": "2026-12-09T20:03:18.898",
-    "gepubliceerdeHash": "7f668dea011cad29",
-    "embed": "https://iframe.mediadelivery.net/embed/791117/20b65a46-1b64-46a8-b056-02298a33c7d2"
+    "thumbnail": "https://vz-a5b00b36-fda.b-cdn.net/9f8bbee1-c717-42e8-8161-d02ff2fc453e/thumbnail_0ed8f839.jpg",
+    "gepubliceerdOp": "2026-12-10T05:21:10.591",
+    "embed": "https://iframe.mediadelivery.net/embed/791117/9f8bbee1-c717-42e8-8161-d02ff2fc453e",
+    "gepubliceerdeHash": "b4911f7ba899a650",
+    "vorigeGuid": "20b65a46-1b64-46a8-b056-02298a33c7d2"
   },
   "cleanops-rondleiding-fr": {
     "film": "cleanops",
