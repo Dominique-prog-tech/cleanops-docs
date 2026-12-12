@@ -81,20 +81,20 @@
     },
     "rondleiding": {
       "nl": {
-        "guid": "9f8bbee1-c717-42e8-8161-d02ff2fc453e",
-        "lengte": 243.52,
+        "guid": "de9d28dd-09a5-4598-85a2-7aa6d993d5f8",
+        "lengte": 251.36,
         "titel": "Rondleiding door CleanOps: van het telefoontje tot de factuur, en de volgende beurt",
         "omschrijving": "Een rondleiding door CleanOps: een klant belt, het werk komt op het planbord, de ploeg werkt ter plaatse met de app, de klant tekent, meerwerk wordt een offerte, het kantoor factureert, en een contract brengt de volgende beurt.",
-        "miniatuur": "https://vz-a5b00b36-fda.b-cdn.net/9f8bbee1-c717-42e8-8161-d02ff2fc453e/thumbnail_0ed8f839.jpg",
-        "gepubliceerdOp": "2026-12-10T05:21:10.591Z"
+        "miniatuur": "https://vz-a5b00b36-fda.b-cdn.net/de9d28dd-09a5-4598-85a2-7aa6d993d5f8/thumbnail_764e1199.jpg",
+        "gepubliceerdOp": "2026-12-12T15:22:42.429Z"
       },
       "fr": {
-        "guid": "ff79cbcb-4cb9-44b2-a090-1339a5c45f49",
-        "lengte": 232.28,
+        "guid": "6392a0ca-c92f-4221-a2a3-d5b0cb97156e",
+        "lengte": 240.64,
         "titel": "Visite guidée de CleanOps : du coup de téléphone jusqu’à la facture, et le prochain passage",
         "omschrijving": "Une visite de CleanOps : un client appelle, le travail arrive sur le tableau de planning, l’équipe travaille sur place avec l’application, le client signe, les travaux supplémentaires deviennent un devis, le bureau facture, et un contrat amène le prochain passage.",
-        "miniatuur": "https://vz-a5b00b36-fda.b-cdn.net/ff79cbcb-4cb9-44b2-a090-1339a5c45f49/thumbnail_5d198c63.jpg",
-        "gepubliceerdOp": "2026-12-09T20:05:35.604Z"
+        "miniatuur": "https://vz-a5b00b36-fda.b-cdn.net/6392a0ca-c92f-4221-a2a3-d5b0cb97156e/thumbnail_efffb777.jpg",
+        "gepubliceerdOp": "2026-12-12T15:24:32.832Z"
       }
     }
   }

@@ -41,8 +41,9 @@ const zoekveldKlaar = async (p) => {
 const venster = (p) => p.locator('.dxbl-modal:visible, [role=dialog]:visible').filter({ hasText: /\S/ }).last();
 
 // Een rij in een lijst, op een tekst die erin staat.
-// De dagroute in de rondleiding: enkel met de Google-sleutel op de hub (zie de scène 'dagroute'). Gemeten 09/12/2026: nog niet.
-const DAGROUTE_KLAAR = false;
+// De dagroute in de rondleiding: enkel met de Google-sleutel op de hub (zie de scène 'dagroute'). Gemeten 09/12/2026: nog niet;
+// 12/12/2026 wel (CO-38 klaar, CO-80): de lokale app kreeg 4 adressen, 136 km optimaal tegen 150 km in planningsvolgorde.
+const DAGROUTE_KLAAR = true;
 const rij = (p, tekst) => p.locator('.dxbl-grid-table tbody tr:visible', { hasText: tekst }).first();
 
 
@@ -101,7 +102,13 @@ const rondleiding = async (p) => (await taalUitCookie(p)) === 'fr'
       klant: 'Tuincentrum De Linde', kort: 'Linde' };
 
 // De dag op het planbord als in data-cel ("Tom Verbeke|09/12"), naar de klok van de Mac — dezelfde als die van de lokale app.
-const bordDag = (d = new Date()) => `${String(d.getDate()).padStart(2, '0')}/${String(d.getMonth() + 1).padStart(2, '0')}`;
+// ⚠️ In het WEEKEND de maandag erna (12/12/2026, CO-80): de demo zet "Toms dag van vandaag" op Werkdag(vandaag), zaterdag en zondag
+// schuiven naar maandag (DemoDataGenerator.Werkdag), en het bord opent dan al op de volgende week. Met de kale datum vond de
+// dagroute-scène op een zaterdag geen knop.
+const bordDag = (d = new Date()) => {
+  const w = new Date(d); w.setDate(w.getDate() + (w.getDay() === 6 ? 2 : w.getDay() === 0 ? 1 : 0));
+  return `${String(w.getDate()).padStart(2, '0')}/${String(w.getMonth() + 1).padStart(2, '0')}`;
+};
 
 export const FILMS = [
   // ── 1. AAN DE SLAG (proeffilm, 26/10/2026) ─────────────────────────────────────────────────────────────────────
@@ -859,8 +866,8 @@ export const FILMS = [
       ...(DAGROUTE_KLAAR ? [
       { naam: 'dagroute', kop: { nl: 'De planning', fr: 'Le planning' },
         // ⚠️ OPTIMALE ROUTE VRAAGT DE GOOGLE-SLEUTEL OP DE HUB (adm-platform/docs/api-routes.md: zonder sleutel geeft elke aanvraag 503).
-        //    Gemeten 09/12/2026: de hub antwoordt nog altijd NotConfigured, ook voor productie. Tot die sleutel er staat, toont het venster
-        //    "De routeberekening is nog niet ingesteld" — en dan hoort deze scène niet in een opname (zie de melding van de sessie).
+        //    Gemeten 09/12/2026: de hub antwoordde nog NotConfigured; sinds 12/12/2026 rekent hij (CO-38). Valt de sleutel ooit weg, dan
+        //    toont het venster "De routeberekening is nog niet ingesteld", verschijnt [data-dagroute-totaal] niet en faalt de opname hier.
         doe: async (p) => {
           await klik(p, p.locator(`[data-route="Tom Verbeke|${bordDag()}"]`));
           await p.locator('[data-dagroute-knop="optimaal"]').waitFor({ state: 'visible', timeout: 10000 }); await p.waitForTimeout(900);
@@ -868,7 +875,7 @@ export const FILMS = [
           await p.locator('[data-dagroute-totaal]').waitFor({ state: 'visible', timeout: 15000 });
           await p.waitForTimeout(700);
         },
-        merk: /Dagroute van Tom Verbeke|Itinéraire du jour de Tom Verbeke/,
+        merk: /Dagroute van Tom Verbeke|Itinéraire de Tom Verbeke/,   // de koppen van DagrouteVenster.razor (Kop), letterlijk
         rondleiding: {
           nl: 'De dagroute zet de adressen van een chauffeur in de kortste volgorde.',
           fr: 'L’itinéraire optimal met les adresses d’un chauffeur dans l’ordre le plus court.',

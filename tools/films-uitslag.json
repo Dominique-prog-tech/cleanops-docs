@@ -1042,7 +1042,7 @@
     "film": "cleanops",
     "taal": "nl-BE",
     "pagina": null,
-    "lengte": 243.52,
+    "lengte": 251.36,
     "uitvoering": "rondleiding",
     "routes": [
       "/planning",
@@ -1053,76 +1053,77 @@
       "/contracten"
     ],
     "app": {
-      "sha": "6f7ae2e75e8c1a38e2d7bb68be910e7067c184ce",
+      "sha": "86eee99f1ca0c348b56b1bf140df7b5e9995806c",
       "vuil": true
     },
     "titel": "Rondleiding door CleanOps: van het telefoontje tot de factuur, en de volgende beurt",
     "omschrijving": "Een rondleiding door CleanOps: een klant belt, het werk komt op het planbord, de ploeg werkt ter plaatse met de app, de klant tekent, meerwerk wordt een offerte, het kantoor factureert, en een contract brengt de volgende beurt.",
-    "hash": "b4911f7ba899a650",
-    "guid": "9f8bbee1-c717-42e8-8161-d02ff2fc453e",
+    "hash": "bab794742d3f09bb",
+    "guid": "de9d28dd-09a5-4598-85a2-7aa6d993d5f8",
     "hoofdstukken": [
       {
         "titel": "Opening",
-        "start": 2.14,
-        "eind": 12.77
+        "start": 2.13,
+        "eind": 12.76
       },
       {
         "titel": "Een klant belt",
-        "start": 16.67,
-        "eind": 43.04
+        "start": 16.65,
+        "eind": 43.11
       },
       {
         "titel": "De planning",
-        "start": 48,
-        "eind": 64.27
+        "start": 48.02,
+        "eind": 72.7
       },
       {
         "titel": "Op de baan",
-        "start": 66.29,
-        "eind": 94.74
+        "start": 74.72,
+        "eind": 103.16
       },
       {
         "titel": "De klant tekent",
-        "start": 97.58,
-        "eind": 121.54
+        "start": 106,
+        "eind": 129.99
       },
       {
         "titel": "Meerwerk",
-        "start": 126.38,
-        "eind": 153.35
+        "start": 134.84,
+        "eind": 161.72
       },
       {
         "titel": "Factureren",
-        "start": 156.56,
-        "eind": 187.39
+        "start": 164.92,
+        "eind": 195.68
       },
       {
         "titel": "De volgende beurt",
-        "start": 194.56,
-        "eind": 216.09
+        "start": 202.41,
+        "eind": 223.93
       },
       {
         "titel": "Elke ochtend",
-        "start": 219.56,
-        "eind": 229.66
+        "start": 227.43,
+        "eind": 237.52
       },
       {
         "titel": "Slot",
-        "start": 232.75,
-        "eind": 239.52
+        "start": 240.58,
+        "eind": 247.35
       }
     ],
-    "thumbnail": "https://vz-a5b00b36-fda.b-cdn.net/9f8bbee1-c717-42e8-8161-d02ff2fc453e/thumbnail_0ed8f839.jpg",
-    "gepubliceerdOp": "2026-12-10T05:21:10.591",
-    "embed": "https://iframe.mediadelivery.net/embed/791117/9f8bbee1-c717-42e8-8161-d02ff2fc453e",
-    "gepubliceerdeHash": "b4911f7ba899a650",
-    "vorigeGuid": "20b65a46-1b64-46a8-b056-02298a33c7d2"
+    "thumbnail": "https://vz-a5b00b36-fda.b-cdn.net/de9d28dd-09a5-4598-85a2-7aa6d993d5f8/thumbnail_764e1199.jpg",
+    "gepubliceerdOp": "2026-12-12T15:22:42.429",
+    "embed": "https://iframe.mediadelivery.net/embed/791117/de9d28dd-09a5-4598-85a2-7aa6d993d5f8",
+    "vorigeGuid": "9f8bbee1-c717-42e8-8161-d02ff2fc453e",
+    "tekst": "nl",
+    "gepubliceerdeHash": "bab794742d3f09bb"
   },
   "cleanops-rondleiding-fr": {
     "film": "cleanops",
     "taal": "fr-BE",
     "pagina": null,
-    "lengte": 232.28,
+    "lengte": 240.64,
     "uitvoering": "rondleiding",
     "routes": [
       "/planning",
@@ -1133,13 +1134,13 @@
       "/contracten"
     ],
     "app": {
-      "sha": "18ca4d0b7bdec9b0eb60f84a4bb24cd312e6d436",
+      "sha": "86eee99f1ca0c348b56b1bf140df7b5e9995806c",
       "vuil": true
     },
     "titel": "Visite guidée de CleanOps : du coup de téléphone jusqu’à la facture, et le prochain passage",
     "omschrijving": "Une visite de CleanOps : un client appelle, le travail arrive sur le tableau de planning, l’équipe travaille sur place avec l’application, le client signe, les travaux supplémentaires deviennent un devis, le bureau facture, et un contrat amène le prochain passage.",
-    "hash": "744617692d2abbc9",
-    "guid": "ff79cbcb-4cb9-44b2-a090-1339a5c45f49",
+    "hash": "3f387e276ba7e42e",
+    "guid": "6392a0ca-c92f-4221-a2a3-d5b0cb97156e",
     "hoofdstukken": [
       {
         "titel": "Ouverture",
@@ -1148,53 +1149,55 @@
       },
       {
         "titel": "Un client appelle",
-        "start": 18.14,
+        "start": 18.16,
         "eind": 43.06
       },
       {
         "titel": "Le planning",
         "start": 48.01,
-        "eind": 63.43
+        "eind": 71.73
       },
       {
         "titel": "Sur le terrain",
-        "start": 65.49,
-        "eind": 92.23
+        "start": 73.74,
+        "eind": 100.5
       },
       {
         "titel": "Le client signe",
-        "start": 95.06,
-        "eind": 117.09
+        "start": 103.34,
+        "eind": 125.38
       },
       {
         "titel": "Les travaux supplémentaires",
-        "start": 121.92,
-        "eind": 147.77
+        "start": 130.22,
+        "eind": 156.13
       },
       {
         "titel": "La facturation",
-        "start": 150.99,
-        "eind": 178.25
+        "start": 159.37,
+        "eind": 186.66
       },
       {
         "titel": "Le prochain passage",
-        "start": 185.06,
-        "eind": 204.89
+        "start": 193.43,
+        "eind": 213.25
       },
       {
         "titel": "Chaque matin",
-        "start": 208.48,
-        "eind": 218.51
+        "start": 216.84,
+        "eind": 226.87
       },
       {
         "titel": "Fin",
-        "start": 221.59,
-        "eind": 228.26
+        "start": 229.95,
+        "eind": 236.62
       }
     ],
-    "thumbnail": "https://vz-a5b00b36-fda.b-cdn.net/ff79cbcb-4cb9-44b2-a090-1339a5c45f49/thumbnail_5d198c63.jpg",
-    "gepubliceerdOp": "2026-12-09T20:05:35.604",
-    "gepubliceerdeHash": "744617692d2abbc9",
-    "embed": "https://iframe.mediadelivery.net/embed/791117/ff79cbcb-4cb9-44b2-a090-1339a5c45f49"
+    "thumbnail": "https://vz-a5b00b36-fda.b-cdn.net/6392a0ca-c92f-4221-a2a3-d5b0cb97156e/thumbnail_efffb777.jpg",
+    "gepubliceerdOp": "2026-12-12T15:24:32.832",
+    "embed": "https://iframe.mediadelivery.net/embed/791117/6392a0ca-c92f-4221-a2a3-d5b0cb97156e",
+    "tekst": "fr",
+    "gepubliceerdeHash": "3f387e276ba7e42e",
+    "vorigeGuid": "ff79cbcb-4cb9-44b2-a090-1339a5c45f49"
   }
 }
