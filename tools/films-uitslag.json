@@ -1115,7 +1115,7 @@
     "thumbnail": "https://vz-a5b00b36-fda.b-cdn.net/de9d28dd-09a5-4598-85a2-7aa6d993d5f8/thumbnail_764e1199.jpg",
     "gepubliceerdOp": "2026-12-12T15:22:42.429",
     "embed": "https://iframe.mediadelivery.net/embed/791117/de9d28dd-09a5-4598-85a2-7aa6d993d5f8",
-    "vorigeGuid": "9f8bbee1-c717-42e8-8161-d02ff2fc453e",
+    "vorigeGuid": null,
     "tekst": "nl",
     "gepubliceerdeHash": "bab794742d3f09bb"
   },
@@ -1198,6 +1198,6 @@
     "embed": "https://iframe.mediadelivery.net/embed/791117/6392a0ca-c92f-4221-a2a3-d5b0cb97156e",
     "tekst": "fr",
     "gepubliceerdeHash": "3f387e276ba7e42e",
-    "vorigeGuid": "ff79cbcb-4cb9-44b2-a090-1339a5c45f49"
+    "vorigeGuid": null
   }
 }
