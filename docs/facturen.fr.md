@@ -112,7 +112,7 @@ Sur la facture figurent :
 - le type : facture, facture d'acompte, facture de solde ou note de crédit ;
 - le numéro, la date, l'échéance, le numéro de client et la référence du client ;
 - le client avec son adresse et son numéro de TVA ;
-- le texte d'en-tête, les lignes, la TVA par pourcentage et les totaux ;
+- le texte d'en-tête, les lignes, la TVA par pourcentage et les totaux. Les lignes figurent chacune séparément ou avec [une ligne par ordre de travail](beheer/bedrijfsfiche.fr.md#facture), selon la fiche d'entreprise ;
 - sur une facture, la demande de paiement avec la communication structurée — pas sur une note de crédit ;
 - à côté, un **QR de paiement** : le client le scanne avec son app bancaire et le virement est rempli, avec le montant et la communication.
   Il figure sur la facture tant que rien n'a été payé et que la [fiche d'entreprise](beheer/bedrijfsfiche.fr.md) porte un IBAN valide.

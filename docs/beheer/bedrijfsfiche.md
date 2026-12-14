@@ -136,6 +136,23 @@ Onder **Uren op de leveringsbon** kiest u wat de [leveringsbon](../werkorders.md
 
 Een bon die de klant al tekende, blijft zoals hij getekend werd.
 
+## Factuur
+
+Onder **Lijnen op de factuur** kiest u hoe de lijnen op de [factuur](../facturen.md#afdrukken) staan:
+
+| Keuze | Wat er op de factuur staat |
+|---|---|
+| **Elke lijn apart** | elke lijn met het aantal, de eenheid, de eenheidsprijs en het bedrag: de werkorder, de werkuren, het materiaal. Zo staat het standaard ingesteld. |
+| **Eén regel per werkorder** | per werkorder één regel met de datum, de omschrijving, de factuuropmerking en het totaalbedrag. Geen uren, geen materiaal, geen eenheidsprijzen. |
+
+Bij **Eén regel per werkorder**:
+
+- Heeft de werkorder geen eigen omschrijving, omdat alles uit de app komt, dan staat er *Werkorder* en het nummer, met de factuuropmerking eronder.
+- Valt een werkorder onder twee btw-tarieven, dan krijgt ze twee regels: één per tarief.
+- Lijnen zonder werkorder, zoals een vrije lijn of een voorschot, blijven elk een eigen regel.
+- De keuze geldt voor de afdruk, de factuur in de mail en de kopie achter een rappel. Ook een factuur die al verstuurd is, volgt de keuze als u ze opnieuw afdrukt.
+- De e-factuur (Peppol) en de boekhouding houden altijd elke lijn. Het totaal en de btw blijven dezelfde.
+
 ## Boekhouding
 
 Met **Facturen en creditnota's elke dag naar het boekhoudkantoor sturen** gaat elk document automatisch naar uw
@@ -216,6 +233,10 @@ op een officieel document, of haal het op met **Ophalen**.
 **Ik heb op Ophalen geklikt en mijn adres is gewijzigd.**
 Dat is de bedoeling: de knop neemt het adres over zoals het in de Kruispuntbank staat. Klopt dat niet, pas het
 dan met de hand aan en sla op.
+
+**Mijn klant vraagt waarom er uren en materiaal op de factuur staan.**
+Kies onder *Factuur* voor **Eén regel per werkorder**. Dan staat per werkorder enkel het totaalbedrag, met de omschrijving en de
+factuuropmerking. Zet in die factuuropmerking wat u gedaan hebt: dat is wat de klant leest.
 
 **De app stelt geen uren voor.**
 Kijk of er onder *Uren en starttarief in de app* een tarief ingevuld is. Komen uw werkorders nog uit uw vorige toepassing,

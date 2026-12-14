@@ -106,7 +106,7 @@ Op de factuur staan:
 - de soort: factuur, voorschotfactuur, saldofactuur of creditnota;
 - het nummer, de datum, de vervaldag, het klantnummer en de referentie van de klant;
 - de klant met zijn adres en btw-nummer;
-- de koptekst, de lijnen, de btw per percentage en de totalen;
+- de koptekst, de lijnen, de btw per percentage en de totalen. De lijnen staan elk apart of met [één regel per werkorder](beheer/bedrijfsfiche.md#factuur), zoals ingesteld op de bedrijfsfiche;
 - op een factuur de vraag om te betalen met de gestructureerde mededeling — niet op een creditnota;
 - daarnaast een **betaal-QR**: de klant scant hem met zijn bankapp en de overschrijving staat ingevuld, met het bedrag en de mededeling.
   Hij staat erop zolang er op de factuur nog niets betaald is en de [bedrijfsfiche](beheer/bedrijfsfiche.md) een geldig IBAN draagt.

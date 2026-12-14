@@ -141,6 +141,23 @@ Sous **Heures sur le bon de livraison**, vous choisissez ce que le [bon de livra
 
 Un bon déjà signé par le client reste tel qu'il a été signé.
 
+## Facture
+
+Sous **Lignes sur la facture**, vous choisissez comment les lignes figurent sur la [facture](../facturen.fr.md#imprimer) :
+
+| Choix | Ce qui figure sur la facture |
+|---|---|
+| **Chaque ligne séparément** | chaque ligne avec la quantité, l'unité, le prix unitaire et le montant : l'ordre de travail, les heures de travail, le matériel. C'est le réglage par défaut. |
+| **Une ligne par ordre de travail** | par ordre de travail une seule ligne avec la date, la description, la remarque de facturation et le montant total. Pas d'heures, pas de matériel, pas de prix unitaires. |
+
+Avec **Une ligne par ordre de travail** :
+
+- Si l'ordre de travail n'a pas de description propre, parce que tout vient de l'app, la ligne indique *Ordre de travail* et le numéro, avec la remarque de facturation en dessous.
+- Un ordre de travail soumis à deux taux de TVA reçoit deux lignes : une par taux.
+- Les lignes sans ordre de travail, comme une ligne libre ou un acompte, restent chacune une ligne à part.
+- Le choix vaut pour l'impression, la facture dans le mail et la copie jointe à un rappel. Une facture déjà envoyée suit aussi ce choix quand vous la réimprimez.
+- La facture électronique (Peppol) et la comptabilité gardent toujours chaque ligne. Le total et la TVA restent les mêmes.
+
 ## Comptabilité
 
 Avec **Envoyer chaque jour les factures et notes de crédit au bureau comptable**, chaque document part automatiquement
@@ -215,6 +232,10 @@ langue.
 **Enregistrer** conserve vos modifications. **Annuler** les abandonne et vous ramène à l'administration.
 
 ## Questions fréquentes
+
+**Mon client demande pourquoi les heures et le matériel figurent sur la facture.**
+Choisissez **Une ligne par ordre de travail** sous *Facture*. Chaque ordre de travail n'affiche alors que le montant total, avec la
+description et la remarque de facturation. Indiquez dans cette remarque ce que vous avez fait : c'est ce que le client lit.
 
 **L'app ne propose pas d'heures.**
 Vérifiez qu'un tarif est rempli sous *Heures et tarif de démarrage dans l'app*. Si vos ordres de travail viennent encore de
