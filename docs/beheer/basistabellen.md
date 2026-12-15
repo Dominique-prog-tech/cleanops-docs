@@ -32,7 +32,7 @@ Bovenaan, in de eerste keuzelijst, kiest u welke lijst u bekijkt:
 | Soorten voertuig | de soort op een voertuigfiche |
 
 Kiest u **Alle lijsten**, dan ziet u alle lijsten samen. Er komt dan een kolom bij die zegt bij welke lijst een
-rij hoort.
+rij hoort. De kolom **Volgorde** valt dan weg: ze geldt maar voor drie lijsten (zie hieronder).
 
 Het zoekveld staat meteen klaar en zoekt in alle kolommen.
 
@@ -40,7 +40,7 @@ Het zoekveld staat meteen klaar en zoekt in alle kolommen.
 
 Klik op **Nieuw**, of dubbelklik op een bestaande rij. In beide gevallen krijgt u hetzelfde venster.
 
-![Het venster Item bewerken met Omschrijving (NL), Omschrijving (FR) en Volgorde](../images/basistabel-venster.png "Een item")
+![Het venster Item bewerken van een werkzaamheid, met Omschrijving (NL), Omschrijving (FR), Volgorde en Prioriteit selectie](../images/basistabel-venster.png "Een item")
 
 !!! note "Aanmaken kan enkel binnen één lijst"
     Op de stand **Alle lijsten** blijft de knop **Nieuw** weg: er is dan geen lijst om het item in te
@@ -49,7 +49,7 @@ Klik op **Nieuw**, of dubbelklik op een bestaande rij. In beide gevallen krijgt 
 | Veld | Wat u invult |
 |---|---|
 | **Omschrijving (NL)** / **(FR)** | wat de gebruiker in de keuzelijsten ziet, maximaal 100 tekens. Die in de hoofdtaal van uw bedrijf is verplicht. |
-| **Volgorde** | 0 tot 32767 — zie hieronder. |
+| **Volgorde** | enkel bij **Werkzaamheden**, **Materialen & betaalwijzen** en **Functies medewerker**, 0 tot 32767. Zie hieronder. |
 | **Prioriteit selectie** | enkel bij **Werkzaamheden**, 0 tot 32767 — zie hieronder. |
 
 Werkt u tweetalig, vul dan beide omschrijvingen in; anders blijft de keuze leeg voor wie de toepassing in de
@@ -57,9 +57,10 @@ andere taal gebruikt.
 
 ### De volgorde
 
-**Volgorde** telt enkel bij drie lijsten: **Werkzaamheden**, **Materialen & betaalwijzen** en **Functies
+**Volgorde** staat enkel bij drie lijsten: **Werkzaamheden**, **Materialen & betaalwijzen** en **Functies
 medewerker**. Daar komt het hoogste getal bovenaan, zodat wat u dagelijks kiest vooraan staat. De andere
-lijsten staan altijd **alfabetisch**, ongeacht de volgorde die u invult — zoals in uw huidige toepassing.
+lijsten staan altijd **alfabetisch**, zoals in uw huidige toepassing. Daar ziet u het veld en de kolom
+**Volgorde** dus niet.
 
 ### De prioriteit selectie
 
@@ -98,8 +99,8 @@ Het tabblad **Logboek** toont wie het item wanneer gewijzigd heeft, en van welke
 Controleer of u het in de juiste lijst hebt aangemaakt. Op de stand **Alle lijsten** ziet u bij elke rij tot
 welke lijst ze hoort.
 
-**Ik geef een contracttype een hogere volgorde, maar het blijft op zijn plaats.**
-Dat klopt: contracttypes staan altijd alfabetisch. De volgorde telt enkel bij Werkzaamheden, Materialen &
+**Bij de contracttypes vind ik het veld Volgorde niet.**
+Dat klopt: contracttypes staan altijd alfabetisch. **Volgorde** staat enkel bij Werkzaamheden, Materialen &
 betaalwijzen en Functies medewerker.
 
 **De Franse kolom is bij ons overal leeg.**

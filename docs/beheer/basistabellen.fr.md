@@ -33,7 +33,8 @@ En haut, dans la première liste déroulante, vous choisissez la liste que vous 
 | Types de véhicule | le type sur une fiche véhicule |
 
 Si vous choisissez **Toutes les listes**, vous les voyez toutes ensemble. Une colonne s'ajoute alors pour
-indiquer à quelle liste appartient une ligne.
+indiquer à quelle liste appartient une ligne. La colonne **Ordre** disparaît alors : elle ne vaut que pour trois
+listes (voir ci-dessous).
 
 Le champ de recherche est prêt dès l'ouverture et cherche dans toutes les colonnes.
 
@@ -42,7 +43,7 @@ Le champ de recherche est prêt dès l'ouverture et cherche dans toutes les colo
 Cliquez sur **Nouveau**, ou double-cliquez sur une ligne existante. Dans les deux cas, vous obtenez la
 même fenêtre.
 
-![La fenêtre Modifier l'élément avec Description (NL), Description (FR) et Ordre](../images/basistabel-venster-fr.png "Un élément")
+![La fenêtre Modifier l'élément d'un travail, avec Description (NL), Description (FR), Ordre et Priorité de sélection](../images/basistabel-venster-fr.png "Un élément")
 
 !!! note "La création n'est possible qu'au sein d'une liste"
     Sur **Toutes les listes**, le bouton **Nouveau** n'apparaît pas : il n'y a alors pas de liste où
@@ -51,7 +52,7 @@ même fenêtre.
 | Champ | Ce que vous complétez |
 |---|---|
 | **Description (NL)** / **(FR)** | ce que l'utilisateur voit dans les listes de choix, 100 caractères au maximum. Celle dans la langue principale de votre entreprise est obligatoire. |
-| **Ordre** | 0 à 32767 — voir ci-dessous. |
+| **Ordre** | uniquement pour les **Travaux**, **Matériel & paiements** et **Fonctions collaborateur**, 0 à 32767. Voir ci-dessous. |
 | **Priorité de sélection** | uniquement pour les **Travaux**, 0 à 32767 — voir ci-dessous. |
 
 Si vous travaillez en deux langues, complétez les deux descriptions ; sinon, le choix reste vide pour qui
@@ -59,10 +60,10 @@ utilise l'application dans l'autre langue.
 
 ### L'ordre
 
-L'**ordre** ne compte que pour trois listes : **Travaux**, **Matériel & paiements** et **Fonctions
+L'**ordre** n'apparaît que pour trois listes : **Travaux**, **Matériel & paiements** et **Fonctions
 collaborateur**. Le nombre le plus élevé y apparaît en premier, pour que ce que vous choisissez chaque jour
-figure en tête. Les autres listes sont toujours **alphabétiques**, quel que soit l'ordre saisi — comme dans
-votre application actuelle.
+figure en tête. Les autres listes sont toujours **alphabétiques**, comme dans votre application actuelle.
+Vous n'y voyez donc ni le champ ni la colonne **Ordre**.
 
 ### La priorité de sélection
 
@@ -101,9 +102,9 @@ L'onglet **Historique** indique qui a modifié l'élément et quand, et de quell
 Vérifiez que vous l'avez créé dans la bonne liste. Sur **Toutes les listes**, vous voyez pour chaque ligne à
 quelle liste elle appartient.
 
-**Je donne un ordre plus élevé à un type de contrat, mais il reste à sa place.**
-C'est normal : les types de contrat sont toujours alphabétiques. L'ordre ne compte que pour Travaux, Matériel
-& modes de paiement et Fonctions collaborateur.
+**Je ne trouve pas le champ Ordre pour les types de contrat.**
+C'est normal : les types de contrat sont toujours alphabétiques. L'**ordre** n'apparaît que pour Travaux,
+Matériel & paiements et Fonctions collaborateur.
 
 **Chez nous, la colonne française est partout vide.**
 Ce n'est pas une erreur : qui travaille uniquement en néerlandais n'a pas besoin de la remplir. Elle n'est

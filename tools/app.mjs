@@ -36,6 +36,9 @@ export const DEMO = {
   eenheid: 'ST.',
   // Het contracttype dat DemoDataGenerator een hoofdletter geeft ("regenput" → "Regenput").
   basistabel: 'Regenput',
+  // Een werkzaamheid met een Volgorde én een Prioriteit selectie (6000, het voorbeeld uit de handleiding): het venster van Basistabellen.
+  // Sinds CO-82 (15/12/2026) toont een contracttype die velden niet meer.
+  werkzaamheid: 'vetput',
   // Het voertuig waarvan DemoDataGenerator de omschrijving aanvult ("Scania kolkenzuiger"): journaal en onderhoud.
   voertuig: '1-DEM-001',
   // De uitgewerkte demoklant (DemoDataGenerator.VoorbeeldKlant): opmerkingen, fax, drie adressen waarvan twee dubbel.

@@ -1061,9 +1061,19 @@ const SCHOTEN = [
       await p.waitForTimeout(400);
     } },
   // Het scherm opent op de lijst Contracttypes; de knop heet sinds 22/10/2026 "Nieuw" (was "Nieuw item") — het merkteken is de lijstnaam.
-  { naam: 'basistabellen-lijst', route: '/beheer/basistabellen', verwacht: tekstTaal('Contracttypes', 'Types de contrat') },
-  { naam: 'basistabel-venster', route: '/beheer/basistabellen', verwacht: tekstTaal('Item bewerken', "Modifier l'élément"),
-    na: async p => { await p.getByRole('gridcell', { name: DEMO.basistabel, exact: true }).first().dblclick(); } },
+  // ⚠️ Journaal eerst dicht (15/12/2026): het Franse beeld erfde de open stand van het NL-journaalbeeld en brak de werkbalk over twee regels.
+  { naam: 'basistabellen-lijst', route: '/beheer/basistabellen', verwacht: tekstTaal('Contracttypes', 'Types de contrat'),
+    na: async p => { await sluitJournaal(p); } },
+  // Het venster op een WERKZAAMHEID (CO-82, 15/12/2026): enkel daar staan Volgorde én Prioriteit selectie, de velden die de pagina uitlegt.
+  { naam: 'basistabel-venster', route: '/beheer/basistabellen', verwacht: tekstTaal('Prioriteit selectie', 'Priorité de sélection'),
+    na: async (p, taal) => {
+      const fr = taal.startsWith('fr');
+      await sluitJournaal(p);
+      await p.getByRole('button', { name: fr ? 'Types de contrat' : 'Contracttypes' }).first().click();
+      await p.getByRole('button', { name: fr ? 'Travaux' : 'Werkzaamheden', exact: true }).click();
+      await p.waitForTimeout(800);
+      await p.getByRole('gridcell', { name: DEMO.werkzaamheid, exact: true }).first().dblclick();
+    } },
   { naam: 'basistabellen-journaal', route: '/beheer/basistabellen', verwacht: tekstTaal('Gewijzigd', 'Modifié'),
     na: async p => {
       await p.getByRole('gridcell', { name: DEMO.basistabel, exact: true }).first().click();
