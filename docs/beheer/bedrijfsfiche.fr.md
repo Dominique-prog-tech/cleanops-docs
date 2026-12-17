@@ -8,7 +8,7 @@ Les données de votre propre entreprise : nom, adresse, coordonnées, numéro de
 délai entre deux rappels, le code TVA déjà rempli, les heures que l'app facture, et comment votre entreprise figure
 dans une facture électronique via Peppol.
 
-![La fiche d'entreprise avec les blocs Identité et adresse, Contact, Données fiscales et bancaires, Logo, Rappels, Nouveaux clients, TVA, Heures et tarif de démarrage dans l'app, Comptabilité avec l'Adresse du bureau comptable et l'Adresse pour les factures d'achat, et Peppol](../images/bedrijfsfiche-fr.png "Fiche d'entreprise")
+![La fiche d'entreprise avec les blocs Identité et adresse, Contact, Données fiscales et bancaires, Logo, Style des documents, Rappels, Nouveaux clients, TVA, Heures et tarif de démarrage dans l'app, Comptabilité avec l'Adresse du bureau comptable et l'Adresse pour les factures d'achat, et Peppol](../images/bedrijfsfiche-fr.png "Fiche d'entreprise")
 
 !!! note "Où CleanOps utilise ces données aujourd'hui"
     Le **délai entre deux rappels** détermine directement quels postes figurent dans la liste *Prochain rappel*
@@ -74,6 +74,25 @@ paie vos fournisseurs depuis cet IBAN.
 Glissez une image dans le cadre, ou cliquez dessus pour en choisir une. Les formats autorisés sont **PNG et
 JPEG**, jusqu'à 2 MB. Pour remplacer un logo, choisissez simplement une nouvelle image. **Supprimer** l'enlève
 définitivement.
+
+## Style des documents
+
+À côté du logo, vous donnez aux documents la couleur et la ligne de pied de page de votre entreprise. Elles
+figurent sur la **facture et la note de crédit**, le **devis**, la **lettre de rappel**, l'**attestation** et le
+**rapport caméra**.
+
+![Le bloc Style des documents avec une couleur d'accent vert foncé, un texte de pied de page et l'aperçu en dessous](../images/bedrijfsfiche-huisstijl-fr.png "Style des documents")
+
+- **Couleur d'accent** : choisissez une couleur dans la case, ou tapez le code de votre charte graphique (p. ex.
+  `#1A6B3C`). Le titre, le nom de votre entreprise, les lignes sous l'en-tête et les en-têtes de tableau, et le total
+  prennent cette couleur. CleanOps refuse une couleur trop claire (jaune, gris clair) : elle est illisible sur du
+  papier blanc. **Sans couleur** revient à la mise en page grise habituelle.
+- **Texte de pied de page** : une ligne en bas de chaque page, jusqu'à 150 caractères, par exemple votre
+  disponibilité ou votre site web. Avec une couleur d'accent, il s'affiche en lettres blanches sur une bande de
+  cette couleur ; sans couleur, en gris au-dessus du numéro du document.
+
+L'**aperçu** sous les champs montre aussitôt le résultat. Si vous laissez les deux champs vides, les documents
+restent comme avant.
 
 ## Rappels
 

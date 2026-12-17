@@ -1049,6 +1049,25 @@ const SCHOTEN = [
       await p.evaluate(() => document.querySelector('[data-standaard-btw]')?.scrollIntoView({ block: 'center' }));
       await p.waitForTimeout(400);
     } },
+  // Het blok Huisstijl van de documenten (CO-91, vraag van Pim — 17/12/2026). De demo heeft GEEN huisstijl (zonder instelling blijven de
+  // documenten grijs, zoals bij elke klant): het recept vult een kleur en een voettekst in en BEWAART NIET, zodat het voorbeeld eronder
+  // de functie toont. Velden op hun id (InputId), niet op hun plaats.
+  { naam: 'bedrijfsfiche-huisstijl', route: '/beheer/bedrijfsfiche', verwacht: tekstTaal('Huisstijl van de documenten', 'Style des documents'),
+    na: async (p, taal) => {
+      const fr = taal.startsWith('fr');
+      const kleur = p.locator('#huisstijl-accent');
+      await kleur.waitFor({ state: 'visible', timeout: 20000 });
+      await p.waitForTimeout(600);
+      await kleur.fill('#1A6B3C'); await kleur.press('Tab');
+      const voet = p.locator('#huisstijl-voet');
+      await voet.fill(fr ? 'Joignable 24h/24 pour les débouchages urgents · www.ruimdienst-demo.be'
+                         : '24/7 bereikbaar voor dringende ontstoppingen · www.ruimdienst-demo.be');
+      await voet.press('Tab');
+      await p.evaluate(() => document.activeElement?.blur());
+      await p.waitForTimeout(400);
+      await p.evaluate(() => document.querySelector('.co-huisstijl')?.scrollIntoView({ block: 'center' }));
+      await p.waitForTimeout(400);
+    } },
   // Basistabellen: zelfde vorm; het scherm opent op de lijst Contracttypes.
   // Het blok Verwerkingsattesten (vrijgave attesten, 08/10/2026), onderaan de fiche: ernaartoe schuiven. De demo vult het
   // registratienummer en de ondertekenaar in (DemoDataGenerator).

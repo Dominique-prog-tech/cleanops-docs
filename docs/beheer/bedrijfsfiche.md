@@ -4,11 +4,11 @@ description: "De bedrijfsfiche in CleanOps: naam, adres, btw-nummer, bank en log
 
 # Bedrijfsfiche
 
-De gegevens van uw eigen bedrijf: naam, adres, contactgegevens, btw-nummer en bank, uw logo, de wachttijd
+De gegevens van uw eigen bedrijf: naam, adres, contactgegevens, btw-nummer en bank, uw logo en huisstijl, de wachttijd
 tussen twee rappels, de btw-code die al ingevuld staat, de uren die de app aanrekent, en hoe uw bedrijf in een
 e-factuur via Peppol staat.
 
-![De bedrijfsfiche met de blokken Identiteit en adres, Contact, Fiscaal en bank, Logo, Rappels, Nieuwe klanten, Btw, Uren en starttarief in de app, Boekhouding met het Adres van het boekhoudkantoor en het Adres voor de aankoopfacturen, en Peppol](../images/bedrijfsfiche.png "Bedrijfsfiche")
+![De bedrijfsfiche met de blokken Identiteit en adres, Contact, Fiscaal en bank, Logo, Huisstijl van de documenten, Rappels, Nieuwe klanten, Btw, Uren en starttarief in de app, Boekhouding met het Adres van het boekhoudkantoor en het Adres voor de aankoopfacturen, en Peppol](../images/bedrijfsfiche.png "Bedrijfsfiche")
 
 !!! note "Waar CleanOps deze gegevens vandaag gebruikt"
     De **wachttijd tussen twee rappels** bepaalt meteen welke posten in de lijst *Volgende rappel* van de
@@ -70,6 +70,23 @@ betaalt uw leveranciers vanaf deze IBAN.
 
 Sleep een afbeelding in het vak, of klik erop om er een te kiezen. Toegestaan zijn **PNG en JPEG**, tot 2 MB.
 Om een logo te vervangen, kiest u gewoon een nieuwe afbeelding. Met **Verwijderen** haalt u het definitief weg.
+
+## Huisstijl van de documenten
+
+Naast het logo geeft u de documenten de kleur en de slotregel van uw bedrijf. Ze komen op de **factuur en
+creditnota**, de **offerte**, de **rappelbrief**, het **attest** en het **cameraverslag**.
+
+![Het blok Huisstijl van de documenten met een donkergroene accentkleur, een voettekst en het voorbeeld eronder](../images/bedrijfsfiche-huisstijl.png "Huisstijl van de documenten")
+
+- **Accentkleur**: kies een kleur in het kleurvak, of typ de code uit uw huisstijlgids (bv. `#1A6B3C`). De titel,
+  uw bedrijfsnaam, de lijnen onder de kop en de tabelkoppen, en het totaal krijgen die kleur. Een te lichte kleur
+  (geel, lichtgrijs) weigert CleanOps: ze is op wit papier niet te lezen. Met **Geen kleur** keert u terug naar de
+  gewone grijze opmaak.
+- **Voettekst**: één regel onderaan elk blad, tot 150 tekens, bijvoorbeeld uw bereikbaarheid of website. Met een
+  accentkleur staat ze in witte letters op een band in die kleur; zonder kleur in het grijs boven het documentnummer.
+
+Het **voorbeeld** onder de velden toont meteen hoe het eruitziet. Laat u beide velden leeg, dan blijven de
+documenten zoals ze waren.
 
 ## Rappels
 
