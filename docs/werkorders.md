@@ -142,8 +142,9 @@ Gaan er meer mensen mee op een klus, dan zet u ze bij **Collega's**, in het blok
 het werk leidt: in zijn rij staat de werkorder op het planbord, en op zijn naam telt ze in de
 [omzet per medewerker](omzet-per-medewerker-en-voertuig.md). De collega's gaan mee.
 
-1. Klik in **Collega's** en kies een medewerker. Typ een stuk van de naam om te zoeken. U kiest uit alle actieve
-   medewerkers, behalve de medewerker zelf.
+1. Klik in **Collega's** en kies een medewerker. Typ een stuk van de naam om te zoeken. U kiest uit de actieve
+   medewerkers, behalve de medewerker zelf. Een plaatshouder zoals *Afwachten*, een gepensioneerde of een gearchiveerde medewerker
+   staat er niet in, tenzij hij al collega was.
 2. Kies er zoveel als nodig. Met het kruisje naast een naam haalt u een collega weer weg.
 3. Klik op **Bewaren**.
 

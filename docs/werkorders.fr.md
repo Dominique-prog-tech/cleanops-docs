@@ -151,7 +151,8 @@ Si plusieurs personnes partent sur un chantier, ajoutez-les sous **Collègues**,
 [chiffre d'affaires par collaborateur](omzet-per-medewerker-en-voertuig.fr.md). Les collègues l'accompagnent.
 
 1. Cliquez dans **Collègues** et choisissez un collaborateur. Tapez une partie du nom pour chercher. Vous choisissez parmi
-   tous les collaborateurs actifs, sauf le collaborateur lui-même.
+   les collaborateurs actifs, sauf le collaborateur lui-même. Un emplacement comme *En attente*, un pensionné ou un collaborateur
+   archivé n'y figure pas, sauf s'il était déjà collègue.
 2. Choisissez-en autant que nécessaire. La croix à côté d'un nom retire un collègue.
 3. Cliquez sur **Enregistrer**.
 
