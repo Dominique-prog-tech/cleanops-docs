@@ -56,7 +56,7 @@ mensuel le premier du mois. Après **Enregistrer**, le nouveau contrat s'ouvre.
 En haut figurent le numéro du contrat et le client ; si le contrat est en pause, c'est indiqué. En dessous, trois
 onglets : **Contrat**, **Ordres de travail** et **Journal**. Sous Journal figurent **Pièces jointes**, **Historique** et **E-mails**.
 
-![Le contrat de Résidence Les Tilleuls : tous les 3 mois le 20, avec en haut la remarque qui figure sur chaque bon de travail et en bas les prochains passages](images/contract-fiche-fr.png "Fiche du contrat")
+![Le contrat de Résidence Les Tilleuls : tous les 3 mois le 20, avec une ligne supplémentaire à un prix convenu, la remarque qui figure sur chaque bon de travail et en bas les prochains passages](images/contract-fiche-fr.png "Fiche du contrat")
 
 ### L'onglet Contrat
 

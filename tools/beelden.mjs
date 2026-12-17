@@ -573,7 +573,8 @@ const SCHOTEN = [
   // ⚠️ HOGER dan de standaard: op 900 viel de onderrand van het kader met de volgende beurten net weg (02/10/2026).
   // hoogte 1000 → 1480 (11/11/2026): Opmerkingen staat nu onder het blok Contract (vraag prospect Toon), en de volgende beurten zakten onder
   // de rand van het beeld — "verwacht" vond de tekst in de pagina, maar ze stond niet op het beeld.
-  { naam: 'contract-fiche', route: '/contracten', verwacht: tekstTaal('Volgende beurten', 'Prochains passages'), hoogte: 1480,
+  // Hoogte 1620 sinds 17/12/2026 (CO-25): de demo zet er bijkomende lijnen op, en op 1480 viel de regel onder Volgende beurten af.
+  { naam: 'contract-fiche', route: '/contracten', verwacht: tekstTaal('Volgende beurten', 'Prochains passages'), hoogte: 1620,
     na: async (p, taal) => { await openRij(p, taal === 'fr-BE' ? DEMO.klantFr : DEMO.klant); } },
   // Mailen vanuit de opvolging (12/10/2026): het mailvenster van een contract — ZONDER bijlage. NL: Sporthal De Ring, het contract
   // waarvan de opvolgdatum bereikt is; FR: Résidence Les Tilleuls (Franse mailtekst). ⚠️ Het recept klikt NOOIT op Versturen.
@@ -723,9 +724,10 @@ const SCHOTEN = [
       await p.getByText(/Tuincentrum De Linde · (nr|n°)/).first().waitFor({ state: 'visible', timeout: 15000 });
       await p.getByText(/^(Versies|Versions) \(2\)$/).first().click();
     } },
-  // Offerte online (06/12/2026). Voor offerte-online: met de hand in de demo, want de demovuller kan geen pagina bij ADM One zetten —
-  // offerte 3 (Camping Zonnedal, concept) online gezet via Meer… → Offerte online…. Ontbreekt dat, dan vindt het recept zijn
-  // merkteken niet en weigert het het beeld. ⚠️ Het recept klikt NOOIT op Online zetten, Opnieuw voorleggen of Intrekken.
+  // Offerte online (06/12/2026). Sinds 17/12/2026 (CO-7) zet "Demo vullen" offerte 3 (Camping Zonnedal, concept) ZELF online, zonder
+  // antwoord (DemoDataGenerator.VerzinOffertesAsync). Tot dan moest dat met de hand, en elke Demo vullen wiste het. ⚠️ NIET de offerte
+  // "Wortels uit de afvoer frezen": die is al online AANVAARD, en dan toont het venster enkel nog het antwoord, zonder "Bekijk zoals
+  // de klant" (gemeten 17/12). ⚠️ Het recept klikt NOOIT op Online zetten, Opnieuw voorleggen of Intrekken.
   // offerte-online-aanvaard komt sinds 09/12/2026 wél uit "Demo vullen": het meerwerk "Wortels uit de afvoer frezen" bij De Linde, met
   // een verzonnen link en het antwoord van "Els Peeters" via de echte dienst (DemoDataGenerator.VerzinMeerwerkUitDeAppAsync). Tot dan
   // stond dat antwoord met de hand op offerte 1 v2.
@@ -1068,6 +1070,16 @@ const SCHOTEN = [
       await p.evaluate(() => document.querySelector('.co-huisstijl')?.scrollIntoView({ block: 'center' }));
       await p.waitForTimeout(400);
     } },
+  // Het blok Leveringsbon (CO-6, 17/12/2026): het overzichtsbeeld stopt bij Peppol (hoogte 2060), dus een eigen beeld, zoals de
+  // huisstijl en de attesten. De demo laat de standaard staan (Begin- en einduur); het recept wijzigt niets.
+  { naam: 'bedrijfsfiche-leveringsbon', route: '/beheer/bedrijfsfiche', verwacht: tekstTaal('Uren op de leveringsbon', 'Heures sur le bon de livraison'),
+    na: async p => {
+      const blok = p.locator('[data-leveringsbon-uren]');
+      await blok.waitFor({ state: 'visible', timeout: 20000 });
+      await p.waitForTimeout(400);
+      await p.evaluate(() => document.querySelector('[data-leveringsbon-uren]')?.scrollIntoView({ block: 'center' }));
+      await p.waitForTimeout(400);
+    } },
   // Basistabellen: zelfde vorm; het scherm opent op de lijst Contracttypes.
   // Het blok Verwerkingsattesten (vrijgave attesten, 08/10/2026), onderaan de fiche: ernaartoe schuiven. De demo vult het
   // registratienummer en de ondertekenaar in (DemoDataGenerator).
@@ -1254,7 +1266,9 @@ const SCHOTEN = [
   // gebruiker "Demo"; het recept wacht tot ELKE zichtbare rij "Demo" draagt, en weigert anders het beeld (29/09/2026).
   { naam: 'actielogboek', route: '/beheer/audit', verwacht: new RegExp(DEMO.prullenbakKlant),
     na: async p => {
-      const zoek = p.getByPlaceholder(/Zoeken|Rechercher/).filter({ visible: true }).first();
+      // ⚠️ NIET de globale zoekbalk bovenaan ("Zoeken… ⌘K", sinds de AppKit-bump van 0.5.117 als eerste in de DOM): die opent het
+  //    zoekvenster van de hele app, en de lijst bleef dan ongefilterd — elk werkorderbeeld faalde (gemeten 17/12/2026).
+  const zoek = p.getByPlaceholder(/^(Zoeken|Rechercher)…$/).filter({ visible: true }).first();
       await zoek.fill('Demo'); await zoek.press('Enter');
       await p.waitForFunction(() => {
         // De rijen die OP HET BEELD komen (binnen de hoogte van het venster): dat is wat gepubliceerd wordt. Lager op de pagina staan
@@ -1318,7 +1332,9 @@ async function openWerkorder(p, werf) {
   // ⚠️ Het ZICHTBARE zoekveld (26/10/2026): de journaalstrook van de geselecteerde rij draagt "Zoeken in de bijlagen…" zodra die rij
   //    bijlagen heeft, en staat in de DOM vóór het zoekveld van de lijst. Sinds de demo 900152 laat tekenen (bovenste rij, met een bon),
   //    nam .first() dat verborgen veld en wachtte fill 30 s — elk werkorderbeeld faalde.
-  const zoek = p.getByPlaceholder(/Zoeken|Rechercher/).filter({ visible: true }).first();
+  // ⚠️ NIET de globale zoekbalk bovenaan ("Zoeken… ⌘K", sinds de AppKit-bump van 0.5.117 als eerste in de DOM): die opent het
+  //    zoekvenster van de hele app, en de lijst bleef dan ongefilterd — elk werkorderbeeld faalde (gemeten 17/12/2026).
+  const zoek = p.getByPlaceholder(/^(Zoeken|Rechercher)…$/).filter({ visible: true }).first();
   await zoek.fill(werf); await zoek.press('Enter');
   await p.waitForFunction(() =>
     [...document.querySelectorAll('[role=row]')].filter(r => r.querySelector('[role=gridcell]')).length === 1, null, { timeout: 15000 });

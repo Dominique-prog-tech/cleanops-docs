@@ -185,7 +185,7 @@ afgeleverd is, de tekst zoals ze vertrok (**Tekst tonen**) en de PDF die meeging
 Met **Meer… → Offerte online…** zet u de offerte op een pagina waar de klant ze bekijkt en meteen aanvaardt of weigert.
 Om te aanvaarden typt de klant zijn naam en vinkt hij zijn akkoord aan. Zijn antwoord komt vanzelf op de offerte terecht.
 
-![Het venster Offerte online voor een offerte van Camping Zonnedal: online sinds, geldig tot, hoe vaak de pagina geopend werd, de link met Kopiëren en Bekijk zoals de klant, en de knoppen Opnieuw voorleggen, Mailen…, Intrekken en Sluiten](images/offerte-online.png "Offerte online")
+![Het venster Offerte online voor een offerte van Camping Zonnedal: online sinds, geldig tot, de link met Kopiëren en Bekijk zoals de klant, en de knoppen Opnieuw voorleggen, Mailen…, Intrekken en Sluiten](images/offerte-online.png "Offerte online")
 
 ### De offerte online zetten
 

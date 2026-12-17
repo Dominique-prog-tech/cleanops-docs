@@ -173,7 +173,7 @@ een oranje kader, met wie ze schreef en wanneer: wat er ter plaatse gebeurde, ka
 gaat u naar het tabblad, waar u ze bewerkt of er een bijschrijft. Het kader toont de notities zoals ze waren toen u de fiche
 opende.
 
-![Het blok Facturatie van een werkorder: Tarief, Klantreferentie, Aantal, Eenheid, Eenheidsprijs, Bedrag en Btw-code](images/werkorder-facturatie.png "Facturatie")
+![Het blok Facturatie van een werkorder: bovenaan in het oranje Notities (1) met de notitie van Bart De Smet en Alle notities, daaronder Tarief, Klantreferentie, Aantal, Eenheid, Eenheidsprijs, Bedrag en Btw-code](images/werkorder-facturatie.png "Facturatie")
 
 | Veld | Toelichting |
 |---|---|

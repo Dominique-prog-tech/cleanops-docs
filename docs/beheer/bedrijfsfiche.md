@@ -151,6 +151,8 @@ Onder **Uren op de leveringsbon** kiest u wat de [leveringsbon](../werkorders.md
 | **Werkuren** | de werkuren die gefactureerd worden: het aantal van de lijn *werkuren uit de app*, bijvoorbeeld *5,00 uur*. Heeft de werkorder geen urenlijn, dan staat er geen regel. |
 | **Geen uren** | niets over de uren. |
 
+![Het blok Leveringsbon met de keuzelijst Uren op de leveringsbon op Begin- en einduur, en de uitleg van de drie keuzes eronder](../images/bedrijfsfiche-leveringsbon.png "Leveringsbon")
+
 Een bon die de klant al tekende, blijft zoals hij getekend werd.
 
 ## Factuur

@@ -189,7 +189,7 @@ l'e-mail a été remis, le texte tel qu'il est parti (**Afficher le texte**) et 
 Avec **Plus… → Devis en ligne…**, vous mettez le devis sur une page où le client le consulte et l'accepte ou le refuse
 directement. Pour accepter, le client tape son nom et coche son accord. Sa réponse arrive d'elle-même sur le devis.
 
-![La fenêtre Devis en ligne pour un devis de Camping Zonnedal : en ligne depuis, valable jusqu'au, combien de fois la page a été ouverte, le lien avec Copier et Voir comme le client, et les boutons Présenter à nouveau, Envoyer par e-mail…, Retirer et Fermer](images/offerte-online-fr.png "Devis en ligne")
+![La fenêtre Devis en ligne pour un devis de Camping Zonnedal : en ligne depuis, valable jusqu'au, le lien avec Copier et Voir comme le client, et les boutons Présenter à nouveau, Envoyer par e-mail…, Retirer et Fermer](images/offerte-online-fr.png "Devis en ligne")
 
 ### Mettre le devis en ligne
 

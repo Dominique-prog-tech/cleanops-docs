@@ -181,7 +181,7 @@ de ce bloc dans un cadre orange, avec leur auteur et leur moment : ce qui s'est 
 **Toutes les notes** vous mène à l'onglet, où vous les modifiez ou en ajoutez une. Le cadre montre les notes telles qu'elles
 étaient à l'ouverture de la fiche.
 
-![Le bloc Facturation d'un ordre de travail : Tarif, Référence client, Quantité, Unité, Prix unitaire, Montant et Code TVA](images/werkorder-facturatie-fr.png "Facturation")
+![Le bloc Facturation d'un ordre de travail : en haut, en orange, les notes avec Toutes les notes, puis Tarif, Référence client, Quantité, Unité, Prix unitaire, Montant et Code TVA](images/werkorder-facturatie-fr.png "Facturation")
 
 | Champ | Explication |
 |---|---|

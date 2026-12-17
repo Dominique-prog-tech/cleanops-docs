@@ -56,7 +56,7 @@ als ritme. Na **Bewaren** opent het nieuwe contract.
 Bovenaan staan het contractnummer en de klant; staat het contract on hold, dan staat dat erbij. Daaronder drie
 tabbladen: **Contract**, **Werkorders** en **Journaal**. Onder Journaal staan **Bijlagen**, **Logboek** en **Mails**.
 
-![Het contract van Tuincentrum De Linde: om de zes maanden op de 15de, met bovenaan de opmerking die op elke werkbon komt en onderaan de volgende beurten](images/contract-fiche.png "Contractfiche")
+![Het contract van Tuincentrum De Linde: om de zes maanden op de 15de, met twee bijkomende lijnen (Ontstoppen, en Deksel van de vetput reinigen tegen een afgesproken prijs), de opmerking die op elke werkbon komt en onderaan de volgende beurten](images/contract-fiche.png "Contractfiche")
 
 ### Het tabblad Contract
 

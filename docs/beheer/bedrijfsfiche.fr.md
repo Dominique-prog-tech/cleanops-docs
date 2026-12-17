@@ -158,6 +158,8 @@ Sous **Heures sur le bon de livraison**, vous choisissez ce que le [bon de livra
 | **Heures de travail** | les heures de travail facturées : la quantité de la ligne *heures de travail de l'app*, par exemple *5,00 h*. Sans ligne d'heures, aucune ligne n'y figure. |
 | **Pas d'heures** | rien sur les heures. |
 
+![Le bloc Bon de livraison avec la liste Heures sur le bon de livraison sur Début et fin, et l'explication des trois choix en dessous](../images/bedrijfsfiche-leveringsbon-fr.png "Bon de livraison")
+
 Un bon déjà signé par le client reste tel qu'il a été signé.
 
 ## Facture
