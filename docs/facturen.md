@@ -268,6 +268,11 @@ wilt factureren, bijvoorbeeld na een fout op de factuur: de werkorders staan dan
 **Crediteren**. De creditnota krijgt het volgende nummer uit de reeks van de creditnota's en opent meteen, met het
 afdrukvoorbeeld open — net als na het boeken in Facturatie.
 
+Is de factuur al betaald, dan zegt het venster dat. De creditnota blijft dan openstaan als een terugbetaling aan de klant. Werd het
+werk ter plaatse betaald en factureert u het opnieuw, dan boekt CleanOps geen tweede betaling in de kas: het verrekent de nieuwe
+factuur met de creditnota, op het dagboek *Afpunten* (AFP; zonder dat dagboek op het dagboek van de betaalwijze, voor 0 €). Is de nieuwe factuur hoger, dan blijft het verschil open; is ze lager, dan
+blijft de rest op de creditnota staan. Een melding zegt het na het boeken.
+
 Op de creditnota draagt de eerste lijn *Tegenboeking factuur* en het nummer van de factuur; de volgende lijnen houden de
 omschrijving van hun factuurlijn, zodat uw klant ziet wat er gecrediteerd wordt, ook in de elektronische creditnota.
 

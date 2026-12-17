@@ -283,6 +283,11 @@ figurent alors à nouveau dans [Facturation](facturatie.fr.md). Cliquez sur **Cr
 suivant de la série des notes de crédit et s'ouvre aussitôt, avec l'aperçu avant impression ouvert — comme après la
 comptabilisation dans Facturation.
 
+Si la facture est déjà payée, la fenêtre le signale. La note de crédit reste alors ouverte comme un remboursement au client. Si le
+travail a été payé sur place et que vous le refacturez, CleanOps n'enregistre pas de deuxième paiement en caisse : il compense la
+nouvelle facture avec la note de crédit, sur le journal *Lettrage* (AFP ; sans ce journal, sur celui du mode de paiement, pour 0 €). Si la nouvelle facture est plus élevée, la différence reste
+ouverte ; si elle est plus basse, le solde reste sur la note de crédit. Un message le signale après la comptabilisation.
+
 Sur la note de crédit, la première ligne porte *Contre-passation facture* et le numéro de la facture ; les lignes suivantes
 gardent la description de leur ligne de facture, pour que votre client voie ce qui est crédité, aussi dans la note de crédit
 électronique.
