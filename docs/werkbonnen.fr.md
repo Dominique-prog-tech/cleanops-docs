@@ -44,7 +44,7 @@ Les bons sont classés par chauffeur, puis par jour, et dans la journée dans le
 | Adresse, téléphone, e-mail | L'adresse d'exécution et son téléphone, sinon celui du client ; si l'ordre porte un autre numéro, il s'y ajoute. L'e-mail est celui de l'adresse d'exécution, sinon celui du client. |
 | En haut à droite | Le numéro de l'ordre de travail, la partie de la journée (sauf *Autre*), l'accord d'heure (par exemple *Avant 17:00*) et la date demandée par le client (*Demandé le*). |
 | Travail | La description du travail, les instructions et le matériel de l'ordre de travail. |
-| Étiquettes | *appeler d'abord* (tant que le client n'a pas été rappelé), *attestation requise*, *gros travaux*, *rapport caméra*, *station d'épuration*, le véhicule et le convoyeur. |
+| Étiquettes | *appeler d'abord* (tant que le client n'a pas été rappelé), *attestation requise*, *gros travaux*, *rapport caméra*, *station d'épuration*, le véhicule et chaque [collègue](werkorders.fr.md#collegues) avec **+** devant son nom. |
 | Début, Fin, Notes | Des cases que le chauffeur remplit à la main. Si l'heure de début ou de fin figure déjà sur l'ordre de travail, elle est sur la ligne. |
 | À encaisser, Reçu | Le montant de l'ordre **TVA comprise**, et une ligne pour ce que le client a réellement payé. Si un *montant du terrain* figure déjà sur l'ordre, il est sur la ligne. Si CleanOps ne connaît pas le code TVA, le montant est *HTVA*, et c'est indiqué. |
 

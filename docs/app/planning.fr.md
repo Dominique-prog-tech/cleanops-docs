@@ -4,8 +4,8 @@ description: "Le planning dans l'application mobile CleanOps : le travail du jou
 
 # Le planning
 
-L'application s'ouvre sur le planning du jour : les ordres de travail du collaborateur et de son équipe, dans l'ordre
-de la journée.
+L'application s'ouvre sur le planning du jour : les ordres de travail du collaborateur et de son équipe, et ceux où il
+est [collègue](../werkorders.fr.md#collegues), dans l'ordre de la journée.
 
 ![Le planning dans l'application sur une tablette le lundi 2 novembre, pour Julien Lambert avec Nina Van Hecke : à gauche un ordre de travail avec la partie de la journée, l'heure, le client, l'adresse et Itinéraire, et en bas le bouton Nouvel ordre ; à droite l'ordre choisi de Résidence Les Tilleuls avec Mon chrono](../images/app-planning-fr.png "Le planning"){ width="560" }
 

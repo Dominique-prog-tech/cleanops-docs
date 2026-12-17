@@ -19,7 +19,7 @@ Per werkorder ziet u het nummer, de klant, de datum waarop ze besteld werd, de s
 **Uitgevoerd**, de gemeente, het **tarief** (wat er gedaan wordt), de medewerker en het bedrag. Een werkorder met
 **Groot werk** staat lichtgroen.
 
-Contract, Uit te voeren, Werf, Aantal, Eenheid, Eenheidsprijs, Factuur, Factuurdatum, Creditnota en Contant staan standaard verborgen,
+Contract, Uit te voeren, Werf, Collega's, Aantal, Eenheid, Eenheidsprijs, Factuur, Factuurdatum, Creditnota en Contant staan standaard verborgen,
 zodat de lijst ook op een kleiner scherm past: met de kolomkiezer zet u ze erbij. Is een werkorder gefactureerd, dan zegt
 de status dat al; het factuurnummer vindt u ook via **Zoeken**. De kolom **Creditnota** toont het nummer van de creditnota als de
 factuur van de werkorder gecrediteerd is.
@@ -42,7 +42,7 @@ factuur van de werkorder gecrediteerd is.
   werkorders van die klant, over alle statussen. Bovenaan staat dan **Klant:** met de naam; het kruisje ernaast toont
   weer de werkorders van alle klanten.
 - **Zoeken** — de cursor staat meteen in het zoekveld. Er wordt gezocht in het nummer, de klant (op naam of klantnummer), de werf, het adres,
-  het telefoonnummer, de medewerker, het voertuig, de omschrijving, de instructies, de interne opmerking, het
+  het telefoonnummer, de medewerker en zijn [collega's](#collegas) (op hun code), het voertuig, de omschrijving, de instructies, de interne opmerking, het
   factuurnummer en het contractnummer. Accenten en spaties maken niet uit: *Liege* vindt ook *Liège*, *0475123456*
   vindt ook *0475 12 34 56*, en *dewaele* vindt ook de klant *De Waele*.
 - **Sorteren** — klik op een kolomtitel; nog eens klikken keert de volgorde om.
@@ -87,7 +87,7 @@ waaruit ze voortkomt, de offerte waaruit ze ontstond, de datum van ingave, de te
 adres — of van de klant, als het adres er geen heeft —, het bedrag met de btw-code, en de factuur. Klik op de klant of het contract om het te openen. Is de klant geblokkeerd, dan
 staat er **Klant geblokkeerd** naast de naam; u kunt gewoon verder.
 
-![De werkorderfiche van Tuincentrum De Linde: de kaart bovenaan, de planning met medewerker, bijrijder en voertuig, het adres, de instructies en de vinkjes](images/werkorder-fiche.png "Werkorderfiche")
+![De werkorderfiche van Tuincentrum De Linde: de kaart bovenaan, de planning met medewerker, Collega's en voertuig, het adres, de instructies en de vinkjes](images/werkorder-fiche.png "Werkorderfiche")
 
 ### Een losse werkorder aan een contract koppelen
 
@@ -110,7 +110,7 @@ onderaan (zie [Facturatie](#facturatie)).
 | Veld | Toelichting |
 |---|---|
 | Status | Volgt uit de datums, u kiest hem niet zelf. Zie [de status](#de-status). |
-| Medewerker, Bijrijder, Voertuig | Wie het werk doet, wie meerijdt en met welk voertuig. Als bijrijder kiest u uit de medewerkers die daarvoor aangeduid zijn. Is de medewerker afwezig op de geplande dag, dan staat er een melding onder zijn naam. Kiest u een medewerker met een vast voertuig, dan komt dat voertuig erop als het vak leeg was of nog het voertuig van de vorige medewerker droeg; een voertuig dat u zelf koos, blijft staan. Hetzelfde gebeurt op het planbord en bij de werkorders van een contract. |
+| Medewerker, Collega's, Voertuig | Wie het werk doet, wie er mee gaat (zie [Collega's](#collegas)) en met welk voertuig. Is de medewerker afwezig op de geplande dag, dan staat er een melding onder zijn naam. Kiest u een medewerker met een vast voertuig, dan komt dat voertuig erop als het vak leeg was of nog het voertuig van de vorige medewerker droeg; een voertuig dat u zelf koos, blijft staan. Hetzelfde gebeurt op het planbord en bij de werkorders van een contract. |
 | Uit te voeren | Verzet u deze datum, dan schuift **Gepland** mee — zolang de werkorder niet uitgevoerd is. |
 | Gepland, Uitgevoerd | De dag waarop het werk gepland staat en de dag waarop het gedaan is. Verzet u **Gepland** naar een dag die al voorbij is, dan vraagt CleanOps bij **Bewaren** eerst *Toch bewaren?*. |
 | Tijdsdeel | Eerste werk, Voormiddag, Namiddag, Volledige dag of Anders. Bij **Anders** verschijnt een uurafspraak: *vóór*, *tussen*, *na* of *om* een uur. Enkel bij *tussen* staat er een tweede uur (**Tot**); *om* is een vast uur, bijvoorbeeld *Om 10:00*. Het tijdsdeel bepaalt de [volgorde in de planning](planning.md#de-volgorde-in-een-dag). |
@@ -135,6 +135,32 @@ onderaan (zie [Facturatie](#facturatie)).
 
 Draagt de werkorder de code van een medewerker die niet meer in de lijst staat, dan ziet u die code met *niet meer in
 de lijst* erbij. Ze blijft staan tot u iemand anders kiest.
+
+### Collega's
+
+Gaan er meer mensen mee op een klus, dan zet u ze bij **Collega's**, in het blok **Planning**. De **medewerker** blijft wie
+het werk leidt: in zijn rij staat de werkorder op het planbord, en op zijn naam telt ze in de
+[omzet per medewerker](omzet-per-medewerker-en-voertuig.md). De collega's gaan mee.
+
+1. Klik in **Collega's** en kies een medewerker. Typ een stuk van de naam om te zoeken. U kiest uit alle actieve
+   medewerkers, behalve de medewerker zelf.
+2. Kies er zoveel als nodig. Met het kruisje naast een naam haalt u een collega weer weg.
+3. Klik op **Bewaren**.
+
+Is een collega afwezig op de geplande dag (verlof, ziekte), dan staat er een melding onder het vak. U kunt gewoon bewaren.
+
+Zo werkt een collega door in de rest van CleanOps:
+
+| Waar | Wat |
+|---|---|
+| Planbord | In de rij van de collega staat op die dag een kaart **mee met** en de naam van de medewerker. Zie [Collega's op het bord](planning.md#collegas-op-het-bord). |
+| App | De collega ziet de werkorder in zijn [planning van de dag](app/planning.md) en noteert er zijn eigen uren op. Het voorstel van de [uren](app/werkorder.md#uren-en-starttarief) telt de tijd van iedereen samen. |
+| Werkbon | Elke collega staat erop met een label **+** en zijn naam. |
+| Verlof | Boekt u verlof voor een collega, dan telt CleanOps ook de werkorders waar hij collega is. |
+| Werkorderlijst | Met **Zoeken** op de code van een medewerker vindt u ook de werkorders waar hij collega was. De kolom **Collega's** zet u erbij met de kolomkiezer. |
+
+!!! info "Vroeger: de bijrijder"
+    Een werkorder had vroeger één bijrijder. Die staat nu als collega op de werkorder.
 
 ### De vinkjes
 

@@ -32,7 +32,7 @@ pas affiché.
 | Bloc | Contenu |
 |---|---|
 | En haut | Le client, le chantier et le statut. Le **mode de paiement**, s'il a été choisi (le montant sur place figure sous Planning). L'adresse avec **Itinéraire**, qui ouvre le trajet dans l'application de cartes ; le numéro de téléphone avec **Appeler**. |
-| Planning | **Planifié** : le jour et la partie de journée. **Exécuté** : le jour où le travail a été exécuté. Le **collaborateur** et le convoyeur, le **véhicule** et le **montant sur place**. |
+| Planning | **Planifié** : le jour et la partie de journée. **Exécuté** : le jour où le travail a été exécuté. Le **collaborateur** et ses collègues, le **véhicule** et le **montant sur place**. |
 | Travail | L'**instruction**, la **mission**, la **remarque**, le **matériel** et le **tarif**. |
 | Temps | Chaque enregistrement du chrono : **travail** ou **déplacement**, qui, de quand à quand et combien de temps. |
 | Notes, Photos | Ce que l'équipe a noté et photographié. |

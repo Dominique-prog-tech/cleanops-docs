@@ -149,6 +149,19 @@ toch gebeurd is.
 Draagt een werkorder de code van een medewerker die niet meer in de lijst staat, dan staat ze bij
 **(niet toegewezen)**, met die code schuin eronder.
 
+### Collega's op het bord
+
+Staan er [collega's](werkorders.md#collegas) op een werkorder, dan staat de werkorder zoals altijd in de rij van de
+medewerker. In de rij van elke collega staat op die dag een witte kaart **mee met** en de naam van de medewerker, met de
+klant en de gemeente eronder. Zo ziet u dat de collega die dag bezet is.
+
+- Een kaart *mee met* kunt u niet verslepen. Verplaats de werkorder in de rij van de medewerker: de kaarten van de
+  collega's verhuizen mee.
+- Een klik op de kaart kiest de werkorder, zoals een gewone kaart. Hebt u al een werkorder gekozen, dan zet de klik die
+  in het vak van de collega.
+- Sleept u de werkorder naar de rij van een collega, dan wordt hij de medewerker en is hij geen collega meer. De andere
+  collega's blijven.
+
 ### Klant verwittigd
 
 Rechtsonder op elke geplande kaart staat **NOK** (rood) of **OK** (groen): weet de klant wanneer de ploeg komt? Hebt u de klant

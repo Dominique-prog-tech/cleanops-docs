@@ -84,7 +84,7 @@ Gemeente de plaatsen van die postcode aan (9800: Deinze, Astene, Vinkt…); u ma
 | Actief | Of de persoon meedraait. Wie niet meer werkt, zet u op niet-actief; de fiche en alle historiek blijven bestaan. |
 | Op pensioen | Een aparte aanduiding naast Actief, zodat u wie gepensioneerd is apart kunt tonen. |
 | Opstartdatum | De eerste werkdag. Vóór die dag telt de medewerker niet mee bij het samenstellen van ploegen. |
-| Chauffeur, Bijrijder | De rol bij een opdracht. Iemand kan beide zijn. |
+| Chauffeur, Bijrijder | De rol in een [ploeg](ploegen.md). Iemand kan beide zijn. Voor de [collega's](werkorders.md#collegas) op een werkorder speelt ze geen rol: daar kiest u uit alle actieve medewerkers. |
 | Uitsluiten van ploegtelling | De medewerker telt niet mee in de tellingen van [Ploegen](ploegen.md#het-overzicht) (Ingepland, Beschikbaar, Regimevrij). In een ploeg zetten kan wel. |
 | Voertuig | Het vaste voertuig van de medewerker. Krijgt een werkorder deze medewerker, dan komt zijn voertuig er vanzelf op — zie [Werkorders](werkorders.md). Op het planbord staat het kenteken onder zijn naam. Een afgevoerd voertuig komt niet meer op nieuw werk. |
 | Prioriteit | Bepaalt de volgorde: hoger komt bovenaan, in deze lijst en overal waar u een medewerker kiest. Zo staan uw vaste chauffeurs vooraan. |

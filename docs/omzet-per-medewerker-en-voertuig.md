@@ -20,7 +20,7 @@ zondag. Onder de keuzes staan de datums van de periode, met het totaal erachter.
 
 Met de tweede keuzelijst kiest u de indeling:
 
-- **Medewerker** — per uitvoerder van de werkorder. Een bijrijder telt niet mee. Werk zonder uitvoerder staat onder
+- **Medewerker** — per uitvoerder van de werkorder. Een [collega](werkorders.md#collegas) telt niet mee. Werk zonder uitvoerder staat onder
   *(niet toegewezen)*.
 - **Voertuig** — per voertuig van de **werkorder**. Werk zonder voertuig staat onder *(geen voertuig)*.
 

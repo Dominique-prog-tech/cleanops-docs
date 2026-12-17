@@ -151,7 +151,7 @@ le retrouve vite. Chaque tarif montre le prix par unité HTVA et la TVA. **Enreg
 ### Heures et tarif de démarrage
 
 Avant que le collaborateur fasse signer le client ou termine l'ordre de travail, l'app montre **Vérifier les heures** : les
-lignes que CleanOps propose à partir du temps enregistré par toute l'équipe, avec les tarifs de la
+lignes que CleanOps propose à partir du temps enregistré par toute l'équipe et les [collègues](../werkorders.fr.md#collegues), avec les tarifs de la
 [fiche d'entreprise](../beheer/bedrijfsfiche.fr.md#heures-et-tarif-de-demarrage-dans-lapp). En haut figure le temps mesuré, et
 pour chaque ligne le temps facturé.
 

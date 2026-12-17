@@ -30,7 +30,7 @@ De fiche toont wat de ploeg ter plaatse ziet, en daarbij hoe het werk uitgevoerd
 | Blok | Wat erin staat |
 |---|---|
 | Bovenaan | De klant, de werf en de status. De **betaalwijze**, als er een gekozen is (het bedrag ter plaatse staat onder Planning). Het adres met **Route**, die de weg opent in de kaartapp; het telefoonnummer met **Bellen**. |
-| Planning | **Gepland**: de dag en het dagdeel. **Uitgevoerd**: de dag waarop het werk uitgevoerd werd. De **medewerker** en de bijrijder, het **voertuig** en het **bedrag ter plaatse**. |
+| Planning | **Gepland**: de dag en het dagdeel. **Uitgevoerd**: de dag waarop het werk uitgevoerd werd. De **medewerker** en zijn collega's, het **voertuig** en het **bedrag ter plaatse**. |
 | Werk | De **instructie**, de **opdracht**, de **opmerking**, het **materiaal** en het **tarief**. |
 | Tijd | Elke registratie van de teller: **werken** of **verplaatsing**, wie, van wanneer tot wanneer en hoelang. |
 | Notities, Foto's | Wat de ploeg noteerde en fotografeerde. |

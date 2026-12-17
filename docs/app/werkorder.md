@@ -146,7 +146,7 @@ snel terug. Bij elk tarief staan de prijs per eenheid zonder btw en de btw. **Be
 ### Uren en starttarief
 
 Vóór de medewerker de klant laat tekenen of de werkorder afrondt, toont de app **Uren nakijken**: de lijnen die CleanOps
-voorstelt uit de geregistreerde tijd van de hele ploeg, met de tarieven van de [bedrijfsfiche](../beheer/bedrijfsfiche.md#uren-en-starttarief-in-de-app).
+voorstelt uit de geregistreerde tijd van de hele ploeg en de [collega's](../werkorders.md#collegas), met de tarieven van de [bedrijfsfiche](../beheer/bedrijfsfiche.md#uren-en-starttarief-in-de-app).
 Bovenaan staat de gemeten tijd, en bij elke lijn hoeveel tijd er aangerekend wordt.
 
 ![Het scherm Uren nakijken met Gemeten: werken 1:10, verplaatsing 0:20, en de lijnen Starttarief met aantal 1, Werkuur met aantal 0,75 (aangerekend 0:45) en Verplaatsing per uur met aantal 0,5 (aangerekend 0:30), en rechtsboven Bevestigen](../images/app-urenvoorstel.png "Uren nakijken"){ width="560" }

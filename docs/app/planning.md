@@ -4,7 +4,8 @@ description: "De planning in de mobiele app van CleanOps: het werk van de dag pe
 
 # De planning
 
-De app opent op de planning van vandaag: de werkorders van de medewerker en zijn ploeg, in de volgorde van de dag.
+De app opent op de planning van vandaag: de werkorders van de medewerker en zijn ploeg, en die waar hij
+[collega](../werkorders.md#collegas) op is, in de volgorde van de dag.
 
 ![De planning in de app op een tablet op maandag 2 november, met de ploeg van Tom Verbeke: links twee werkorders, elk met het tijdsdeel, de klant, het adres en Route, en onderaan de knop Nieuwe werkorder; rechts de gekozen werkorder van Tuincentrum De Linde met Mijn teller](../images/app-planning.png "De planning"){ width="560" }
 

@@ -150,6 +150,18 @@ vers un nouveau jour, ou indiquez la date sous **Exécuté** sur la fiche de l'o
 Si un ordre porte le code d'un collaborateur qui ne figure plus dans la liste, il se trouve sous **(non attribué)**,
 avec ce code en italique en dessous.
 
+### Les collègues sur le tableau
+
+Si des [collègues](werkorders.fr.md#collegues) figurent sur un ordre de travail, l'ordre reste comme toujours dans la ligne du
+collaborateur. Dans la ligne de chaque collègue figure ce jour-là une carte blanche **avec** suivie du nom du collaborateur,
+avec le client et la commune en dessous. Vous voyez ainsi que le collègue est occupé ce jour-là.
+
+- Une carte *avec* ne se glisse pas. Déplacez l'ordre dans la ligne du collaborateur : les cartes des collègues suivent.
+- Un clic sur la carte choisit l'ordre, comme une carte ordinaire. Si vous avez déjà choisi un ordre, le clic le place
+  dans la case du collègue.
+- Si vous glissez l'ordre vers la ligne d'un collègue, il devient le collaborateur et n'est plus collègue. Les autres
+  collègues restent.
+
 ### Client averti
 
 En bas à droite de chaque carte planifiée figure **NOK** (rouge) ou **OK** (vert) : le client sait-il quand l'équipe passe ?

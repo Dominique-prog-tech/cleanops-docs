@@ -183,7 +183,7 @@ ramène à l'onglet Adresses.
 #### L'onglet Ordres de travail d'une adresse
 
 Sur une adresse existante, l'onglet **Ordres de travail** figure à côté d'**Adresse** : tous les ordres de travail à
-cette adresse, du plus récent au plus ancien, avec la planification, le statut, le collaborateur et le convoyeur, les
+cette adresse, du plus récent au plus ancien, avec la planification, le statut, le collaborateur et les collègues, les
 instructions, le matériel, la remarque interne et le numéro de facture. Vous voyez ainsi ce qui était nécessaire les
 fois précédentes. Si du travail d'un autre client est lié à cette adresse — après un déplacement, le travail clôturé
 reste chez le client précédent —, une colonne **Client** s'ajoute.

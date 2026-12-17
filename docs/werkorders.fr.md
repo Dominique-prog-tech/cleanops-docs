@@ -20,7 +20,7 @@ Pour chaque ordre, vous voyez le numéro, le client, la date de commande, le sta
 **Exécuté**, la commune, le **tarif** (le travail à faire), le collaborateur et le montant. Un ordre avec **Gros
 travaux** apparaît en vert clair.
 
-Contrat, À exécuter, Chantier, Quantité, Unité, Prix unit., Facture, Date facture, Note de crédit et Comptant sont masqués par défaut,
+Contrat, À exécuter, Chantier, Collègues, Quantité, Unité, Prix unit., Facture, Date facture, Note de crédit et Comptant sont masqués par défaut,
 pour que la liste tienne aussi sur un écran plus petit : le sélecteur de colonnes les affiche. Si un ordre est facturé, le
 statut l'indique déjà ; le numéro de facture se retrouve aussi via **Rechercher**. La colonne **Note de crédit** montre le numéro
 de la note de crédit lorsque la facture de l'ordre a été créditée.
@@ -45,7 +45,7 @@ de la note de crédit lorsque la facture de l'ordre a été créditée.
   avec uniquement les ordres de ce client, tous statuts confondus. En haut figure alors **Client :** suivi du nom ; la
   croix à côté affiche à nouveau les ordres de tous les clients.
 - **Rechercher** — le curseur est directement dans le champ de recherche. La recherche porte sur le numéro, le client (par nom ou numéro de client),
-  le chantier, l'adresse, le téléphone, le collaborateur, le véhicule, la description, les instructions, la remarque
+  le chantier, l'adresse, le téléphone, le collaborateur et ses [collègues](#collegues) (par leur code), le véhicule, la description, les instructions, la remarque
   interne, le numéro de facture et le numéro de contrat. Les accents et les espaces n'ont pas d'importance : *Liege* trouve
   aussi *Liège*, *0475123456* trouve aussi *0475 12 34 56*, et *dewaele* trouve aussi le client *De Waele*.
 - **Trier** — cliquez sur un titre de colonne ; un second clic inverse l'ordre.
@@ -94,7 +94,7 @@ contrat dont il est issu, le devis dont il découle, la date d'encodage, le tél
 client, si l'adresse n'en a pas —, le montant avec le code TVA, et la facture. Cliquez sur le client ou le contrat pour l'ouvrir. Si le client est bloqué,
 **Client bloqué** figure à côté du nom ; vous pouvez continuer normalement.
 
-![La fiche d'un ordre de travail de Résidence Les Tilleuls : la carte en haut, la planification avec collaborateur, convoyeur et véhicule, l'adresse, les instructions et les cases à cocher](images/werkorder-fiche-fr.png "Fiche de l'ordre de travail")
+![La fiche d'un ordre de travail de Résidence Les Tilleuls : la carte en haut, la planification avec collaborateur, Collègues et véhicule, l'adresse, les instructions et les cases à cocher](images/werkorder-fiche-fr.png "Fiche de l'ordre de travail")
 
 ### Lier un ordre de travail isolé à un contrat
 
@@ -118,7 +118,7 @@ en bas (voir [Facturation](#facturation)).
 | Champ | Explication |
 |---|---|
 | Statut | Découle des dates ; vous ne le choisissez pas vous-même. Voir [le statut](#le-statut). |
-| Collaborateur, Convoyeur, Véhicule | Qui fait le travail, qui l'accompagne et avec quel véhicule. Comme convoyeur, vous choisissez parmi les collaborateurs désignés pour cela. Si le collaborateur est absent le jour planifié, un message figure sous son nom. Si vous choisissez un collaborateur avec un véhicule fixe, ce véhicule y figure si la case était vide ou portait encore le véhicule du collaborateur précédent ; un véhicule que vous avez choisi vous-même reste. Il en va de même sur le planning et pour les ordres de travail d'un contrat. |
+| Collaborateur, Collègues, Véhicule | Qui fait le travail, qui l'accompagne (voir [Collègues](#collegues)) et avec quel véhicule. Si le collaborateur est absent le jour planifié, un message figure sous son nom. Si vous choisissez un collaborateur avec un véhicule fixe, ce véhicule y figure si la case était vide ou portait encore le véhicule du collaborateur précédent ; un véhicule que vous avez choisi vous-même reste. Il en va de même sur le planning et pour les ordres de travail d'un contrat. |
 | À exécuter | Si vous déplacez cette date, **Planifié** suit — tant que l'ordre n'est pas exécuté. |
 | Planifié, Exécuté | Le jour où le travail est planifié et le jour où il a été fait. Si vous déplacez **Planifié** vers un jour déjà passé, CleanOps demande d'abord *Enregistrer quand même ?* lors de **Enregistrer**. |
 | Partie de la journée | Premier travail, Matin, Après-midi, Journée entière ou Autre. Avec **Autre**, un accord d'heure apparaît : *avant*, *entre*, *après* ou *à* une heure. Seul *entre* a une seconde heure (**À**) ; *à* est une heure fixe, par exemple *À 10:00*. La partie de la journée détermine l'[ordre dans le planning](planning.fr.md#lordre-dans-une-journee). |
@@ -143,6 +143,33 @@ en bas (voir [Facturation](#facturation)).
 
 Si l'ordre porte le code d'un collaborateur qui n'est plus dans la liste, vous voyez ce code suivi de
 *n'est plus dans la liste*. Il reste jusqu'à ce que vous choisissiez quelqu'un d'autre.
+
+### Collègues
+
+Si plusieurs personnes partent sur un chantier, ajoutez-les sous **Collègues**, dans le bloc **Planning**. Le
+**collaborateur** reste celui qui dirige le travail : l'ordre figure dans sa ligne du planning, et il compte à son nom dans le
+[chiffre d'affaires par collaborateur](omzet-per-medewerker-en-voertuig.fr.md). Les collègues l'accompagnent.
+
+1. Cliquez dans **Collègues** et choisissez un collaborateur. Tapez une partie du nom pour chercher. Vous choisissez parmi
+   tous les collaborateurs actifs, sauf le collaborateur lui-même.
+2. Choisissez-en autant que nécessaire. La croix à côté d'un nom retire un collègue.
+3. Cliquez sur **Enregistrer**.
+
+Si un collègue est absent le jour planifié (congé, maladie), un message figure sous la case. Vous pouvez enregistrer
+normalement.
+
+Voici ce qu'un collègue change dans le reste de CleanOps :
+
+| Où | Quoi |
+|---|---|
+| Planning | Dans la ligne du collègue figure ce jour-là une carte **avec** suivie du nom du collaborateur. Voir [Les collègues sur le tableau](planning.fr.md#les-collegues-sur-le-tableau). |
+| Application | Le collègue voit l'ordre dans son [planning du jour](app/planning.fr.md) et y note ses propres heures. La proposition d'[heures](app/werkorder.fr.md#heures-et-tarif-de-demarrage) additionne le temps de tout le monde. |
+| Bon de travail | Chaque collègue y figure avec une étiquette **+** et son nom. |
+| Congés | Si vous encodez un congé pour un collègue, CleanOps compte aussi les ordres où il est collègue. |
+| Liste des ordres | **Rechercher** sur le code d'un collaborateur trouve aussi les ordres où il était collègue. Le sélecteur de colonnes affiche la colonne **Collègues**. |
+
+!!! info "Avant : le convoyeur"
+    Un ordre de travail avait auparavant un seul convoyeur. Il figure désormais comme collègue sur l'ordre.
 
 ### Les cases à cocher
 

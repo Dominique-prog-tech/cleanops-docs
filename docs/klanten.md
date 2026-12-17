@@ -176,7 +176,7 @@ staat. Is het een dubbel adres, gebruik dan liever **Samenvoegen…**. Met **←
 #### Het tabblad Werkorders van een adres
 
 Op een bestaand adres staat naast **Adres** het tabblad **Werkorders**: alle werkorders op dat adres, de nieuwste eerst,
-met de planning, de status, de medewerker en de bijrijder, de instructies, het materiaal, de interne opmerking en het
+met de planning, de status, de medewerker en de collega's, de instructies, het materiaal, de interne opmerking en het
 factuurnummer. Zo ziet u wat er de vorige keren nodig was. Hangt er werk van een andere klant aan dit adres — na een
 verplaatsing blijft afgesloten werk bij de vorige klant —, dan staat er een kolom **Klant** bij.
 

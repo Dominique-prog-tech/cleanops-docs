@@ -20,7 +20,7 @@ semaine va du lundi au dimanche. Les dates de la période figurent sous les list
 
 Avec la deuxième liste, vous choisissez la répartition :
 
-- **Collaborateur** — par exécutant de l'ordre de travail. Un convoyeur ne compte pas. Le travail sans exécutant figure sous
+- **Collaborateur** — par exécutant de l'ordre de travail. Un [collègue](werkorders.fr.md#collegues) ne compte pas. Le travail sans exécutant figure sous
   *(non attribué)*.
 - **Véhicule** — par véhicule de l'**ordre de travail**. Le travail sans véhicule figure sous *(sans véhicule)*.
 
