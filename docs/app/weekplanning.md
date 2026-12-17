@@ -51,7 +51,9 @@ Elke regel heeft links een kleurstaafje, in dezelfde kleuren als het planbord:
 - **rood**, met *Niet uitgevoerd*: een werkorder van een voorbije dag die nog niet uitgevoerd is;
 - *Teruggaan* in het oranje (vanaf versie 1.4.0): de ploeg moet nog eens terug voor deze werkbon;
 - de **kleur van de medewerker**: gepland werk;
-- verlof en blokken staan er zoals op het bord.
+- verlof en blokken staan er zoals op het bord;
+- een grijze regel **mee met** en een naam: de medewerker gaat die dag als [collega](../werkorders.md#collegas) mee op het
+  werk van die naam. U versleept ze niet; de werkorder zelf staat in de rij van de medewerker.
 
 Een feestdag staat in het rood bij de dag. Een tik op een werkorder opent ze in [Werkorders](kantoor-werkorders.md), als uw
 rol het recht op de werkorders heeft.

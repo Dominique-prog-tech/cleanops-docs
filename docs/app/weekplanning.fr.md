@@ -55,7 +55,9 @@ Chaque ligne a à gauche une barre de couleur, dans les mêmes couleurs que le t
 - **rouge**, avec *Non exécuté* : un ordre de travail d'un jour passé qui n'est pas encore exécuté ;
 - *Retour* en orange (à partir de la version 1.4.0) : l'équipe doit repasser pour ce bon de travail ;
 - la **couleur du collaborateur** : du travail planifié ;
-- les congés et les blocs figurent comme sur le tableau.
+- les congés et les blocs figurent comme sur le tableau ;
+- une ligne grise **avec** suivie d'un nom : ce jour-là, le collaborateur accompagne comme [collègue](../werkorders.fr.md#collegues)
+  le travail de ce nom. Elle ne se glisse pas ; l'ordre de travail lui-même figure dans la ligne du collaborateur.
 
 Un jour férié figure en rouge à côté du jour. Toucher un ordre de travail l'ouvre dans [Ordres de travail](kantoor-werkorders.fr.md),
 si votre rôle a le droit sur les ordres de travail.
