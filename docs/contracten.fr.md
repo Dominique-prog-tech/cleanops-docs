@@ -145,7 +145,8 @@ Voici comment CleanOps calcule les passages :
 - Un passage le **week-end** glisse au lundi. Pour un contrat hebdomadaire, ce sont les jours cochés qui comptent,
   y compris un samedi.
 - Un passage un **jour férié** ou un **jour de fermeture** glisse au jour ouvrable suivant. Les jours fériés et de
-  fermeture se trouvent sous [Jours fériés](beheer/feestdagen.fr.md).
+  fermeture se trouvent sous [Jours fériés](beheer/feestdagen.fr.md). Si ce jour ouvrable tombe après le passage normal suivant, ou
+  après la date de fin du contrat, le passage est supprimé.
 - En **Quotidien** (tous les … jours), les passages suivants glissent aussi : le suivant vient le nombre de jours réglé après le jour
   où le passage a réellement lieu. Pour un contrat tous les 10 jours qui glisse du samedi au lundi, le suivant vient 10 jours après ce
   lundi. En hebdomadaire, mensuel et annuel, le rythme reste sur le jour choisi.
@@ -155,7 +156,8 @@ Voici comment CleanOps calcule les passages :
 
 !!! info "Jours fériés inconnus"
     Si CleanOps ne peut momentanément pas récupérer les jours fériés, le cadre indique que les dates ne tiennent
-    compte que des jours de fermeture. Réessayez plus tard.
+    compte que des jours de fermeture. Réessayez plus tard. La nuit, CleanOps ne crée alors pas de nouveaux ordres de travail :
+    la nuit suivante, il les rattrape.
 
 ### Si vous modifiez l'exécutant ou la partie de la journée
 

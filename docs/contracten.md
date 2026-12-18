@@ -144,7 +144,8 @@ Zo rekent CleanOps de beurten:
 - Een beurt in het **weekend** schuift naar maandag. Bij een wekelijks contract gelden de dagen die u aanvinkt,
   ook een zaterdag.
 - Een beurt op een **feestdag** of een **sluitingsdag** schuift naar de volgende werkdag. De feestdagen en
-  sluitingsdagen staan bij [Feestdagen](beheer/feestdagen.md).
+  sluitingsdagen staan bij [Feestdagen](beheer/feestdagen.md). Valt die werkdag pas na de volgende gewone beurt, of na de einddatum
+  van het contract, dan vervalt de beurt.
 - Bij **Dagelijks** (om de … dagen) schuiven de volgende beurten mee: de volgende komt het ingestelde aantal dagen ná de dag waarop
   de beurt werkelijk valt. Bij een contract om de 10 dagen dat van zaterdag naar maandag schuift, komt de volgende 10 dagen na die
   maandag. Bij wekelijks, maandelijks en jaarlijks blijft het ritme op de gekozen dag.
@@ -154,7 +155,7 @@ Zo rekent CleanOps de beurten:
 
 !!! info "Feestdagen niet bekend"
     Kan CleanOps de feestdagen even niet ophalen, dan zegt het kader dat de datums enkel met de sluitingsdagen
-    rekening houden. Kijk later opnieuw.
+    rekening houden. Kijk later opnieuw. 's Nachts maakt CleanOps dan geen nieuwe werkorders: de volgende nacht haalt het ze in.
 
 ### Als u de uitvoerder of het tijdsdeel wijzigt
 
