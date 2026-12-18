@@ -18,6 +18,9 @@ de volgende.
 
 Vanaf versie 1.3.3 staat onder een werkorder in het klein hoe er **betaald** werd, bijvoorbeeld *Cash (ter plaatse) · € 90,75*. Het
 bedrag staat er enkel bij een betaling ter plaatse: het is wat de medewerker in de app noteerde, niet het gefactureerde bedrag.
+Een dringende werkorder draagt het rode label **dringend**.
+
+![De lijst Werkorders op een telefoon met 60 gevonden werkorders: onder werkorder 900160 Cash (ter plaatse) · € 90,75, onder 900159 Payconiq (ter plaatse) · € 187,50, en werkorder 900158 met het rode label dringend](../images/app-kantoor-betaalregel.png "De betaling in de lijst")
 
 Op een **tablet** staat de fiche rechts naast de lijst; op een **telefoon** opent ze als een eigen scherm.
 
@@ -60,6 +63,8 @@ Vanaf versie 1.3.3 veegt u een werkorder in de lijst **Werkorders** of **Nog in 
 app vraagt eerst *Werkorder … naar de prullenbak?*. Na **Naar de prullenbak** staat onderaan een melding met **Ongedaan maken**:
 daarmee staat de werkorder meteen terug. Later haalt u ze terug via de [prullenbak](../beheer/prullenbak.md) op de computer.
 
+![Werkorder 900160 naar links geveegd in de lijst Werkorders, met de vraag Werkorder 900160 naar de prullenbak? en de knoppen Annuleren en Naar de prullenbak](../images/app-kantoor-veeg.png "Een werkorder verwijderen")
+
 Vegen kan enkel met het recht om werkorders te wijzigen, en niet bij een werkorder die gefactureerd of door de klant getekend is.
 Zolang de vorige toepassing de werkorders bijhoudt, kan het niet.
 
@@ -71,7 +76,7 @@ met het recht **Klanten bewerken** ook voor een nieuwe klant. U hebt een verbind
 Tik rechtsonder op **Nieuwe werkorder**: op het **Overzicht** of de [Weekplanning](weekplanning.md), en vanaf versie 1.3.1 ook op dit scherm en, als u ook medewerker bent, op uw [planning](planning.md). Het formulier heeft vier delen:
 
 1. **Klant.** Zoek op naam, telefoon, gemeente of klantnummer. Staat de klant er niet tussen, tik dan op **Nieuwe klant:** gevolgd
-   door wat u typte. Een naam komt in het veld Naam, een nummer in het veld **Telefoon of gsm** (mag leeg). Vanaf versie 1.3.3 vult u ook het **e-mailadres** in (mag leeg). Kies **Particulier** of **Bedrijf** en vul het adres in.
+   door wat u typte. Een naam komt in het veld Naam, een nummer in het veld **Telefoon of gsm** (mag leeg). Vanaf versie 1.3.3 vult u ook het **e-mailadres** in (mag leeg). Kies **Particulier** of **Bedrijf**, vul het adres in en kies de taal van de klant, **NL** of **FR**.
    Bij een bedrijf haalt **Ophalen** de naam en het adres uit de KBO. Het btw-nummer mag leeg blijven, maar zonder nummer maakt CleanOps nog geen factuur.
 2. **Adres.** Bij een bestaande klant kiest u een van zijn adressen. Ligt de werf ergens anders, zet dan **De werf ligt op een ander adres** aan.
 3. **Werk.** De **omschrijving** komt op de factuur en telt hoogstens 150 tekens (in een app van vóór versie 1.4.3: 35). Waarover het precies gaat, zet u in de **instructies**, die de ploeg leest.
@@ -80,7 +85,7 @@ Tik rechtsonder op **Nieuwe werkorder**: op het **Overzicht** of de [Weekplannin
 Bestaat de klant misschien al, dan toont de app die klanten voor er iets bewaard wordt: tik op de juiste, of kies **Toch een nieuwe klant**. Tarief, btw en bedrag
 vult kantoor later aan op de computer.
 
-![Nieuwe werkorder op een telefoon: een nieuwe klant met Particulier of Bedrijf, Naam, Telefoon of gsm en het adres](../images/app-kantoor-nieuw.png "Nieuwe werkorder")
+![Nieuwe werkorder op een telefoon: de nieuwe klant Peeters Bart met Particulier of Bedrijf, Naam, Telefoon of gsm, E-mail, het adres, de taal NL of FR en Toch een bestaande klant](../images/app-kantoor-nieuw.png "Nieuwe werkorder")
 
 ## Veelgestelde vragen
 

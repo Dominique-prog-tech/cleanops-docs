@@ -17,8 +17,11 @@ ou un numéro de contrat. C'est la même recherche que dans la liste Ordres de t
 Sans terme de recherche, la liste affiche tous les ordres de travail. Au-dessus de la liste figure le nombre d'ordres de travail trouvés. L'application en affiche 30 à la fois ; avec
 **Charger plus** en bas, les suivants arrivent.
 
-À partir de la version 1.3.3, sous un ordre de travail figure en petit comment il a été **payé**, par exemple *Cash (sur place) · € 90,75*.
+À partir de la version 1.3.3, sous un ordre de travail figure en petit comment il a été **payé**, par exemple *Espèces (sur place) · € 90,75*.
 Le montant n'y figure que pour un paiement sur place : c'est ce que le collaborateur a noté dans l'application, pas le montant facturé.
+Un ordre urgent porte l'étiquette rouge **urgent**.
+
+![La liste Ordres de travail sur un téléphone avec 60 ordres de travail trouvés : sous l'ordre 900160 Espèces (sur place) · € 90,75, sous 900159 Payconiq (sur place) · € 187,50, et l'ordre 900158 avec l'étiquette rouge urgent](../images/app-kantoor-betaalregel-fr.png "Le paiement dans la liste")
 
 Sur une **tablette**, la fiche figure à droite de la liste ; sur un **téléphone**, elle s'ouvre comme un écran à part.
 
@@ -63,6 +66,8 @@ pour le supprimer. L'application demande d'abord *Mettre l'ordre de travail … 
 avec **Annuler** apparaît en bas : l'ordre revient aussitôt. Plus tard, vous le récupérez via la [corbeille](../beheer/prullenbak.fr.md)
 sur l'ordinateur.
 
+![L'ordre de travail 900160 glissé vers la gauche dans la liste Ordres de travail, avec la question Mettre l'ordre de travail 900160 à la corbeille ? et les boutons Annuler et Vers la corbeille](../images/app-kantoor-veeg-fr.png "Supprimer un ordre de travail")
+
 Glisser n'est possible qu'avec le droit de modifier les ordres de travail, et pas pour un ordre facturé ou signé par le client.
 Tant que l'application précédente tient les ordres de travail, ce n'est pas possible.
 
@@ -74,7 +79,7 @@ travail**, et avec le droit **Modifier les clients** aussi pour un nouveau clien
 Touchez **Nouvel ordre** en bas à droite : sur l'**Aperçu** ou le [Planning de la semaine](weekplanning.fr.md) et, à partir de la version 1.3.1, aussi sur cet écran et, si vous êtes également collaborateur, sur votre [planning](planning.fr.md). Le formulaire comporte quatre parties :
 
 1. **Client.** Cherchez par nom, téléphone, commune ou numéro de client. Si le client n'y figure pas, touchez **Nouveau client :** suivi de ce que vous avez tapé. Un nom
-   va dans le champ Nom, un numéro dans le champ **Téléphone ou GSM** (peut rester vide). À partir de la version 1.3.3, vous indiquez aussi l'**adresse e-mail** (peut rester vide). Choisissez **Particulier** ou **Entreprise** et remplissez l'adresse. Pour une entreprise,
+   va dans le champ Nom, un numéro dans le champ **Téléphone ou GSM** (peut rester vide). À partir de la version 1.3.3, vous indiquez aussi l'**adresse e-mail** (peut rester vide). Choisissez **Particulier** ou **Entreprise**, remplissez l'adresse et choisissez la langue du client, **NL** ou **FR**. Pour une entreprise,
    **Récupérer** reprend le nom et l'adresse de la BCE. Le numéro de TVA peut rester vide, mais sans numéro, CleanOps ne crée pas encore de facture.
 2. **Adresse.** Pour un client existant, vous choisissez l'une de ses adresses. Si le chantier est ailleurs, activez **Le chantier est à une autre adresse**.
 3. **Travail.** La **description** figure sur la facture et compte au plus 150 caractères (dans une application antérieure à la version 1.4.3 : 35). Ce dont il s'agit exactement va dans les **instructions**, que l'équipe lit.
@@ -83,7 +88,7 @@ Touchez **Nouvel ordre** en bas à droite : sur l'**Aperçu** ou le [Planning de
 Si le client existe peut-être déjà, l'application montre ces clients avant tout enregistrement : touchez le bon, ou choisissez **Quand même un nouveau client**. Le bureau
 complète le tarif, la TVA et le montant plus tard sur l'ordinateur.
 
-![Nouvel ordre de travail sur un téléphone : un nouveau client avec Particulier ou Entreprise, Nom, Téléphone ou GSM et l'adresse](../images/app-kantoor-nieuw-fr.png "Nouvel ordre de travail")
+![Nouvel ordre de travail sur un téléphone : le nouveau client Dupont Marc avec Particulier ou Entreprise, Nom, Téléphone ou GSM, E-mail, l'adresse, la langue NL ou FR et Plutôt un client existant](../images/app-kantoor-nieuw-fr.png "Nouvel ordre de travail")
 
 ## Questions fréquentes
 

@@ -22,7 +22,10 @@ Staat het er, dan zegt een label hoe de werkorder ervoor staat:
 | **Afgerond** | In het groen, de kaart iets vager: het werk is gedaan. |
 | **Teller loopt** | De medewerker registreert er nu tijd op. |
 | **Niet uitgevoerd** | Gepland op een dag die al voorbij is, en nog niet afgerond. |
+| **dringend** | In het rood (vanaf versie 1.4.4): het kantoor markeerde het werk als dringend. Het moet zo snel mogelijk gebeuren. |
 | **Teruggaan** | In het oranje (vanaf versie 1.4.0): de ploeg moet nog eens terug voor deze werkbon. Zie [Nog niet klaar: teruggaan](laten-tekenen.md#nog-niet-klaar-teruggaan). |
+
+![De planning op maandag 21 december met de werkorder van Janssens Koen, Voormiddag en het rode label dringend, onder die van Tuincentrum De Linde](../images/app-planning-dringend.png "Een dringende werkorder")
 
 ## Ploeg, voertuig en dagroute
 

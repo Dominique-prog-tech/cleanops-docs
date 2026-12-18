@@ -185,6 +185,8 @@ Vanaf versie 1.3.3 van de app. Boven het bedrag staat de btw van de werkorder, b
 Kent de medewerker het bedrag zonder btw, dan tikt hij op **Excl. btw** en vult hij dat bedrag in. De app rekent de btw erbij en
 toont de som eronder, bijvoorbeeld *€ 75,00 + 21 % btw = € 90,75*.
 
+![Betaling ter plaatse op werkorder 900160 met Btw van deze werkorder: 21 % btw, Excl. btw gekozen, het bedrag 75 en eronder € 75,00 + 21 % btw = € 90,75, de betaalwijze Cash en de knop Betaling bewaren](../images/app-betaling-excl.png "Een bedrag zonder btw")
+
 - Bewaard wordt altijd het bedrag **inclusief btw**. Na het bewaren staat het veld weer op **Incl. btw**, met dat bedrag.
 - De app rekent met de [btw-codes](../beheer/btw-codes.md) van uw bedrijf, niet met vaste percentages.
 - Heeft de werkorder nog geen btw-code, dan kiest de medewerker er een onder **Btw-code**. Die komt bij het bewaren op de

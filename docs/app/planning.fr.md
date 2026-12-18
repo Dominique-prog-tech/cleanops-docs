@@ -22,7 +22,10 @@ Le cas échéant, une étiquette indique où en est l'ordre de travail :
 | **Terminé** | En vert, la carte un peu plus pâle : le travail est fait. |
 | **Chrono en cours** | Le collaborateur y enregistre du temps en ce moment. |
 | **Non exécuté** | Planifié sur un jour déjà passé, et pas encore terminé. |
+| **urgent** | En rouge (à partir de la version 1.4.4) : le bureau a marqué le travail comme urgent. Il doit se faire au plus vite. |
 | **Retour** | En orange (à partir de la version 1.4.0) : l'équipe doit repasser pour ce bon de travail. Voir [Pas terminé : repasser](laten-tekenen.fr.md#pas-termine-repasser). |
+
+![Le planning du lundi 21 décembre avec l'ordre de travail de Janssens Koen, Matin et l'étiquette rouge urgent, sous celui de Tuincentrum De Linde](../images/app-planning-dringend-fr.png "Un ordre de travail urgent")
 
 ## Équipe, véhicule et itinéraire du jour
 
