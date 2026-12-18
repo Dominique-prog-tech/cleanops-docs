@@ -167,6 +167,16 @@ niet uitgevoerd of gefactureerd zijn, en die nog de oude uitvoerder of het oude 
 werkorder aan een andere medewerker, dan houdt die ze; verplaatste iemand ze naar een ander tijdsdeel, dan blijft dat
 tijdsdeel. Wijzigde u ook het ritme, dan volgt daarna de vraag over het ritme.
 
+### Als u de prijs wijzigt
+
+CleanOps maakt de werkorders van de komende 90 dagen op voorhand, met de prijs van dat moment. Wijzigt u de prijs,
+het aantal, het tarief, de btw-code of een bijkomende lijn van een contract, bijvoorbeeld bij de jaarlijkse indexering,
+dan vraagt CleanOps na het bewaren of de komende werkorders die nog de oude prijs dragen, de nieuwe krijgen:
+**Aanpassen** of **Laten staan**. Dat geldt enkel voor werkorders van vandaag of later die nog niet uitgevoerd,
+getekend of gefactureerd zijn. Paste iemand de prijs van een werkorder aan, dan houdt die haar prijs; voegde iemand er
+een lijn aan toe of wijzigde hij een lijn, dan blijven haar lijnen zoals ze zijn. Kiest u **Laten staan**, dan krijgen
+enkel de werkorders die CleanOps vanaf nu maakt de nieuwe prijs.
+
 ### Als u het ritme wijzigt
 
 Wijzigt u het ritme van een contract dat al werkorders voor de komende tijd heeft, dan vraagt CleanOps na het

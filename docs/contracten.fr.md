@@ -168,6 +168,16 @@ ou plus tard, pas encore exécutés ni facturés, qui ont encore l'ancien exécu
 Si quelqu'un a confié un ordre à un autre collaborateur, celui-ci le garde ; si quelqu'un l'a déplacé vers une autre
 partie de la journée, celle-ci reste. Si vous avez aussi modifié le rythme, la question sur le rythme suit.
 
+### Si vous modifiez le prix
+
+CleanOps crée à l'avance les ordres de travail des 90 jours à venir, avec le prix de ce moment. Si vous modifiez le
+prix, la quantité, le tarif, le code TVA ou une ligne supplémentaire d'un contrat, par exemple lors de l'indexation
+annuelle, CleanOps demande après l'enregistrement si les ordres à venir qui portent encore l'ancien prix reçoivent le
+nouveau : **Adapter** ou **Laisser**. Cela ne vaut que pour les ordres d'aujourd'hui ou plus tard, pas encore
+exécutés, signés ni facturés. Si quelqu'un a adapté le prix d'un ordre, celui-ci garde son prix ; si quelqu'un y a
+ajouté ou modifié une ligne, ses lignes restent telles quelles. Si vous choisissez **Laisser**, seuls les ordres que
+CleanOps crée à partir de maintenant reçoivent le nouveau prix.
+
 ### Si vous modifiez le rythme
 
 Si vous modifiez le rythme d'un contrat qui a déjà des ordres de travail pour les prochains temps, CleanOps demande
