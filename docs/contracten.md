@@ -133,6 +133,8 @@ Kies onder **Frequentie** hoe vaak de beurten terugkomen. Naargelang de keuze ve
 **Op afroep.** Voor een klant met een vaste afspraak maar zonder vast ritme. **Werkorder maken** maakt meteen één werkorder met het
 adres, het tarief, de afgesproken prijs, de bijkomende lijnen, de opmerkingen en de bijlagen van het contract, uit te voeren vandaag,
 en opent ze. Daar plant u ze in. Hebt u het contract net gewijzigd, bewaar dan eerst: de werkorder komt uit het bewaarde contract.
+Lukt het kopiëren van de bijlagen niet, dan blijft de contractfiche open met een melding en een link naar de nieuwe werkorder: voeg
+de bijlagen daar zelf toe.
 
 Het kader eronder zegt na **Voorbeeld** in woorden wat u instelde, bijvoorbeeld *Om de 6 maanden op dag 15*. Daaronder staan de
 **Volgende beurten**: de vijf eerstvolgende datums. Heeft een datum al een werkorder, dan staat er

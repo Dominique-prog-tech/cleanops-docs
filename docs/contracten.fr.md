@@ -133,7 +133,8 @@ Choisissez sous **Fréquence** à quelle fréquence les passages reviennent. Sel
 **Sur appel.** Pour un client avec un accord fixe mais sans rythme fixe. **Créer un ordre de travail** crée tout de suite un ordre
 avec l'adresse, le tarif, le prix convenu, les lignes supplémentaires, les remarques et les pièces jointes du contrat, à exécuter
 aujourd'hui, et l'ouvre. Vous le planifiez là. Si vous venez de modifier le contrat, enregistrez d'abord : l'ordre vient du contrat
-enregistré.
+enregistré. Si la copie des pièces jointes échoue, la fiche du contrat reste ouverte avec un message et un lien vers le nouvel ordre :
+ajoutez-y vous-même les pièces jointes.
 
 Le cadre en dessous dit en mots, après **Exemple**, ce que vous avez réglé, par exemple *Chaque année le 20 mars*. En dessous figurent les
 **Prochains passages** : les cinq dates suivantes. Si une date a déjà un ordre de travail, *(ordre existant)* est
