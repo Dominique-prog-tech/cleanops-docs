@@ -157,8 +157,8 @@ Wat het blok toont en welke knoppen er staan, hangt af van de stand:
 | App-account: de medewerker meldt zich aan met het getoonde adres. | **Nieuw wachtwoord** stuurt een link om een nieuw wachtwoord te kiezen; het huidige blijft werken tot dan. **Intrekken**. **Vervangen door kantooraccount…** |
 | App-account, toegang ingetrokken. | **Toegang terugzetten**. Had de medewerker nog geen wachtwoord, dan krijgt hij opnieuw een uitnodiging. **Vervangen door kantooraccount…** |
 
-**Intrekken** sluit de medewerker meteen uit. Een sessie die al open staat in de app, blijft nog hoogstens een uur
-werken.
+**Intrekken** en **Ontkoppelen** vragen eerst of u het zeker weet, met de naam van de medewerker erbij. Bevestigt u, dan
+sluit dat de medewerker meteen uit. Een sessie die al open staat in de app, blijft nog hoogstens een uur werken.
 
 !!! info "Wie geen toegang krijgt"
     Een medewerker die verwijderd, niet actief of met pensioen is, kan zich niet aanmelden: het blok zegt dat, en

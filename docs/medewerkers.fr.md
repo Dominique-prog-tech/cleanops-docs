@@ -161,8 +161,8 @@ Ce que le bloc affiche et les boutons présents dépendent de l'état :
 | Compte app : le collaborateur se connecte avec l'adresse affichée. | **Nouveau mot de passe** envoie un lien pour choisir un nouveau mot de passe ; l'actuel reste valable jusque-là. **Révoquer**. **Remplacer par un compte bureau…** |
 | Compte app, accès révoqué. | **Rétablir l'accès**. Si le collaborateur n'avait pas encore de mot de passe, il reçoit une nouvelle invitation. **Remplacer par un compte bureau…** |
 
-**Révoquer** exclut immédiatement le collaborateur. Une session déjà ouverte dans l'application reste valable au plus
-une heure.
+**Révoquer** et **Délier** vous demandent d'abord confirmation, avec le nom du collaborateur. Si vous confirmez, le
+collaborateur est exclu immédiatement. Une session déjà ouverte dans l'application reste valable au plus une heure.
 
 !!! info "Qui n'obtient pas d'accès"
     Un collaborateur supprimé, inactif ou retraité ne peut pas se connecter : le bloc l'indique, et **Donner
