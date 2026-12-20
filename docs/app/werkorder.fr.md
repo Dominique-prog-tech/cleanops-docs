@@ -189,9 +189,10 @@ En dessous figurent les boutons pour terminer : voir [Faire signer](laten-tekene
 ### Un montant hors TVA
 
 À partir de la version 1.3.3 de l'application. Au-dessus du montant figure la TVA de l'ordre de travail, par exemple
-*TVA de cet ordre de travail : 21 % T.V.A.* Si le collaborateur connaît le montant hors TVA, il appuie sur **HTVA** et saisit ce
+*TVA de cet ordre de travail : 21 %.* Si le collaborateur connaît le montant hors TVA, il appuie sur **HTVA** et saisit ce
 montant. L'application ajoute la TVA et affiche le calcul en dessous, par exemple *75,00 € + 21 % TVA = 90,75 €*.
 
+<!-- AFBEELDING: opnieuw maken na de volgende app-versie (CO-113, 20/12/2026): het beeld toont nog "TVA de cet ordre de travail : 21 % T.V.A.", de app zegt nu "21 %". -->
 ![Le paiement sur place sur l'ordre de travail 900160 avec TVA de cet ordre de travail : 21 % T.V.A., HTVA choisi, le montant 75 et en dessous 75,00 € + 21 % TVA = 90,75 €, le mode de paiement Espèces et le bouton Enregistrer le paiement](../images/app-betaling-excl-fr.png "Un montant hors TVA")
 
 - C'est toujours le montant **TVA comprise** qui est enregistré. Après l'enregistrement, le champ repasse sur **TVAC**, avec ce

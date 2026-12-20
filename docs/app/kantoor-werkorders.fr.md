@@ -17,10 +17,11 @@ ou un numéro de contrat. C'est la même recherche que dans la liste Ordres de t
 Sans terme de recherche, la liste affiche tous les ordres de travail. Au-dessus de la liste figure le nombre d'ordres de travail trouvés. L'application en affiche 30 à la fois ; avec
 **Charger plus** en bas, les suivants arrivent.
 
-À partir de la version 1.3.3, sous un ordre de travail figure en petit comment il a été **payé**, par exemple *Espèces (sur place) · € 90,75*.
+À partir de la version 1.3.3, sous un ordre de travail figure en petit comment il a été **payé**, par exemple *Espèces (sur place) · 90,75 €*.
 Le montant n'y figure que pour un paiement sur place : c'est ce que le collaborateur a noté dans l'application, pas le montant facturé.
 Un ordre urgent porte l'étiquette rouge **urgent**.
 
+<!-- AFBEELDING: opnieuw maken na de volgende versie (CO-112, 20/12/2026): het beeld toont nog "€ 90,75" en "€ 187,50", in het Frans staat het bedrag nu als "90,75 €". -->
 ![La liste Ordres de travail sur un téléphone avec 60 ordres de travail trouvés : sous l'ordre 900160 Espèces (sur place) · € 90,75, sous 900159 Payconiq (sur place) · € 187,50, et l'ordre 900158 avec l'étiquette rouge urgent](../images/app-kantoor-betaalregel-fr.png "Le paiement dans la liste")
 
 Sur une **tablette**, la fiche figure à droite de la liste ; sur un **téléphone**, elle s'ouvre comme un écran à part.

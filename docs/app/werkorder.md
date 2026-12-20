@@ -181,10 +181,11 @@ Daaronder staan de knoppen om af te ronden: zie [Laten tekenen](laten-tekenen.md
 
 ### Een bedrag zonder btw
 
-Vanaf versie 1.3.3 van de app. Boven het bedrag staat de btw van de werkorder, bijvoorbeeld *Btw van deze werkorder: 21 % btw*.
+Vanaf versie 1.3.3 van de app. Boven het bedrag staat de btw van de werkorder, bijvoorbeeld *Btw van deze werkorder: 21 %*.
 Kent de medewerker het bedrag zonder btw, dan tikt hij op **Excl. btw** en vult hij dat bedrag in. De app rekent de btw erbij en
 toont de som eronder, bijvoorbeeld *€ 75,00 + 21 % btw = € 90,75*.
 
+<!-- AFBEELDING: opnieuw maken na de volgende app-versie (CO-113, 20/12/2026): het beeld toont nog "Btw van deze werkorder: 21 % btw", de app zegt nu "21 %". -->
 ![Betaling ter plaatse op werkorder 900160 met Btw van deze werkorder: 21 % btw, Excl. btw gekozen, het bedrag 75 en eronder € 75,00 + 21 % btw = € 90,75, de betaalwijze Cash en de knop Betaling bewaren](../images/app-betaling-excl.png "Een bedrag zonder btw")
 
 - Bewaard wordt altijd het bedrag **inclusief btw**. Na het bewaren staat het veld weer op **Incl. btw**, met dat bedrag.
