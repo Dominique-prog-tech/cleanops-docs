@@ -16,7 +16,7 @@ Klik links in het menu, onder **CRM**, op **Medewerkers**.
 ## De lijst
 
 Per medewerker ziet u de code, de naam, de gemeente, een telefoonnummer (de gsm, en anders het vaste nummer), met
-welk account hij zich aanmeldt (kolom **App-toegang**, zie [Kantooraccount en app-account](#kantooraccount-en-app-account)),
+welk account de aanmelding gebeurt (kolom **App-toegang**, zie [Kantooraccount en app-account](#kantooraccount-en-app-account)),
 en of de persoon chauffeur is en actief. Bovenaan staan de medewerkers met de hoogste **prioriteit**, daarna de
 anderen op naam.
 
@@ -111,26 +111,26 @@ Er zijn twee soorten account, en het blok zegt welk aan de medewerker hangt:
 | **Kantooraccount** | De login voor CleanOps op de computer. Gekoppeld aan een medewerker werkt dezelfde login ook in de app. | ADM-Concept, op uw vraag. |
 | **App-account** | Enkel de mobiele app. Daarmee komt de medewerker niet in CleanOps op de computer. | U, met **Toegang geven…** |
 
-Heeft de medewerker al een kantooraccount, geef hem dan **geen** app-account, maar koppel zijn kantooraccount: dan
-houdt hij één login. Vult u bij **Toegang geven…** toch het adres van een kantooraccount in, dan stelt CleanOps zelf
+Heeft de medewerker al een kantooraccount, geef dan **geen** app-account, maar koppel dat kantooraccount: dan
+blijft het bij één login. Vult u bij **Toegang geven…** toch het adres van een kantooraccount in, dan stelt CleanOps zelf
 voor om dat account te koppelen.
 
-Wie op kantoor werkt maar niet ingepland wordt, heeft geen medewerkersfiche nodig: geef zijn kantooraccount toegang
+Wie op kantoor werkt maar niet ingepland wordt, heeft geen medewerkersfiche nodig: geef dat kantooraccount toegang
 onder [App-toegang](#app-toegang-voor-kantoor).
 
 #### Een app-account geven
 
-De medewerker meldt zich aan met zijn e-mailadres en een wachtwoord dat hij zelf kiest. Zo geeft u hem toegang:
+De medewerker meldt zich aan met een e-mailadres en een zelfgekozen wachtwoord. Zo geeft u toegang:
 
 1. Klik op **Toegang geven…**.
-2. Vul zijn **E-mail** in. Staat er één adres op de fiche, dan is het al ingevuld.
+2. Vul het **E-mail**-adres in. Staat er één adres op de fiche, dan is het al ingevuld.
 3. Klik op **Uitnodigen**.
 
-De medewerker krijgt een mail met een link om zijn wachtwoord te kiezen. De link blijft 24 uur geldig en werkt één keer.
-De mail zegt ook waar hij de app vindt, en met welk e-mailadres hij zich aanmeldt.
+De medewerker krijgt een mail met een link om een wachtwoord te kiezen. De link blijft 24 uur geldig en werkt één keer.
+De mail zegt ook waar de app te vinden is, en met welk e-mailadres de aanmelding gebeurt.
 
 In een proefversie of een omgeving die nog niet vrijgegeven is, vertrekt er geen mail. De link verschijnt dan in het blok, met de knop
-**Link kopiëren**: bezorg hem zelf aan de medewerker, bijvoorbeeld via een bericht op zijn gsm. Verdwenen? **Opnieuw uitnodigen** maakt een nieuwe.
+**Link kopiëren**: bezorg hem zelf aan de medewerker, bijvoorbeeld via een bericht op de gsm. Verdwenen? **Opnieuw uitnodigen** maakt een nieuwe.
 
 #### Een kantooraccount koppelen
 
@@ -139,11 +139,11 @@ In een proefversie of een omgeving die nog niet vrijgegeven is, vertrekt er geen
    hangt, niet wie gedeactiveerd is, en niet wie zijn e-mailadres met een andere gebruiker deelt.
 3. Klik op **Koppelen**.
 
-Er vertrekt geen mail: de medewerker meldt zich in de app aan met dezelfde login als op de computer, en ziet er zijn
-werk én de schermen die zijn rol toont.
+Er vertrekt geen mail: de medewerker meldt zich in de app aan met dezelfde login als op de computer, en ziet er het eigen
+werk én de schermen die de rol toont.
 
-Kreeg iemand eerder een app-account terwijl hij een kantooraccount heeft, klik dan op **Vervangen door kantooraccount…**
-en kies zijn kantooraccount. Het app-account wordt verwijderd: daarmee kan hij zich niet meer aanmelden.
+Kreeg iemand eerder een app-account terwijl er een kantooraccount is, klik dan op **Vervangen door kantooraccount…**
+en kies dat kantooraccount. Het app-account wordt verwijderd: daarmee kan niemand zich nog aanmelden.
 
 #### De standen
 
@@ -152,10 +152,10 @@ Wat het blok toont en welke knoppen er staan, hangt af van de stand:
 | Stand | Knoppen |
 |---|---|
 | Geen app-toegang. | **Toegang geven…** maakt een app-account. **Kantooraccount koppelen…** |
-| Kantooraccount: de medewerker meldt zich met dezelfde login aan op de computer en in de app. | **Ontkoppelen**. Zijn login op de computer blijft. |
+| Kantooraccount: de medewerker meldt zich met dezelfde login aan op de computer en in de app. | **Ontkoppelen**. De login op de computer blijft. |
 | App-account, uitgenodigd: het wachtwoord is nog niet gekozen. | **Opnieuw uitnodigen** stuurt een nieuwe mail, bijvoorbeeld als de link verlopen is. **Intrekken**. **Vervangen door kantooraccount…** |
 | App-account: de medewerker meldt zich aan met het getoonde adres. | **Nieuw wachtwoord** stuurt een link om een nieuw wachtwoord te kiezen; het huidige blijft werken tot dan. **Intrekken**. **Vervangen door kantooraccount…** |
-| App-account, toegang ingetrokken. | **Toegang terugzetten**. Had de medewerker nog geen wachtwoord, dan krijgt hij opnieuw een uitnodiging. **Vervangen door kantooraccount…** |
+| App-account, toegang ingetrokken. | **Toegang terugzetten**. Had de medewerker nog geen wachtwoord, dan vertrekt er opnieuw een uitnodiging. **Vervangen door kantooraccount…** |
 
 **Intrekken** en **Ontkoppelen** vragen eerst of u het zeker weet, met de naam van de medewerker erbij. Bevestigt u, dan
 sluit dat de medewerker meteen uit. Een sessie die al open staat in de app, blijft nog hoogstens een uur werken.
@@ -168,9 +168,9 @@ sluit dat de medewerker meteen uit. Een sessie die al open staat in de app, blij
 ### App-toegang voor kantoor
 
 Onder **Platformbeheer › App-toegang** staan de kantooraccounts van uw bedrijf. Wie geen medewerkersfiche heeft, geeft
-u hier met **Toegang geven** toegang tot de app; **Intrekken** neemt ze weer af. Hij meldt zich in de app aan met
-dezelfde login als op de computer en ziet er wat zijn rol toont (zie [De app voor kantoor](app/kantoor.md)). Wie aan
-een medewerker gekoppeld is, staat er met de naam van die medewerker: hij komt al via zijn fiche binnen.
+u hier met **Toegang geven** toegang tot de app; **Intrekken** neemt ze weer af. Die persoon meldt zich in de app aan met
+dezelfde login als op de computer en ziet er wat de rol toont (zie [De app voor kantoor](app/kantoor.md)). Wie aan
+een medewerker gekoppeld is, staat er met de naam van die medewerker en komt al via de eigen fiche binnen.
 
 U ziet de tegel als u medewerkers mag bewerken. Een nieuw kantooraccount vraagt u aan ADM-Concept.
 
