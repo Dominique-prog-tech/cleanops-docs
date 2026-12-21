@@ -214,6 +214,10 @@ phrase s'affiche dans une autre couleur.
 
 Si l'envoi d'un document échoue, il repart le lendemain matin.
 
+Si quelqu'un enregistre une facture rouverte au moment même où elle part au bureau, votre comptable a reçu la version précédente.
+CleanOps ne coche alors rien et envoie la nouvelle version lors du prochain envoi ; le rapport de l'envoi le signale. Votre
+comptable reçoit alors ce numéro deux fois : le second e-mail est le bon.
+
 ## Peppol
 
 Le bloc **Peppol** indique comment votre entreprise figure comme expéditeur dans une facture électronique, lorsque vous envoyez une

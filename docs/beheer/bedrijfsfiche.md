@@ -207,6 +207,10 @@ geleden, en dan staat de zin in een andere kleur.
 
 Lukt het versturen van een document niet, dan gaat het de volgende ochtend opnieuw mee.
 
+Bewaart iemand een heropende factuur net terwijl ze naar het kantoor vertrekt, dan kreeg uw boekhouder de vorige versie. CleanOps
+zet dan geen vinkje en stuurt de nieuwe versie bij de volgende verzending; het verslag van de verzending zegt het. Uw boekhouder
+krijgt dat nummer dan twee keer: de tweede mail is de juiste.
+
 ## Peppol
 
 Het blok **Peppol** zegt hoe uw bedrijf als verzender in een e-factuur staat, wanneer u een factuur via Peppol verstuurt (zie
