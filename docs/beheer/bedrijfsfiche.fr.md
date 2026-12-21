@@ -189,8 +189,10 @@ l'**adresse du bureau comptable**, avec la facture électronique (UBL) et le PDF
 |---|---|
 | **Envoyer chaque jour les factures et notes de crédit au bureau comptable** | activé ou non. |
 | **Adresse du bureau comptable** | l'adresse e-mail où votre comptable reçoit les factures, par exemple la boîte de son logiciel comptable. Obligatoire dès que la case est cochée. |
+| **Envoyer à partir du** (à côté de l'adresse) | seules les factures et notes de crédit dont la date de document est à partir de ce jour partent chez votre comptable. Quand vous cochez la case, CleanOps complète la date du jour ; vous pouvez choisir un jour antérieur. |
 | **Envoyer chaque jour les factures d'achat au bureau comptable** | activé ou non. |
 | **Adresse pour les factures d'achat** | l'adresse e-mail où votre comptable reçoit les factures d'achat. Obligatoire dès que la case est cochée ; peut être la même que ci-dessus. |
+| **Envoyer à partir du** (à côté de cette adresse) | la même chose pour les factures d'achat, sur la date de comptabilisation. |
 | **Envoyer les fichiers pour le comptable seulement à la main** | activé : les [fichiers pour le comptable](../aankoopfacturen.md#un-fichier-pour-le-comptable) ne partent pas chaque matin, mais seulement quand vous choisissez **Comptabilité → Vers la comptabilité…** dans Factures d'achat, et alors tous en une fois. Désactivé (par défaut) : chaque matin. |
 
 Avec la deuxième case, les factures et notes de crédit d'achat que vous enregistrez dans CleanOps (à la main ou via
@@ -201,6 +203,14 @@ une boîte distincte pour les achats. Une facture d'achat envoyée ne peut ensui
 !!! note "Tant que votre application précédente établit les factures, CleanOps n'envoie rien"
     Sinon, votre comptable recevrait chaque facture deux fois. CleanOps ne commence qu'après le passage, et alors
     exactement aux documents que votre application précédente n'avait pas encore envoyés.
+
+Sous la case, CleanOps indique combien de documents partent le premier matin. Vérifiez ce nombre avant d'enregistrer :
+sans date à **Envoyer à partir du**, tout ce qui n'a jamais été envoyé part, même des documents d'il y a des années, et la
+phrase s'affiche dans une autre couleur.
+
+!!! tip "Lors du passage depuis votre application précédente"
+    Choisissez à **Envoyer à partir du** le premier jour dont votre application précédente n'envoyait plus les
+    documents à votre comptable. Ce qui précède, votre comptable l'a déjà.
 
 Si l'envoi d'un document échoue, il repart le lendemain matin.
 

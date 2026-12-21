@@ -182,8 +182,10 @@ het boekhoudkantoor**, met de elektronische factuur (UBL) en de PDF erin.
 |---|---|
 | **Facturen en creditnota's elke dag naar het boekhoudkantoor sturen** | aan of uit. |
 | **Adres van het boekhoudkantoor** | het e-mailadres waar uw boekhouder de facturen ontvangt, bijvoorbeeld de inbox van zijn boekhoudpakket. Verplicht zodra het vinkje aan staat. |
+| **Versturen vanaf** (naast het adres) | enkel facturen en creditnota's met een documentdatum vanaf deze dag gaan naar uw boekhouder. Zet u het vinkje aan, dan vult CleanOps de dag van vandaag in; u kan een vroegere dag kiezen. |
 | **Aankoopfacturen elke dag naar het boekhoudkantoor sturen** | aan of uit. |
 | **Adres voor de aankoopfacturen** | het e-mailadres waar uw boekhouder de aankoopfacturen ontvangt. Verplicht zodra het vinkje aan staat; mag hetzelfde zijn als hierboven. |
+| **Versturen vanaf** (naast dat adres) | hetzelfde voor de aankoopfacturen, op de boekingsdatum. |
 | **Bestanden voor de boekhouder enkel met de hand versturen** | aan: de [bestanden voor de boekhouder](../aankoopfacturen.md#een-bestand-naar-de-boekhouder) vertrekken niet elke ochtend, maar pas als u op Aankoopfacturen **Boekhouding → Naar de boekhouding…** kiest, en dan allemaal tegelijk. Uit (standaard): elke ochtend. |
 
 Met het tweede vinkje gaan ook de aankoopfacturen en -creditnota's die u in CleanOps registreert (met de hand of via
@@ -194,6 +196,14 @@ aankoop. Een verstuurde aankoopfactuur kan daarna niet meer gewijzigd worden —
 !!! note "Zolang uw vorige toepassing de facturen maakt, verstuurt CleanOps niets"
     Anders kreeg uw boekhouder elke factuur twee keer. CleanOps begint pas na de overstap, en dan precies bij de
     documenten die uw vorige toepassing nog niet verstuurde.
+
+Onder het vinkje staat hoeveel documenten de eerste ochtend vertrekken. Controleer dat getal vóór u bewaart: staat er
+geen datum bij **Versturen vanaf**, dan vertrekt alles wat nog nooit naar het kantoor ging, ook documenten van jaren
+geleden, en dan staat de zin in een andere kleur.
+
+!!! tip "Bij de overstap uit uw vorige toepassing"
+    Kies bij **Versturen vanaf** de eerste dag waarvan uw vorige toepassing de documenten niet meer naar uw boekhouder
+    stuurde. Wat ervoor ligt, heeft uw boekhouder al.
 
 Lukt het versturen van een document niet, dan gaat het de volgende ochtend opnieuw mee.
 
