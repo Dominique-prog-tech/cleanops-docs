@@ -156,6 +156,11 @@ heropend worden. Rechts van *Peppol* staat of ze aankwam:
 Een e-factuur die niet mislukte, vertrekt niet nog eens met hetzelfde nummer: het venster zegt dat. Om te corrigeren maakt u
 een creditnota en een nieuwe factuur. Alle e-facturen en hun status staan in [Verzonden via Peppol](verzonden-via-peppol.md).
 
+Zegt het venster dat het niet zeker is of de e-factuur vertrokken is, verstuur ze dan later opnieuw en wijzig de factuur
+intussen niet. Was ze toch vertrokken, dan zegt CleanOps dat ze al eerder verstuurd was en dat er niets opnieuw vertrok: de
+klant heeft de versie van die eerste keer. Werd de factuur intussen in een ander venster verstuurd, dan weigert **Versturen**
+en zegt het waarom; klik opnieuw op **Versturen** om de vraag te krijgen.
+
 **Toch mailen…** onderaan het venster stuurt de klant daarnaast een mail, bijvoorbeeld om de bijlagen van de werkorders mee
 te sturen: die zitten niet in de e-factuur. Het mailvenster zegt bovenaan dat de mail een extra exemplaar is en de e-factuur
 niet vervangt. Een factuur die via Peppol vertrok, blijft op *Peppol* staan; de mail staat onder **Journaal** › **Mails**.

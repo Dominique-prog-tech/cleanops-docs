@@ -169,6 +169,11 @@ Une facture électronique qui n'a pas échoué ne repart pas sous le même numé
 note de crédit et une nouvelle facture. Toutes les factures électroniques et leur statut figurent dans
 [Envoyés via Peppol](verzonden-via-peppol.fr.md).
 
+Si la fenêtre indique qu'il n'est pas certain que la facture électronique soit partie, renvoyez-la plus tard et ne modifiez pas
+la facture entre-temps. Si elle était tout de même partie, CleanOps indique qu'elle avait déjà été envoyée et que rien n'est
+reparti : le client a la version de ce premier envoi. Si la facture a été envoyée entre-temps dans une autre fenêtre,
+**Envoyer** refuse et en donne la raison ; cliquez à nouveau sur **Envoyer** pour obtenir la question.
+
 **Envoyer par e-mail quand même…**, en bas de la fenêtre, envoie en plus un e-mail au client, par exemple pour joindre les
 pièces des ordres de travail : elles ne figurent pas dans la facture électronique. La fenêtre d'e-mail indique en haut que
 l'e-mail est un exemplaire supplémentaire et ne remplace pas la facture électronique. Une facture partie par Peppol reste
