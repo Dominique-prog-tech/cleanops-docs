@@ -182,6 +182,7 @@ het boekhoudkantoor**, met de elektronische factuur (UBL) en de PDF erin.
 |---|---|
 | **Facturen en creditnota's elke dag naar het boekhoudkantoor sturen** | aan of uit. |
 | **Adres van het boekhoudkantoor** | het e-mailadres waar uw boekhouder de facturen ontvangt, bijvoorbeeld de inbox van zijn boekhoudpakket. Verplicht zodra het vinkje aan staat. |
+| **Taal van de mails** | Nederlands of Frans, voor de mails van de facturen én de aankoopfacturen. Het onderwerp en de namen van de bestanden volgen die taal: *Factuur_20262356.xml* of *Facture_20262356.xml*, *Aankoopfactuur_…* of *Facture_achat_…*. De factuur zelf blijft in de taal van de klant. |
 | **Versturen vanaf** (naast het adres) | enkel facturen en creditnota's met een documentdatum vanaf deze dag gaan naar uw boekhouder. Zet u het vinkje aan, dan vult CleanOps de dag van vandaag in; u kan een vroegere dag kiezen. |
 | **Aankoopfacturen elke dag naar het boekhoudkantoor sturen** | aan of uit. |
 | **Adres voor de aankoopfacturen** | het e-mailadres waar uw boekhouder de aankoopfacturen ontvangt. Verplicht zodra het vinkje aan staat; mag hetzelfde zijn als hierboven. |

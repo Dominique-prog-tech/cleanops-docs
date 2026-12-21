@@ -189,6 +189,7 @@ l'**adresse du bureau comptable**, avec la facture électronique (UBL) et le PDF
 |---|---|
 | **Envoyer chaque jour les factures et notes de crédit au bureau comptable** | activé ou non. |
 | **Adresse du bureau comptable** | l'adresse e-mail où votre comptable reçoit les factures, par exemple la boîte de son logiciel comptable. Obligatoire dès que la case est cochée. |
+| **Langue des e-mails** | néerlandais ou français, pour les e-mails des factures et des factures d'achat. L'objet et les noms des fichiers suivent cette langue : *Facture_20262356.xml* ou *Factuur_20262356.xml*, *Facture_achat_…* ou *Aankoopfactuur_…*. La facture elle-même reste dans la langue du client. |
 | **Envoyer à partir du** (à côté de l'adresse) | seules les factures et notes de crédit dont la date de document est à partir de ce jour partent chez votre comptable. Quand vous cochez la case, CleanOps complète la date du jour ; vous pouvez choisir un jour antérieur. |
 | **Envoyer chaque jour les factures d'achat au bureau comptable** | activé ou non. |
 | **Adresse pour les factures d'achat** | l'adresse e-mail où votre comptable reçoit les factures d'achat. Obligatoire dès que la case est cochée ; peut être la même que ci-dessus. |
