@@ -80,7 +80,9 @@ De velden staan in vijf blokken: **Contract**, **Opmerkingen**, **Adres**, **Rit
 Komt er bij elke beurt meer dan één soort werk, bijvoorbeeld de vetput naast de septische put, zet die dan onder
 **Bijkomende lijnen**. Tik op **+ Lijn toevoegen** en kies een **tarief**, of vul een eigen **omschrijving** in (leeg = de tekst
 van het tarief). Vul het **aantal** in, de **afgesproken prijs** als die vastligt, en, als het een ander tarief is, de **btw-code**
-(standaard die van het contract). Met **⋯** verwijdert u een lijn.
+(standaard die van het contract). Met **⋯** verwijdert u een lijn. Staat er nog geen tarief op de lijn en mag u tarieven beheren,
+dan maakt **Bewaren als tarief…** er meteen een tarief van: u kiest een code en de rest komt van de lijn. Zonder afgesproken prijs
+krijgt het tarief 0 €, zonder eigen btw-code die van het contract.
 
 - Elke **nieuwe** werkorder van dit contract krijgt deze lijnen als
   [bijkomende lijnen](werkorders.md#bijkomende-lijnen). Werkorders die er al zijn, veranderen niet.

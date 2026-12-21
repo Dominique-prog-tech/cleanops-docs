@@ -80,7 +80,9 @@ Les champs sont répartis en cinq blocs : **Contrat**, **Remarques**, **Adresse*
 Si chaque passage comprend plus d'un type de travail, par exemple le bac à graisse à côté de la fosse septique, ajoutez-le sous
 **Lignes supplémentaires**. Appuyez sur **+ Ajouter une ligne** et choisissez un **tarif**, ou indiquez votre propre
 **description** (vide = le texte du tarif). Indiquez la **quantité**, le **prix convenu** s'il est fixé, et, s'il s'agit d'un autre
-taux, le **code TVA** (par défaut celui du contrat). Avec **⋯**, vous supprimez une ligne.
+taux, le **code TVA** (par défaut celui du contrat). Avec **⋯**, vous supprimez une ligne. Si la ligne n'a pas encore de tarif et
+que vous pouvez gérer les tarifs, **Enregistrer comme tarif…** en fait tout de suite un tarif : vous choisissez un code et le reste
+vient de la ligne. Sans prix convenu, le tarif reçoit 0 €, sans code TVA propre celui du contrat.
 
 - Chaque **nouvel** ordre de travail de ce contrat reçoit ces lignes comme
   [lignes supplémentaires](werkorders.fr.md#lignes-supplementaires). Les ordres de travail existants ne changent pas.
