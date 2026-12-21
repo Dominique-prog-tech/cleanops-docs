@@ -56,7 +56,9 @@ Si la liste affiche *Les 2 000 e-mails les plus récents*, choisissez une sélec
 1. Lisez la **Raison**. Le plus souvent, l'adresse n'est pas (plus) correcte, ou la boîte du client est pleine.
 2. Cliquez sur le **document**. Sous **Journal** › **E-mails** de ce document figure l'e-mail lui-même, avec le même statut et la même raison.
 3. Corrigez : adaptez l'adresse e-mail sur la [fiche client](klanten.fr.md), ou prenez contact avec le client.
-4. Renvoyez le document, depuis sa propre fiche.
+4. Renvoyez le document, depuis sa propre fiche. Si l'e-mail allait à votre bureau comptable, corrigez l'adresse sur la
+   [fiche d'entreprise](beheer/bedrijfsfiche.fr.md#comptabilite) et choisissez sur la fiche du document **Renvoyer au bureau comptable…**
+   (voir [Factures](facturen.fr.md) et [Factures d'achat](aankoopfacturen.fr.md)).
 5. Cochez le message (voir ci-dessous).
 
 Si la colonne Document ne contient pas de lien, l'e-mail n'appartient pas à un document qui a sa propre fiche.

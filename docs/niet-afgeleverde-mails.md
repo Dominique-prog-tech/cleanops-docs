@@ -56,7 +56,9 @@ Toont de lijst *De nieuwste 2.000 mails*, kies dan een strengere selectie om oud
 1. Lees de **Reden**. Meestal klopt het adres niet (meer), of zit het postvak van de klant vol.
 2. Klik op het **document**. Onder **Journaal** › **Mails** van dat document staat de mail zelf, met dezelfde status en reden.
 3. Zet het recht: verbeter het e-mailadres op de [klantfiche](klanten.md), of neem contact op met de klant.
-4. Mail het document opnieuw, vanop zijn eigen fiche.
+4. Mail het document opnieuw, vanop zijn eigen fiche. Ging de mail naar uw boekhoudkantoor, verbeter dan het adres op de
+   [bedrijfsfiche](beheer/bedrijfsfiche.md#boekhouding) en kies op de fiche van het document **Opnieuw naar het kantoor sturen…**
+   (zie [Facturen](facturen.md) en [Aankoopfacturen](aankoopfacturen.md)).
 5. Vink de melding af (zie hieronder).
 
 Staat er bij een mail geen link in de kolom Document, dan hoort ze niet bij een document met een eigen fiche.

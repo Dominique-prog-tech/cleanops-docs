@@ -161,6 +161,15 @@ boekhoudpakket uw aankoopfacturen goed inleest, vóór u de dagelijkse export aa
 
 ![Het venster Proef naar de boekhouding met de uitleg en het Adres, met de knop Versturen](images/aankoopfactuur-proef.png "Proef naar de boekhouding")
 
+## Opnieuw naar het kantoor sturen
+
+Staat een document al *in boekhouding*, maar kwam het niet aan bij uw boekhouder (zie
+[Niet-afgeleverde mails](niet-afgeleverde-mails.md)), dan stuurt **Opnieuw naar het kantoor sturen…** bovenaan de fiche het
+nog eens naar het adres voor de aankoopfacturen op de [bedrijfsfiche](beheer/bedrijfsfiche.md#boekhouding), zonder "PROEF" in het onderwerp. U
+bevestigt eerst. Het document blijft *in boekhouding*, en de verzending komt in het **Journaal** van het document. De knop
+staat er enkel bij een document dat al naar de boekhouding ging; staat de export uit, dan vertrekt er niets en zegt een
+melding waarom.
+
 ## Het tabblad Betalingen
 
 De betalingen op dit document, met de datum en het nummer van het uittreksel en het bedrag. Erboven staat wat er nog

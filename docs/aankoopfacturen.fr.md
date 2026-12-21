@@ -162,6 +162,15 @@ comptabilité* : il reste modifiable.
 
 ![La fenêtre Essai vers la comptabilité avec l'explication et l'Adresse, avec le bouton Envoyer](images/aankoopfactuur-proef-fr.png "Essai vers la comptabilité")
 
+## Renvoyer au bureau comptable
+
+Si un document est déjà *en comptabilité* mais n'est pas arrivé chez votre comptable (voir
+[Courriers non remis](niet-afgeleverde-mails.fr.md)), **Renvoyer au bureau comptable…** en haut de la fiche l'envoie une
+nouvelle fois à l'adresse pour les factures d'achat de la [fiche d'entreprise](beheer/bedrijfsfiche.fr.md#comptabilite), sans « ESSAI » dans
+l'objet. Vous confirmez d'abord. Le document reste *en comptabilité*, et l'envoi figure dans le **Journal** du document. Le
+bouton n'apparaît que pour un document déjà parti vers la comptabilité ; si l'envoi est désactivé, rien ne part et un message
+dit pourquoi.
+
 ## L'onglet Paiements
 
 Les paiements sur ce document, avec la date et le numéro de l'extrait et le montant. Au-dessus figure ce qui reste

@@ -241,6 +241,19 @@ quotidien. Un essai ne marque pas le document comme *en comptabilité*.
 
 ![La fenêtre Essai vers la comptabilité avec l'explication et l'Adresse du comptable, avec le bouton Envoyer](images/factuur-proef-fr.png "Essai vers la comptabilité")
 
+Un essai figure dans le **Journal** de la facture, avec l'adresse à laquelle il est parti.
+
+### Renvoyer au bureau comptable
+
+Si un document est déjà *en comptabilité* mais n'est pas arrivé chez votre comptable (par exemple parce que l'adresse était
+incorrecte, voir [Courriers non remis](niet-afgeleverde-mails.fr.md)), **Plus… → Renvoyer au bureau comptable…** l'envoie une
+nouvelle fois à l'adresse de la [fiche d'entreprise](beheer/bedrijfsfiche.fr.md#comptabilite), sans « ESSAI » dans l'objet. Vous confirmez d'abord.
+Le document reste *en comptabilité*, et l'envoi figure dans le **Journal** de la facture.
+
+Ce choix n'apparaît que pour un document déjà parti vers la comptabilité : ce qui n'est pas encore parti suit avec le prochain
+envoi. Si l'envoi est désactivé, ou si votre application précédente établit encore les factures, rien ne part et un message dit
+pourquoi.
+
 ### Modifier l'en-tête
 
 **Plus… → Modifier l'en-tête…** adapte le texte d'en-tête, le texte de pied de page et la référence du client, même sur une facture déjà

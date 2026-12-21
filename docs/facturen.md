@@ -227,6 +227,18 @@ aanzet. Een proef zet het document niet op *in boekhouding*.
 
 ![Het venster Proef naar de boekhouding met de uitleg en het Adres van de boekhouder, met de knop Versturen](images/factuur-proef.png "Proef naar de boekhouding")
 
+Een proef komt in het **Journaal** van de factuur, met het adres waar ze naartoe ging.
+
+### Opnieuw naar het kantoor sturen
+
+Staat een document al *in boekhouding*, maar kwam het niet aan bij uw boekhouder (bijvoorbeeld omdat het adres niet klopte,
+zie [Niet-afgeleverde mails](niet-afgeleverde-mails.md)), dan stuurt **Meer… → Opnieuw naar het kantoor sturen…** het nog
+eens naar het adres op de [bedrijfsfiche](beheer/bedrijfsfiche.md#boekhouding), zonder "PROEF" in het onderwerp. U bevestigt eerst. Het document
+blijft *in boekhouding*, en de verzending komt in het **Journaal** van de factuur.
+
+De keuze staat er enkel bij een document dat al naar de boekhouding ging: wat nog niet vertrok, gaat met de volgende verzending
+mee. Staat de export uit, of maakt uw vorige toepassing de facturen nog, dan vertrekt er niets en zegt een melding waarom.
+
 ### Kop wijzigen
 
 **Meer… → Kop wijzigen…** past de koptekst, de slottekst en de klantreferentie aan, ook op een factuur die al verstuurd is. De
