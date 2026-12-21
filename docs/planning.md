@@ -107,6 +107,11 @@ staan.
   lange kolom; komt u met de kaart aan de rand van het bord, dan schuift het bord mee. **Nog in te plannen** scrolt zelf als de
   lijst lang is.
 
+Valt er een **feestdag** of een **sluitingsdag** van uw bedrijf in de week, dan staat de naam onder de datum, met een bolletje in
+de kleur van de feestdag, net als op het [ploegenbord](ploegen.md). In de weergave **Per dag** staat de naam naast de datum. Het
+bord houdt u niet tegen: een werkorder op een feestdag blijft staan, maar u ziet nu dat het een feestdag is. Konden de wettelijke
+feestdagen niet opgehaald worden, dan zegt een melding boven het bord dat enkel de sluitingsdagen erbij staan.
+
 ### Per dag
 
 In de weergave **Per dag** staan bovenaan de dagen, en daaronder per dag een kolom per medewerker, met de klussen onder

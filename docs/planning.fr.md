@@ -110,6 +110,12 @@ rempli sur le travail reste en place.
   **Encore à planifier** jusqu'en bas d'une longue colonne ; arrivé au bord du tableau avec la carte, le tableau suit. **Encore à
   planifier** défile lui-même si la liste est longue.
 
+Si un **jour férié** ou un **jour de fermeture** de votre entreprise tombe dans la semaine, son nom figure sous la date, avec une
+pastille dans la couleur du jour férié, comme sur le [tableau des équipes](ploegen.fr.md). Dans l'affichage **Par jour**, le nom
+figure à côté de la date. Le tableau ne vous bloque pas : un ordre de travail un jour férié reste en place, mais vous voyez
+désormais qu'il s'agit d'un jour férié. Si les jours fériés légaux n'ont pas pu être récupérés, un message au-dessus du tableau
+indique que seuls les jours de fermeture sont affichés.
+
 ### Par jour
 
 Dans l'affichage **Par jour**, les jours figurent en haut et, en dessous, une colonne par collaborateur pour chaque jour, avec
