@@ -140,6 +140,7 @@ Un numéro GLN dont le chiffre de contrôle est erroné ne compte pas ; CleanOps
 n'est joignable que par un identifiant Peppol complet dans son champ GLN / identifiant Peppol ; sa facture électronique porte alors le
 numéro de TVA de sa fiche, avec son code pays. La facture électronique porte aussi la référence client comme numéro de commande et le délai de paiement en toutes lettres, par exemple
 *30 jours après la date de facture*.
+Le texte de pied de page, avec à 6 % la phrase d'attestation, y figure comme remarque. Il en va de même pour la facture électronique envoyée à votre bureau comptable.
 
 !!! warning "Tant que votre application précédente gère les factures"
     Pendant cette période, CleanOps n'envoie rien via Peppol : c'est votre application précédente qui le fait. Pour un client

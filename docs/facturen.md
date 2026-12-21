@@ -131,6 +131,7 @@ CleanOps zoekt de klant op het netwerk op met zijn GLN-nummer, anders met zijn B
 Een GLN-nummer waarvan het controlecijfer niet klopt, telt niet; dan gebruikt CleanOps het ondernemingsnummer. Een buitenlandse
 klant bereikt CleanOps enkel via een volledig Peppol-ID in zijn veld GLN / Peppol-ID; zijn e-factuur draagt dan het btw-nummer van
 zijn fiche, met zijn landcode. De e-factuur draagt ook de klantreferentie als bestelnummer en de betaaltermijn in woorden, bijvoorbeeld *30 dagen na factuurdatum*.
+De slottekst, bij 6 % met de attestzin, staat erin als opmerking. Dat geldt ook voor de elektronische factuur die naar uw boekhoudkantoor gaat.
 
 !!! warning "Zolang uw vorige toepassing de facturen beheert"
     In die periode verstuurt CleanOps niets via Peppol: dat doet uw vorige toepassing. Bij een Peppol-klant zegt het venster dat,
