@@ -150,6 +150,8 @@ d'achat suivant, afin qu'il n'y ait pas de trou dans la série.
 !!! note "En comptabilité = fixe"
     Si un document a déjà été envoyé à votre bureau comptable, la fiche indique *en comptabilité* en haut et vous ne pouvez
     plus le modifier ni le supprimer : votre comptable l'a déjà comptabilisé. Une correction se fait par note de crédit.
+    Si vous supprimez un document ou un fichier au moment où il part, CleanOps attend qu'il soit parti puis refuse la
+    suppression : le numéro reste celui de ce document.
 
 ## Essai vers la comptabilité
 

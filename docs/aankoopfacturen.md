@@ -149,6 +149,8 @@ volgende aankoopdocument, zodat er geen gat in de reeks valt.
 !!! note "In boekhouding = vast"
     Is een document al naar uw boekhoudkantoor gestuurd, dan staat er bovenaan de fiche *in boekhouding* en kunt u het
     niet meer wijzigen of verwijderen: uw boekhouder heeft het al geboekt. Een correctie gebeurt met een creditnota.
+    Verwijdert u een document of een bestand op het moment dat het vertrekt, dan wacht CleanOps tot het weg is en
+    weigert het daarna: het nummer blijft van dat document.
 
 ## Proef naar de boekhouding
 
