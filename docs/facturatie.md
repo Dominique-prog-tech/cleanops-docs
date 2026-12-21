@@ -138,6 +138,10 @@ CleanOps het voorschot af en wordt de factuur een **saldofactuur**. Het vinkje s
 dekt, en uit bij een kleiner werk. Zet u het toch aan terwijl het voorschot groter is, dan zegt het venster dat de saldofactuur een
 creditnota wordt en het voorschot opgebruikt is. Ook de bevestiging noemt de aftrek.
 
+Werd een gekozen werkorder **ter plaatse betaald** (een betaalwijze zoals Cash of Payconiq), dan staat het vinkje uit en grijs.
+De technieker inde daar het volle bedrag, dus de factuur blijft gewoon en de kas boekt wat hij ontving. Het voorschot blijft open
+voor een volgende factuur. Vinkt u die werkorder uit, dan kan u het voorschot weer aftrekken van de rest.
+
 ### Een voorschot op een offerte
 
 Op een **aanvaarde** offerte maakt u een voorschot met **Voorschotfactuur** — zie [Offertes](offertes.md#de-andere-knoppen). Vul

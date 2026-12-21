@@ -144,6 +144,10 @@ CleanOps déduit l'acompte et la facture devient une **facture de solde**. La ca
 l'acompte, et décochée pour un travail plus petit. Si vous la cochez quand même alors que l'acompte est plus élevé, la fenêtre
 indique que la facture de solde devient une note de crédit et que l'acompte est épuisé. La confirmation mentionne aussi la déduction.
 
+Si un ordre choisi a été **payé sur place** (un mode de paiement comme Cash ou Payconiq), la case est décochée et grisée. Le
+technicien y a encaissé le montant complet : la facture reste normale et la caisse enregistre ce qu'il a reçu. L'acompte reste
+ouvert pour une prochaine facture. Si vous décochez cet ordre, vous pouvez à nouveau déduire l'acompte du reste.
+
 ### Un acompte sur un devis
 
 Sur un devis **accepté**, vous établissez un acompte avec **Facture d'acompte** — voir [Devis](offertes.fr.md#les-autres-boutons).
