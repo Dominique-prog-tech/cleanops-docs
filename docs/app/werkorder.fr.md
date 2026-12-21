@@ -24,6 +24,9 @@ le temps**. Au bureau, vous voyez tout dans l'onglet [Temps](../werkorders.fr.md
 
 ## Texte pour la facture
 
+!!! note "Activée ou non"
+    Le bureau peut désactiver cette carte pour toute l'entreprise dans [Fonctions](../beheer/functies.md#dans-lapplication). Ce qui a déjà été encodé reste visible.
+
 À partir de la version 1.4.13. Sous **Texte pour la facture** figure le texte qui viendra sur la facture. Le client le lit
 au moment de [signer](laten-tekenen.fr.md). Le collaborateur appuie sur **Remplir**, ou sur **Modifier** si un texte
 existe déjà, tape le texte (2000 caractères au plus) et appuie sur **Enregistrer**. **Insérer un texte** y ajoute un texte
@@ -110,6 +113,9 @@ revient : d'abord le rapport, ensuite les photos (voir [Sans réseau](aan-de-sla
 
 ## Travaux supplémentaires
 
+!!! note "Activée ou non"
+    Le bureau peut désactiver cette carte pour toute l'entreprise dans [Fonctions](../beheer/functies.md#dans-lapplication). Ce qui a déjà été encodé reste visible.
+
 Si le collaborateur voit un travail qui ne figure pas dans la mission, il le propose avec **Proposer** sur la carte
 **Travaux supplémentaires**. Par ligne, il indique **quoi** faire et **combien**, avec une **unité** si elle convient. Avec
 **Ajouter une ligne**, une ligne s'ajoute. Il n'indique pas de prix : le bureau chiffre et envoie le
@@ -126,6 +132,9 @@ Même sans réseau, il peut proposer des travaux et y ajouter des photos. Ils pa
 revient : d'abord la proposition, ensuite les photos (voir [Sans réseau](aan-de-slag.fr.md#sans-reseau)).
 
 ## Matériel et heures
+
+!!! note "Activée ou non"
+    Le bureau peut désactiver cette carte pour toute l'entreprise dans [Fonctions](../beheer/functies.md#dans-lapplication). Ce qui a déjà été encodé reste visible.
 
 À partir de la version 1.4.0 de l'app. La carte **Matériel et heures** montre les lignes supplémentaires de l'ordre de
 travail : ce que le bureau a ajouté, le matériel ajouté dans l'app, et les heures et le tarif de démarrage. Sous chaque ligne

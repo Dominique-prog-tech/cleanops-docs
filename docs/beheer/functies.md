@@ -37,6 +37,21 @@ U kunt deze onderdelen uitzetten:
 
 Klanten, medewerkers, werkorders, planning, facturatie, facturen, betalingen en Platformbeheer staan **altijd aan**.
 
+## In de app
+
+Onder **In de app** kiest u welke kaarten uw medewerkers op een werkorder in de [app](../app/werkorder.md) zien:
+
+| Kaart | Wat de medewerker ermee doet |
+|---|---|
+| Tekst voor op de factuur | De tekst schrijven die op de factuur komt |
+| Meerwerk voorstellen | Werk voorstellen dat niet in de opdracht staat; het kantoor maakt er een offerte van. Staat ook uit als **Offertes** uit staat. |
+| Materiaal en uren | Materiaal en uren toevoegen. Staat deze kaart uit, dan vraagt de app bij het afronden ook niet naar de uren. |
+
+- Wat al op een werkorder ingegeven is, blijft in de app zichtbaar. Zo verdwijnt er geen tekst, voorstel of lijn.
+- Het kantoor werkt zoals altijd: op de werkorder in CleanOps blijven de factuurtekst en de lijnen te bewerken.
+- De medewerker ziet de wijziging zodra hij de werkorder in de app opnieuw laadt (het scherm naar beneden trekken).
+- De tijd (**Mijn teller** en **Tijd**), de notities en de foto's staan altijd aan.
+
 ## Wat er gebeurt als een functie uit staat
 
 - De schermen van die functie verdwijnen uit het **menu** en hun tegels uit **Platformbeheer**.

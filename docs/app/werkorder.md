@@ -24,6 +24,9 @@ in. Op kantoor ziet u alles op het tabblad [Tijd](../werkorders.md#tijd) van de 
 
 ## Tekst voor op de factuur
 
+!!! note "Aan of uit"
+    Het kantoor kan deze kaart voor het hele bedrijf uitzetten onder [Functies](../beheer/functies.md#in-de-app). Wat al ingegeven is, blijft zichtbaar.
+
 Vanaf versie 1.4.13. Onder **Tekst voor op de factuur** staat de tekst die op de factuur komt. De klant leest hem bij het
 [aftekenen](laten-tekenen.md). De medewerker tikt op **Invullen**, of op **Wijzigen** als er al een tekst staat, typt de
 tekst (hoogstens 2000 tekens) en tikt op **Bewaren**. Met **Tekst invoegen** zet hij er een standaardtekst achter. Die
@@ -107,6 +110,9 @@ bereik is: eerst het verslag, dan de foto's (zie [Zonder bereik](aan-de-slag.md#
 
 ## Meerwerk
 
+!!! note "Aan of uit"
+    Het kantoor kan deze kaart voor het hele bedrijf uitzetten onder [Functies](../beheer/functies.md#in-de-app). Wat al ingegeven is, blijft zichtbaar.
+
 Ziet de medewerker werk dat niet in de opdracht staat, dan stelt hij het voor met **Voorstellen** op de kaart **Meerwerk**.
 Per lijn vult hij in **wat** er moet gebeuren en **hoeveel**, met een **eenheid** als die past. Met **Lijn toevoegen**
 komt er een lijn bij. Prijzen vult hij niet in: het kantoor prijst en stuurt de [offerte](../offertes.md#meerwerk-uit-de-app)
@@ -123,6 +129,9 @@ Ook zonder bereik kan hij meerwerk voorstellen en er foto's bij zetten. Ze vertr
 bereik is: eerst het voorstel, dan de foto's (zie [Zonder bereik](aan-de-slag.md#zonder-bereik)).
 
 ## Materiaal en uren
+
+!!! note "Aan of uit"
+    Het kantoor kan deze kaart voor het hele bedrijf uitzetten onder [Functies](../beheer/functies.md#in-de-app). Wat al ingegeven is, blijft zichtbaar.
 
 Vanaf versie 1.4.0 van de app. Op de kaart **Materiaal en uren** staan de bijkomende lijnen van de werkorder: wat het kantoor
 toevoegde, het materiaal uit de app, en de uren en het starttarief. Onder elke lijn staat waar ze vandaan komt, en of de

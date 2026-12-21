@@ -39,6 +39,24 @@ Vous pouvez désactiver ces parties :
 Les clients, les collaborateurs, les ordres de travail, le planning, la facturation, les factures, les paiements et
 l'administration restent **toujours actifs**.
 
+## Dans l'application
+
+Sous **Dans l'application**, vous choisissez les cartes que vos collaborateurs voient sur un ordre de travail dans
+l'[application](../app/werkorder.md) :
+
+| Carte | Ce que le collaborateur en fait |
+|---|---|
+| Texte pour la facture | Écrire le texte qui figurera sur la facture |
+| Proposer des travaux supplémentaires | Proposer un travail qui ne figure pas dans la mission ; le bureau en fait un devis. Désactivé aussi si les **Devis** sont désactivés. |
+| Matériel et heures | Ajouter du matériel et des heures. Si cette carte est désactivée, l'application ne demande pas non plus les heures à la clôture. |
+
+- Ce qui a déjà été encodé sur un ordre de travail reste visible dans l'application. Aucun texte, aucune proposition ni
+  aucune ligne ne disparaît.
+- Le bureau travaille comme d'habitude : sur l'ordre de travail dans CleanOps, le texte de facture et les lignes restent
+  modifiables.
+- Le collaborateur voit le changement dès qu'il recharge l'ordre de travail dans l'application (en tirant l'écran vers le bas).
+- Le temps (**Mon chrono** et **Temps**), les notes et les photos restent toujours actifs.
+
 ## Ce qui se passe quand une fonction est désactivée
 
 - Les écrans de cette fonction disparaissent du **menu**, et leurs tuiles de l'**Administration**.
