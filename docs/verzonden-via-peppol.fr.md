@@ -22,6 +22,26 @@ Choisissez en haut la **Période** (les 7 ou 30 derniers jours, les 90 derniers 
 renvoyer). Si, dans la période, un document n'a pas été remis ou attend encore la confirmation du destinataire, un message
 au-dessus de la liste indique combien.
 
+### Le compteur rouge : les factures électroniques à régler
+
+Si une facture électronique n'a pas été remise (**Échoué**) ou si le destinataire l'a refusée (**Refusé**), un compteur rouge
+apparaît à côté de **Peppol envoyés** dans le menu. La facture elle-même reste envoyée dans Factures ; c'est le compteur qui vous
+le signale. Il porte sur les 90 derniers jours.
+
+Une facture électronique est comptée jusqu'à ce qu'elle soit réglée. Vous n'avez rien à cocher : elle sort d'elle-même du compteur
+dès que vous
+
+- la renvoyez via Peppol (sur la fiche de la facture),
+- l'envoyez par e-mail, ou
+- établissez une note de crédit.
+
+Lorsque le compteur est affiché, l'écran s'ouvre directement sur les 90 derniers jours avec le statut **À régler** : exactement les
+factures électroniques que le compteur compte. La raison figure dans la dernière colonne. **Échoué ou refusé** montre aussi ce qui
+est déjà réglé.
+
+!!! note
+    Le compteur est recalculé toutes les cinq minutes. Après un renvoi, il peut donc rester affiché encore un instant.
+
 | Colonne | Contenu |
 |---|---|
 | Envoyé | Quand la facture électronique est partie. |

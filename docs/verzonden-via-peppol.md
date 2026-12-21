@@ -20,6 +20,24 @@ Twee keuzes groeperen: **Niet afgeleverd** (alles wat nog niet aankwam) en **Mis
 in de periode iets niet afgeleverd, of wacht er nog iets op de bevestiging van de ontvanger, dan zegt een melding boven de lijst
 hoeveel.
 
+### De rode teller: e-facturen die nog opgelost moeten worden
+
+Raakte een e-factuur niet afgeleverd (**Mislukt**) of weigerde de ontvanger ze (**Geweigerd**), dan staat er een rode teller naast
+**Peppol verzonden** in het menu. De factuur zelf blijft in Facturen als verstuurd staan; de teller is de plek waar u het ziet. Hij
+kijkt 90 dagen terug.
+
+Een e-factuur telt mee tot ze opgelost is. U hoeft niets af te vinken: ze valt vanzelf uit de teller zodra u
+
+- ze opnieuw via Peppol verstuurt (op de factuurfiche),
+- ze per mail verstuurt, of
+- er een creditnota op maakt.
+
+Staat de teller aan, dan opent het scherm meteen op de laatste 90 dagen met de status **Op te lossen**: precies de e-facturen die de
+teller telt. De reden staat in de laatste kolom. **Mislukt of geweigerd** toont ook wat al opgelost is.
+
+!!! note
+    De teller wordt om de vijf minuten opnieuw berekend. Na het opnieuw versturen kan hij dus nog even blijven staan.
+
 | Kolom | Wat erin staat |
 |---|---|
 | Verstuurd | Wanneer de e-factuur vertrok. |
