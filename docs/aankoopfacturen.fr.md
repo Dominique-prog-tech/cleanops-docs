@@ -48,6 +48,11 @@ Une fois envoyé, le document est **en comptabilité** et figé (voir [Modifier 
 document échoue, vous voyez pourquoi ; il repart le lendemain matin. Si l'envoi est désactivé, ou si votre application
 précédente est encore en service, la fenêtre le dit et n'envoie rien.
 
+Ce qui n'a pas pu partir lors d'un envoi précédent, y compris celui du matin, figure en bas de la fenêtre : le numéro (cliquez dessus
+pour ouvrir la facture d'achat), la raison, depuis quand cela échoue et le nombre de tentatives. Un
+[fichier pour le comptable](#un-fichier-pour-le-comptable) qui n'est pas parti y figure aussi, avec le nom du fournisseur. Pour une
+facture d'achat, le même message figure en haut de la fiche, jusqu'à ce qu'elle soit partie.
+
 Si un envoi est déjà en cours à ce moment-là — celui de chaque matin, ou un collègue qui vient de cliquer sur **Envoyer** — la
 fenêtre le dit aussi et n'envoie rien : votre bureau comptable ne reçoit ainsi aucun document en double. Rouvrez la fenêtre
 quelques minutes plus tard pour voir ce qui est parti.

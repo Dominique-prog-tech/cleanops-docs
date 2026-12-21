@@ -48,6 +48,10 @@ sur la [fiche d'entreprise](beheer/bedrijfsfiche.fr.md#comptabilite). Avec **Ver
 la fenêtre indique d'abord combien de documents attendent et vers quelle adresse ils partent, et n'envoie que lorsque vous cliquez
 sur **Envoyer**. Si un document échoue, vous voyez pourquoi ; il repart le lendemain matin.
 
+Ce qui n'a pas pu partir lors d'un envoi précédent, y compris celui du matin, figure en bas de la fenêtre : le numéro (cliquez dessus
+pour ouvrir la facture), la raison, depuis quand cela échoue et le nombre de tentatives. Le même message figure en haut de la fiche
+du document, jusqu'à ce qu'il soit parti.
+
 Si l'envoi est désactivé, ou si votre application précédente établit encore les factures, la fenêtre le dit et n'envoie rien.
 
 Si un envoi est déjà en cours à ce moment-là — celui de chaque matin, ou un collègue qui vient de cliquer sur **Envoyer** — la

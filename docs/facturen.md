@@ -45,6 +45,10 @@ Elke ochtend gaan de facturen en creditnota's tot en met gisteren vanzelf naar u
 eerst hoeveel documenten wachten en naar welk adres ze gaan, en verstuurt pas als u op **Versturen** klikt. Lukt een document niet,
 dan ziet u waarom; het gaat de volgende ochtend opnieuw mee.
 
+Wat bij een vorige verzending niet vertrok, ook bij die van de ochtend, staat onderaan in het venster: het nummer (klik erop om de
+factuur te openen), de reden, sinds wanneer het niet lukt en hoeveel pogingen er al waren. Dezelfde melding staat bovenaan de fiche
+van het document, tot het vertrokken is.
+
 Staat de export uit, of maakt uw vorige toepassing de facturen nog, dan zegt het venster dat en verstuurt het niets.
 
 Loopt er op dat moment al een verzending — die van elke ochtend, of een collega die net op **Versturen** klikte — dan zegt het

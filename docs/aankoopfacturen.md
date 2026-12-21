@@ -47,6 +47,11 @@ Eenmaal verstuurd staat het document **in boekhouding** en ligt het vast (zie [W
 Lukt een document niet, dan ziet u waarom; het gaat de volgende ochtend opnieuw mee. Staat de export uit, of is uw vorige
 toepassing nog in gebruik, dan zegt het venster dat en verstuurt het niets.
 
+Wat bij een vorige verzending niet vertrok, ook bij die van de ochtend, staat onderaan in het venster: het nummer (klik erop om de
+aankoopfactuur te openen), de reden, sinds wanneer het niet lukt en hoeveel pogingen er al waren. Ook een
+[bestand voor de boekhouder](#een-bestand-naar-de-boekhouder) dat niet vertrok, staat erin, met de naam van de leverancier. Bij een
+aankoopfactuur staat dezelfde melding bovenaan de fiche, tot ze vertrokken is.
+
 Loopt er op dat moment al een verzending — die van elke ochtend, of een collega die net op **Versturen** klikte — dan zegt het
 venster dat ook en verstuurt het niets: zo krijgt uw boekhoudkantoor geen document twee keer. Open het venster enkele minuten
 later opnieuw om te zien wat er vertrok.
