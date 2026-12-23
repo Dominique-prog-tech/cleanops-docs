@@ -42,6 +42,19 @@ Bovenaan de dag staat, als het er is:
 
 ![De planning in de app op maandag 2 november: Met Kevin De Wilde, het kenteken 1-DEM-002, de knop Dagroute in Google Maps en de Opmerking van de planner, daaronder de werkorders](../images/app-planning-dag.png "Ploeg, voertuig en dagroute"){ width="560" }
 
+## Mee te nemen materiaal
+
+Vanaf versie 1.4.19 staat boven de werkorders de kaart **Mee te nemen**: alles wat de ploeg die dag nodig heeft. Elk stuk
+materiaal staat er één keer, met daaronder de klanten waarvoor het mee moet. Zo zet de medewerker 's ochtends alles in één
+keer klaar, of de avond voordien door naar de volgende dag te bladeren.
+
+![De planning op woensdag 23 december met de kaart Mee te nemen: Camera voor Van Damme Els en Peeters Annick, Dompelpomp voor Van Damme Els en Extra darm nodig, 90 m voor Peeters Annick, met daaronder de werkorders](../images/app-planning-materiaal.png "Mee te nemen materiaal")
+
+- De lijst komt uit **Materiaal-opmerkingen** op de [werkorder](../werkorders.md): elke regel is een stuk materiaal. Vink op
+  kantoor bij **Materiaal** aan wat mee moet, dan staat hetzelfde stuk overal gelijk geschreven en telt de app het samen.
+- Is een werkorder afgerond, dan verdwijnt haar materiaal uit de lijst.
+- Is er voor die dag geen materiaal ingevuld, dan staat de kaart er niet.
+
 ## Blokken en verlof
 
 Naast de werkorders toont de planning ook wat het kantoor op het [planbord](../planning.md) zette zonder werkorder:

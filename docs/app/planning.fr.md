@@ -43,6 +43,19 @@ En haut de la journée figurent, s'il y a lieu :
 
 ![Le planning dans l'application le lundi 2 novembre : Avec Kevin De Wilde, la plaque 1-DEM-002, le bouton Itinéraire du jour dans Google Maps et la Remarque du planificateur, en dessous les ordres de travail](../images/app-planning-dag-fr.png "Équipe, véhicule et itinéraire"){ width="560" }
 
+## Matériel à emporter
+
+À partir de la version 1.4.19, la carte **Matériel à emporter** figure au-dessus des ordres de travail : tout ce dont l'équipe
+a besoin ce jour-là. Chaque pièce n'y figure qu'une fois, avec en dessous les clients concernés. Le collaborateur prépare
+ainsi tout en une fois le matin, ou la veille au soir en passant au jour suivant.
+
+![Le planning du mercredi 23 décembre avec la carte Matériel à emporter : Caméra pour Van Damme Els et Peeters Annick, Pompe immergée pour Van Damme Els et Tuyau supplémentaire, 90 m pour Peeters Annick, en dessous les ordres de travail](../images/app-planning-materiaal-fr.png "Matériel à emporter")
+
+- La liste vient des **Remarques matériel** de l'[ordre de travail](../werkorders.fr.md) : chaque ligne est une pièce. Au bureau,
+  cochez sous **Matériel** ce qu'il faut emporter : la même pièce est alors écrite partout de la même façon et l'app la regroupe.
+- Quand un ordre de travail est terminé, son matériel disparaît de la liste.
+- Si aucun matériel n'est rempli pour ce jour-là, la carte n'apparaît pas.
+
 ## Blocs et congés
 
 À côté des ordres de travail, le planning montre aussi ce que le bureau a placé sur le [tableau de planning](../planning.md)
