@@ -30,7 +30,7 @@ droite sur **Nouvel ordre de travail**. Un panneau s'ouvre à droite, la semaine
 champ de recherche. Vous pouvez changer de semaine entre-temps pour voir ce qui convient. Sur un écran de 1700 pixels de large
 au maximum, la colonne **Encore à planifier** et l'explication du haut disparaissent pendant ce temps, pour que la semaine reste lisible.
 
-![Le tableau de planning avec à droite le panneau Nouvel ordre de travail : Type de client, Nom, Téléphone ou GSM, E-mail, Rue, Description, Instructions au collaborateur et Planifier maintenant](images/planning-paneel-fr.png "Nouvel ordre de travail")
+![Le tableau de planning avec à droite le panneau Nouvel ordre de travail : Type de client, Nom, Téléphone ou GSM, E-mail, Rue, Tarif, Description, Instructions au collaborateur et Matériel à emporter](images/planning-paneel-fr.png "Nouvel ordre de travail")
 
 1. **Le client** — tapez un nom, un numéro de téléphone ou un numéro de client et cliquez sur **choisir**. Un numéro se trouve
    quelle que soit sa notation : *0478 12 34 56* et *+32 478 12 34 56* trouvent le même client. Si le client n'existe pas encore,
@@ -38,10 +38,15 @@ au maximum, la colonne **Encore à planifier** et l'explication du haut disparai
 2. **Où** — l'adresse est déjà choisie : la seule adresse d'exécution du client, sinon son adresse principale. Choisissez-en une
    autre, ou ajoutez-en une avec **Nouvelle adresse d'exécution**. S'il s'agit d'un nouveau client et que le chantier se trouve
    ailleurs, décochez **Le chantier est à cette adresse** et remplissez l'adresse du chantier. Le client garde sa propre adresse.
-3. **Travail** — la **Description** est obligatoire et compte 150 caractères au maximum : elle figure sur la facture. De quoi il
-   s'agit exactement, vous l'écrivez dans **Instructions au collaborateur**. C'est ce que lit le chauffeur.
+3. **Travail** — choisissez le service sous **Tarif** : CleanOps complète la description, la quantité, le prix, le code TVA et la
+   durée prévue. Vous adaptez ici la **Quantité** et le **Prix unitaire**. Sans tarif, c'est possible aussi. La **Description** est
+   obligatoire et compte 150 caractères au maximum. De quoi il s'agit exactement, vous l'écrivez dans **Instructions au
+   collaborateur**. C'est ce que lit le chauffeur. Sous **Matériel à emporter**, vous cochez ce que l'équipe doit emporter ; cela
+   figure dans **Remarques matériel** sur l'ordre. **Durée prévue (heures)** indique combien de temps le travail prend normalement :
+   *1,5* vaut une heure et demie. Si vous ne la connaissez pas, laissez le champ vide.
 4. **Quand** — cochez **Urgent** si le travail doit se faire au plus vite : l'ordre reçoit alors une étiquette rouge et figure
-   en haut de **Encore à planifier**. Si vous avez convenu d'une heure avec le client, choisissez *Avant*, *Entre*, *Après*
+   en haut de **Encore à planifier**. Cochez **À confirmer** si vous réservez une place mais que le client doit encore répondre
+   (voir [À confirmer](#a-confirmer)). Si vous avez convenu d'une heure avec le client, choisissez *Avant*, *Entre*, *Après*
    ou *À* dans **Heure convenue** et indiquez l'heure (pour *Entre*, aussi la seconde s'il y en a une). *À* est une heure fixe : l'équipe doit être là exactement à cette heure. L'ordre reçoit alors la partie
    de journée *selon l'heure*. Par défaut, l'ordre va dans **Encore à planifier**. Cochez **Planifier maintenant** pour choisir le **Jour**, la
    **Partie de la journée** et le **Collaborateur**. Le jour est celui d'aujourd'hui, ou le premier jour de la semaine affichée
@@ -59,7 +64,7 @@ Pendant que vous remplissez, CleanOps indique ce que vous devez savoir :
 - l'adresse est **difficilement ou pas accessible** certains jours ;
 - des **contrats sont en cours** à cette adresse, avec un lien vers chaque contrat.
 
-Si vous avez besoin du tarif, de la TVA ou d'un autre champ, cliquez chez un client existant sur **Tous les champs…**. Vous passez à
+Si vous avez besoin d'un autre champ, comme le code TVA ou la remarque interne, cliquez chez un client existant sur **Tous les champs…**. Vous passez à
 l'[écran complet](werkorders.fr.md#un-nouvel-ordre-de-travail), et ce que vous avez déjà rempli vous suit.
 
 Si vous quittez l'écran alors que le panneau contient du texte, CleanOps demande d'abord confirmation. **Nouvel ordre de travail**
@@ -100,7 +105,7 @@ rempli sur le travail reste en place.
 - **Le véhicule** — si le collaborateur a un véhicule fixe, sa plaque figure sous son nom. Vous le choisissez aussi
   sur la fiche collaborateur.
 - **Encore à planifier** — à gauche se trouve le travail qui n'a pas encore de date planifiée, avec leur nombre. Chaque carte
-  montre le numéro, l'étiquette **urgent** et l'heure convenue s'il y en a, le client, l'adresse, le numéro de téléphone ou de
+  montre le numéro, les étiquettes **urgent** et **à confirmer** et l'heure convenue s'il y en a, le client, l'adresse, le numéro de téléphone ou de
   GSM et la description. Les ordres urgents figurent en haut. Le crayon ✎ à côté du numéro ouvre la fiche de l'ordre de
   travail, comme sur le tableau ; un clic sur la carte elle-même la choisit pour la planifier.
 - **L'affichage** — avec **Par collaborateur** et **Par jour**, à côté de la case Week-end, vous choisissez la disposition
@@ -128,10 +133,12 @@ pas à l'écran, le tableau défile sur le côté ; en décochant **Week-end**, 
 ### Un ordre de travail sur le tableau
 
 Chaque carte montre en haut le GSM du client (sans GSM : le numéro de téléphone comme sur le bon de travail), la partie de journée et le rendez-vous horaire (par exemple *Matin* ou
-*Entre 13:00 et 15:00*), le client et la commune, la description et le type de travail (par exemple *vetput +/- 3 T*)
+*Entre 13:00 et 15:00*), le client avec le code postal et la commune, la description et le type de travail (par exemple *vetput +/- 3 T*)
 — ce dernier seulement s'il dit autre chose que la description. Un ordre urgent porte l'étiquette rouge **urgent**,
 jusqu'à son exécution. Si l'équipe doit repasser pour le même bon de travail, l'ordre porte l'étiquette orange **retour** :
-glissez-le vers le jour de la deuxième visite. Cette étiquette reste aussi jusqu'à l'exécution. Si vous pointez une carte, vous voyez aussi le numéro de l'ordre de travail, le chantier, le type de travail et les signaux.
+glissez-le vers le jour de la deuxième visite. Cette étiquette reste aussi jusqu'à l'exécution.
+Si vous attendez encore la réponse du client, l'ordre porte **à confirmer**. Si vous pointez une carte, vous voyez aussi le numéro de
+l'ordre de travail, le chantier, le type de travail, la durée prévue et les signaux.
 
 | Signe | Signification |
 |---|---|
@@ -160,13 +167,25 @@ avec ce code en italique en dessous.
 
 Si des [collègues](werkorders.fr.md#collegues) figurent sur un ordre de travail, l'ordre reste comme toujours dans la ligne du
 collaborateur. Dans la ligne de chaque collègue figure ce jour-là une carte blanche **avec** suivie du nom du collaborateur,
-avec le client et la commune en dessous. Vous voyez ainsi que le collègue est occupé ce jour-là.
+avec le client, le code postal et la commune en dessous. Vous voyez ainsi que le collègue est occupé ce jour-là.
 
 - Une carte *avec* ne se glisse pas. Déplacez l'ordre dans la ligne du collaborateur : les cartes des collègues suivent.
 - Un clic sur la carte choisit l'ordre, comme une carte ordinaire. Si vous avez déjà choisi un ordre, le clic le place
   dans la case du collègue.
 - Si vous glissez l'ordre vers la ligne d'un collègue, il devient le collaborateur et n'est plus collègue. Les autres
   collègues restent.
+
+### À confirmer
+
+Vous avez proposé un jour au client, par exemple dans un e-mail, et vous attendez encore sa réponse ? Placez déjà l'ordre sur ce jour
+et cochez **À confirmer**, dans le panneau **Nouvel ordre de travail** ou sur la
+[fiche de l'ordre](werkorders.fr.md#les-cases-a-cocher). La place est alors réservée, et la carte porte l'étiquette orange
+**à confirmer**. Dans la liste du planning, elle figure à côté du client.
+
+Quand le client répond, ouvrez la fiche avec le crayon ✎ et décochez la case. Elle ne se décoche pas d'elle-même. Sur du travail
+exécuté, le planning n'affiche pas l'étiquette.
+
+C'est autre chose que **OK** et **NOK** ci-dessous : ceux-ci indiquent si le client sait quand l'équipe passe.
 
 ### Client averti
 

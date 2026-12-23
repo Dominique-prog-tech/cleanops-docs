@@ -28,7 +28,7 @@ Krijgt u een klant aan de lijn, dan noteert u de opdracht terwijl u op het planb
 U kunt ondertussen van week wisselen om te zien wanneer het past. Op een scherm tot 1700 pixels breed verdwijnen zolang de
 kolom **Nog in te plannen** en de uitleg bovenaan, zodat de week leesbaar blijft.
 
-![Het planbord met rechts het paneel Nieuwe werkorder: Soort klant, Naam, Telefoon of gsm, E-mail, Straat, Omschrijving, Instructies werknemer en Meteen inplannen](images/planning-paneel.png "Nieuwe werkorder")
+![Het planbord met rechts het paneel Nieuwe werkorder: Soort klant, Naam, Telefoon of gsm, E-mail, Straat, Tarief, Omschrijving, Instructies werknemer en Mee te nemen materiaal](images/planning-paneel.png "Nieuwe werkorder")
 
 1. **De klant** — typ een naam, een telefoonnummer of een klantnummer en klik op **kies**. Een nummer vindt u in elke
    schrijfwijze: *0478 12 34 56* en *+32 478 12 34 56* vinden dezelfde klant. Bestaat de klant nog niet, klik dan op
@@ -36,10 +36,14 @@ kolom **Nog in te plannen** en de uitleg bovenaan, zodat de week leesbaar blijft
 2. **Waar** — het adres staat al gekozen: het enige uitvoeringsadres van de klant, anders zijn hoofdadres. Kies een ander, of
    maak er een bij met **Nieuw uitvoeringsadres**. Is het een nieuwe klant en ligt de werf ergens anders, vink dan
    **De werf is op dit adres** uit en vul het adres van de werf in. De klant blijft op zijn eigen adres staan.
-3. **Werk** — de **Omschrijving** is verplicht en telt hoogstens 150 tekens: ze komt op de factuur. Waarover het werk precies
-   gaat, schrijft u bij **Instructies werknemer**. Dat leest de chauffeur.
+3. **Werk** — kies bij **Tarief** de dienst: CleanOps vult de omschrijving, het aantal, de prijs, de btw-code en de voorziene tijd
+   in. **Aantal** en **Eenheidsprijs** past u hier aan. Zonder tarief kan ook. De **Omschrijving** is verplicht en telt hoogstens
+   150 tekens. Waarover het werk precies gaat, schrijft u bij **Instructies werknemer**. Dat leest de chauffeur.
+   Bij **Mee te nemen materiaal** vinkt u aan wat de ploeg moet meenemen; het komt bij **Materiaal-opmerkingen** op de werkorder.
+   **Voorziene tijd (uur)** is hoelang het werk normaal duurt: *1,5* is anderhalf uur. Weet u het niet, laat het dan leeg.
 4. **Wanneer** — vink **Dringend** aan als het werk zo snel mogelijk moet gebeuren: de werkorder krijgt dan een rood label en
-   staat bovenaan bij **Nog in te plannen**. Sprak u met de klant een uur af, kies dan bij **Afgesproken uur** *Vóór*, *Tussen*,
+   staat bovenaan bij **Nog in te plannen**. Vink **Nog te bevestigen** aan als u een plaats vrijhoudt maar de klant nog moet
+   antwoorden (zie [Nog te bevestigen](#nog-te-bevestigen)). Sprak u met de klant een uur af, kies dan bij **Afgesproken uur** *Vóór*, *Tussen*,
    *Na* of *Om* en vul het uur in (bij *Tussen* ook het tweede, als dat er is). *Om* is een vast uur: de ploeg moet er dan precies op dat uur zijn. De werkorder krijgt dan het tijdsdeel *volgens uur*.
    Standaard komt de werkorder bij **Nog in te plannen**. Vink **Meteen inplannen** aan om de **Dag**, het
    **Tijdsdeel** en de **Medewerker** te kiezen. De dag staat op vandaag, of op de eerste dag van de week die u op het bord
@@ -57,7 +61,7 @@ Terwijl u invult, zegt CleanOps wat u moet weten:
 - het adres is op sommige dagen **moeilijk of niet bereikbaar**;
 - op dit adres **lopen contracten**, met een link naar elk contract.
 
-Hebt u tarief, btw of een ander veld nodig, klik dan bij een bestaande klant op **Alle velden…**. U gaat naar het
+Hebt u een ander veld nodig, zoals de btw-code of de interne opmerking, klik dan bij een bestaande klant op **Alle velden…**. U gaat naar het
 [volle scherm](werkorders.md#een-nieuwe-werkorder), en wat u al invulde gaat mee.
 
 Klikt u weg terwijl er tekst in het paneel staat, dan vraagt CleanOps eerst of u weg wilt. **Nieuwe werkorder** ziet u enkel
@@ -97,7 +101,7 @@ staan.
 - **Het voertuig** — heeft de medewerker een vast voertuig, dan staat het kenteken onder zijn naam. Ook dat kiest u op
   de medewerkerfiche.
 - **Nog in te plannen** — links staat het werk dat nog geen geplande datum heeft, met het aantal erbij. Elke kaart toont het
-  nummer, het label **dringend** en het afgesproken uur als die er zijn, de klant, het adres, het telefoon- of gsm-nummer en de
+  nummer, de labels **dringend** en **nog te bevestigen** en het afgesproken uur als die er zijn, de klant, het adres, het telefoon- of gsm-nummer en de
   omschrijving. De dringende werkorders staan bovenaan. Met het potlood ✎ naast het nummer opent u de werkorderfiche, net
   als op het bord; een klik op de kaart zelf kiest ze om in te plannen.
 - **De weergave** — met **Per medewerker** en **Per dag** naast het vinkje Weekend kiest u hoe het bord ligt. Uw browser
@@ -124,11 +128,12 @@ dan schuift het bord opzij; vinkt u **Weekend** uit, dan zijn er minder kolommen
 ### Een werkorder op het bord
 
 Elke kaart toont bovenaan de gsm van de klant (zonder gsm: het telefoonnummer zoals op de werkbon), het tijdsdeel en de uurafspraak (bijvoorbeeld *Voormiddag* of *Tussen 13:00 en 15:00*),
-de klant en de gemeente, de omschrijving en de typering (bijvoorbeeld *vetput +/- 3 T*) — die laatste enkel als ze iets
+de klant met postcode en gemeente, de omschrijving en de typering (bijvoorbeeld *vetput +/- 3 T*) — die laatste enkel als ze iets
 anders zegt dan de omschrijving. Een dringende werkorder draagt het rode label **dringend**, tot ze uitgevoerd is. Moet de
 ploeg nog eens terug voor dezelfde werkbon, dan draagt ze het oranje label **teruggaan**: sleep ze naar de dag van het tweede
-bezoek. Ook dat label blijft tot de werkorder uitgevoerd is. Wijst u
-een kaart aan, dan ziet u ook het nummer van de werkorder, de werf, de typering en de signalen.
+bezoek. Ook dat label blijft tot de werkorder uitgevoerd is. Wacht u nog op het antwoord van de klant, dan draagt ze
+**nog te bevestigen**. Wijst u een kaart aan, dan ziet u ook het nummer van de werkorder, de werf, de typering, de voorziene tijd
+en de signalen.
 
 | Teken | Betekenis |
 |---|---|
@@ -158,7 +163,7 @@ Draagt een werkorder de code van een medewerker die niet meer in de lijst staat,
 
 Staan er [collega's](werkorders.md#collegas) op een werkorder, dan staat de werkorder zoals altijd in de rij van de
 medewerker. In de rij van elke collega staat op die dag een witte kaart **mee met** en de naam van de medewerker, met de
-klant en de gemeente eronder. Zo ziet u dat de collega die dag bezet is.
+klant, de postcode en de gemeente eronder. Zo ziet u dat de collega die dag bezet is.
 
 - Een kaart *mee met* kunt u niet verslepen. Verplaats de werkorder in de rij van de medewerker: de kaarten van de
   collega's verhuizen mee.
@@ -166,6 +171,17 @@ klant en de gemeente eronder. Zo ziet u dat de collega die dag bezet is.
   in het vak van de collega.
 - Sleept u de werkorder naar de rij van een collega, dan wordt hij de medewerker en is hij geen collega meer. De andere
   collega's blijven.
+
+### Nog te bevestigen
+
+Stelde u de klant een dag voor, bijvoorbeeld in een mail, en wacht u nog op zijn antwoord? Zet de werkorder dan al op die dag en
+vink **Nog te bevestigen** aan, in het paneel **Nieuwe werkorder** of op de [werkorderfiche](werkorders.md#de-vinkjes). De plaats
+is dan vrijgehouden, en de kaart draagt het oranje label **nog te bevestigen**. In de planningslijst staat het naast de klant.
+
+Antwoordt de klant, open dan de fiche met het potlood ✎ en vink het uit. Het gaat niet vanzelf uit. Op uitgevoerd werk toont de
+planning het label niet.
+
+Dit is iets anders dan **OK** en **NOK** hieronder: die zeggen of de klant weet wanneer de ploeg komt.
 
 ### Klant verwittigd
 

@@ -67,9 +67,11 @@ brengt u dan terug naar de lijst, met uw filters. Hebt u de klant aan de lijn, d
 | Werf (naam) | Een herkenbare naam voor de plaats, hoogstens 100 tekens. Kiest u een uitvoeringsadres, dan vult CleanOps hier straat en huisnummer in; u kunt die tekst aanpassen. |
 | Omschrijving * | Wat er moet gebeuren, hoogstens 150 tekens. Kiest u een tarief terwijl het veld leeg is of nog de tekst van een vorig tarief draagt, dan vult CleanOps de omschrijving van het tarief in; u kunt ze aanpassen. Op de factuur staat bij een tarief de tarieftekst, zonder tarief deze omschrijving. |
 | Instructies werknemer | Wat de ploeg ter plaatse moet weten. |
+| Materiaal, Materiaal-opmerkingen | Vink bij **Materiaal** aan wat de ploeg moet meenemen. Met **Invoegen**, of vanzelf bij **Bewaren**, komt het in **Materiaal-opmerkingen**, waar u het kunt aanvullen. |
 | Interne opmerking | Voor uw eigen mensen; deze tekst komt niet op de leveringsbon. Kiest u een uitvoeringsadres, dan staat hier vanzelf de interne opmerking van de vorige werkorder op dat adres, met eronder uit welke werkorder ze komt; had die er geen, dan de opmerking van het adres zelf. U kunt de tekst aanpassen of wissen. Wat u zelf al typte, blijft staan. |
 | Medewerker, Btw-code, Tarief | Mag u nu al kiezen, of later op de fiche. Is de medewerker afwezig op de datum *Uit te voeren* (verlof, ziekte), dan zegt een melding dat; u kunt hem toch kiezen. |
-| Dringend, Groot werk, Attest vereist | Zie [de vinkjes](#de-vinkjes) hieronder. |
+| Voorziene tijd (uur) | Hoelang het werk normaal duurt, in uren: *1,5* is anderhalf uur. Kiest u een tarief, dan komt de tijd van dat tarief hier, ook als die leeg is; u kunt ze aanpassen. |
+| Dringend, Nog te bevestigen, Groot werk, Attest vereist | Zie [de vinkjes](#de-vinkjes) hieronder. |
 
 Boven de velden meldt CleanOps wat u moet weten vóór u inboekt:
 
@@ -87,7 +89,7 @@ waaruit ze voortkomt, de offerte waaruit ze ontstond, de datum van ingave, de te
 adres — of van de klant, als het adres er geen heeft —, het bedrag met de btw-code, en de factuur. Klik op de klant of het contract om het te openen. Is de klant geblokkeerd, dan
 staat er **Klant geblokkeerd** naast de naam; u kunt gewoon verder.
 
-![De werkorderfiche van Tuincentrum De Linde: de kaart bovenaan, de planning met medewerker, Collega's en voertuig, het adres, de instructies en de vinkjes](images/werkorder-fiche.png "Werkorderfiche")
+![De werkorderfiche van Tuincentrum De Linde: de kaart bovenaan, de planning met medewerker, Collega's en voertuig, de vinkjes van de planning en het adres](images/werkorder-fiche.png "Werkorderfiche")
 
 ### Een losse werkorder aan een contract koppelen
 
@@ -115,6 +117,7 @@ onderaan (zie [Facturatie](#facturatie)).
 | Gepland, Uitgevoerd | De dag waarop het werk gepland staat en de dag waarop het gedaan is. Verzet u **Gepland** naar een dag die al voorbij is, dan vraagt CleanOps bij **Bewaren** eerst *Toch bewaren?*. |
 | Tijdsdeel | Eerste werk, Voormiddag, Namiddag, Volledige dag of Anders. Bij **Anders** verschijnt een uurafspraak: *vóór*, *tussen*, *na* of *om* een uur. Enkel bij *tussen* staat er een tweede uur (**Tot**); *om* is een vast uur, bijvoorbeeld *Om 10:00*. Het tijdsdeel bepaalt de [volgorde in de planning](planning.md#de-volgorde-in-een-dag). |
 | Start-uur, Eind-uur | Wanneer het werk werkelijk begon en eindigde. Een eind-uur vóór het start-uur wordt geweigerd. |
+| Voorziene tijd (uur) | Hoelang het werk normaal duurt, zoals bij een nieuwe werkorder. U ziet ze ook op het planbord als u de kaart aanwijst. |
 
 **Adres**
 
@@ -165,13 +168,14 @@ Zo werkt een collega door in de rest van CleanOps:
 
 ### De vinkjes
 
-De vinkjes staan in het blok **Uit te voeren werk**, in twee rijen: de planning en de uitvoering.
+De vinkjes staan in twee rijen: **Planning** onderaan in het blok **Planning**, en **Uitvoering** in het blok **Uit te voeren werk**.
 
 | Rij | Vinkje | Betekenis |
 |---|---|---|
 | Planning | Dringend | Zo snel mogelijk inplannen. De werkorder krijgt een rood label op de planning en staat bovenaan bij *Nog in te plannen*. |
 | | Teruggaan | De ploeg moet nog eens terug voor deze werkbon. De werkorder krijgt een oranje label op de planning; plan het tweede bezoek in zoals elk open werk. Meestal zet de ploeg het zelf aan in de app ([Nog niet klaar: teruggaan](app/laten-tekenen.md#nog-niet-klaar-teruggaan)). Het gaat vanzelf uit als het werk uitgevoerd is, en op uitgevoerd werk kan u het niet aanvinken. |
 | | Klant verwittigd | De klant kent de dag en het uur van de afspraak: **OK** op het planbord, anders **NOK**. Enkel met een geplande datum. Verzet u de dag, het tijdsdeel of het uur zonder dit vinkje aan te raken, dan staat het na **Bewaren** terug uit. Zie [Klant verwittigd](planning.md#klant-verwittigd). |
+| | Nog te bevestigen | De werkorder heeft al een plaats, maar de klant moet nog antwoorden. Ze krijgt een oranje label op de planning. Vink het uit zodra de klant antwoordt. Zie [Nog te bevestigen](planning.md#nog-te-bevestigen). |
 | | Vaste datum | De werkorder mag niet verplaatst worden. Wint van *Mag vroeger* als beide aangevinkt zijn. Wijzigt u op de fiche de geplande datum, dan herinnert een melding u aan de afgesproken dag. |
 | | Mag vroeger | Het werk mag vroeger uitgevoerd worden dan gepland. |
 | | Groot werk | Een grote opdracht; het staat als label op de leveringsbon. |

@@ -72,9 +72,11 @@ vous y créez aussi tout de suite un nouveau client.
 | Chantier (nom) | Un nom reconnaissable pour le lieu, 100 caractères au maximum. Si vous choisissez une adresse d'exécution, CleanOps y inscrit la rue et le numéro ; vous pouvez modifier ce texte. |
 | Description * | Ce qu'il faut faire, 150 caractères au maximum. Si vous choisissez un tarif alors que le champ est vide ou porte encore le texte d'un tarif précédent, CleanOps y inscrit la description du tarif ; vous pouvez la modifier. Sur la facture figure le texte du tarif s'il y en a un, sinon cette description. |
 | Instructions au collaborateur | Ce que l'équipe doit savoir sur place. |
+| Matériel, Remarques matériel | Cochez sous **Matériel** ce que l'équipe doit emporter. Avec **Insérer**, ou automatiquement à l'enregistrement, cela figure dans **Remarques matériel**, où vous pouvez le compléter. |
 | Remarque interne | Pour vos propres collaborateurs ; ce texte ne figure pas sur le bon de livraison. Quand vous choisissez une adresse d'exécution, la remarque interne de l'ordre de travail précédent à cette adresse y figure d'office, avec en dessous l'ordre dont elle provient ; s'il n'en avait pas, c'est la remarque de l'adresse elle-même. Vous pouvez adapter ou effacer le texte. Ce que vous avez déjà tapé vous-même reste en place. |
 | Collaborateur, Code TVA, Tarif | Vous pouvez les choisir maintenant, ou plus tard sur la fiche. Si le collaborateur est absent à la date *À exécuter* (congé, maladie), un message le signale ; vous pouvez quand même le choisir. |
-| Urgent, Gros travaux, Attestation requise | Voir [les cases à cocher](#les-cases-a-cocher) plus bas. |
+| Durée prévue (heures) | Combien de temps le travail prend normalement, en heures : *1,5* vaut une heure et demie. Si vous choisissez un tarif, sa durée vient ici, même si elle est vide ; vous pouvez l'adapter. |
+| Urgent, À confirmer, Gros travaux, Attestation requise | Voir [les cases à cocher](#les-cases-a-cocher) plus bas. |
 
 Au-dessus des champs, CleanOps signale ce que vous devez savoir avant d'encoder :
 
@@ -94,7 +96,7 @@ contrat dont il est issu, le devis dont il découle, la date d'encodage, le tél
 client, si l'adresse n'en a pas —, le montant avec le code TVA, et la facture. Cliquez sur le client ou le contrat pour l'ouvrir. Si le client est bloqué,
 **Client bloqué** figure à côté du nom ; vous pouvez continuer normalement.
 
-![La fiche d'un ordre de travail de Résidence Les Tilleuls : la carte en haut, la planification avec collaborateur, Collègues et véhicule, l'adresse, les instructions et les cases à cocher](images/werkorder-fiche-fr.png "Fiche de l'ordre de travail")
+![La fiche d'un ordre de travail de Résidence Les Tilleuls : la carte en haut, la planification avec collaborateur, Collègues et véhicule, les cases à cocher du planning et l'adresse](images/werkorder-fiche-fr.png "Fiche de l'ordre de travail")
 
 ### Lier un ordre de travail isolé à un contrat
 
@@ -123,6 +125,7 @@ en bas (voir [Facturation](#facturation)).
 | Planifié, Exécuté | Le jour où le travail est planifié et le jour où il a été fait. Si vous déplacez **Planifié** vers un jour déjà passé, CleanOps demande d'abord *Enregistrer quand même ?* lors de **Enregistrer**. |
 | Partie de la journée | Premier travail, Matin, Après-midi, Journée entière ou Autre. Avec **Autre**, un accord d'heure apparaît : *avant*, *entre*, *après* ou *à* une heure. Seul *entre* a une seconde heure (**À**) ; *à* est une heure fixe, par exemple *À 10:00*. La partie de la journée détermine l'[ordre dans le planning](planning.fr.md#lordre-dans-une-journee). |
 | Heure de début, Heure de fin | Quand le travail a réellement commencé et fini. Une heure de fin avant l'heure de début est refusée. |
+| Durée prévue (h) | Combien de temps le travail prend normalement, comme pour un nouvel ordre. Vous la voyez aussi sur le tableau de planning quand vous pointez la carte. |
 
 **Adresse**
 
@@ -174,13 +177,14 @@ Voici ce qu'un collègue change dans le reste de CleanOps :
 
 ### Les cases à cocher
 
-Les cases à cocher figurent dans le bloc **Travail à exécuter**, en deux lignes : la planification et l'exécution.
+Les cases à cocher figurent sur deux lignes : **Planning** en bas du bloc **Planning**, et **Exécution** dans le bloc **Travail à exécuter**.
 
 | Ligne | Case | Signification |
 |---|---|---|
 | Planning | Urgent | À planifier au plus vite. L'ordre reçoit une étiquette rouge sur le planning et figure en haut de *Encore à planifier*. |
 | | Retour nécessaire | L'équipe doit repasser pour ce bon de travail. L'ordre reçoit une étiquette orange sur le planning ; planifiez la deuxième visite comme tout travail ouvert. En général, l'équipe l'active elle-même dans l'application ([Pas terminé : repasser](app/laten-tekenen.fr.md#pas-termine-repasser)). Elle se désactive d'elle-même quand le travail est exécuté, et vous ne pouvez pas la cocher sur du travail exécuté. |
 | | Client averti | Le client connaît le jour et l'heure du rendez-vous : **OK** sur le tableau de planning, sinon **NOK**. Uniquement avec une date planifiée. Si vous changez le jour, la partie de journée ou l'heure sans toucher à cette case, elle est décochée après **Enregistrer**. Voir [Client averti](planning.md#client-averti). |
+| | À confirmer | L'ordre a déjà une place, mais le client doit encore répondre. Il reçoit une étiquette orange sur le planning. Décochez la case dès que le client répond. Voir [À confirmer](planning.fr.md#a-confirmer). |
 | | Date fixe | L'ordre ne peut pas être déplacé. L'emporte sur *Peut commencer plus tôt* si les deux sont cochées. Si vous modifiez la date planifiée sur la fiche, un message rappelle le jour convenu. |
 | | Peut commencer plus tôt | Le travail peut être exécuté plus tôt que prévu. |
 | | Gros travaux | Une mission importante ; elle figure comme étiquette sur le bon de livraison. |

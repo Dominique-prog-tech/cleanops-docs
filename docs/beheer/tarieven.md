@@ -42,7 +42,7 @@ totaal zijn. Een tarief dat u zelf aanmaakte, draagt het label **eigen**.
 
 **Dubbelklik** op een tarief in de lijst, of klik op **Nieuw tarief**. De fiche van het tarief opent.
 
-![De fiche van een tarief met Code, Taal, Omschrijving, Eenheid, Eenheidsprijs, Btw-code, Verkooprekening, Tekst op de factuur en Tekst op de offerte](../images/tarief-fiche.png "Een tarief")
+![De fiche van een tarief met Code, Taal, Omschrijving, Eenheid, Eenheidsprijs, Btw-code, Verkooprekening, Voorziene tijd (uur), Tekst op de factuur en Tekst op de offerte](../images/tarief-fiche.png "Een tarief")
 
 | Veld | Wat u invult |
 |---|---|
@@ -53,6 +53,7 @@ totaal zijn. Een tarief dat u zelf aanmaakte, draagt het label **eigen**.
 | **Eenheidsprijs** | niet negatief. Laat ze op nul als de prijs per dossier bepaald wordt. |
 | **Btw-code** | een keuze uit uw btw-codes; mag leeg blijven. |
 | **Verkooprekening** | de algemene rekening voor uw boekhoudkantoor, gekozen uit het [rekeningplan](rekeningplan.md); mag leeg blijven. |
+| **Voorziene tijd (uur)** | hoelang deze dienst normaal duurt, in uren: *1,5* is anderhalf uur. Komt bij het kiezen van dit tarief op de werkorder. Laat ze leeg als de duur telkens anders is, zoals bij grote werken. |
 | **Tekst op de factuur** | komt bij het kiezen van dit tarief op een werkorder in haar factuuropmerking, en zo op de factuur — die leest de klant. Op een lijn van een [nieuwe factuur](../facturen.md) komt ze in het vak Tekst onder de lijn. |
 | **Tekst op de offerte** | komt bij het kiezen van dit tarief in de tekst van de offertelijn — ook die leest de klant. |
 
@@ -61,7 +62,7 @@ Klik op **Bewaren**. Na het aanmaken van een nieuw tarief opent zijn fiche vanze
 ## Een tarief maken of kiezen zonder uw formulier te verlaten {#potlood}
 
 Naast elke keuzelijst **Tarief** staat een potlood ✎: op een contract en zijn lijnen, op een werkorder en haar lijnen, op een
-nieuwe werkorder, op een offerte en op een nieuwe factuur. U ziet het als u tarieven mag beheren. Een klik opent de tarieven in
+nieuwe werkorder (ook in het paneel op de planning), op een offerte en op een nieuwe factuur. U ziet het als u tarieven mag beheren. Een klik opent de tarieven in
 een venster boven uw formulier. Wat u daar al invulde, blijft staan.
 
 ![Het venster Tarieven boven een contract: de knoppen Bewerken en Nieuw tarief, en de lijst met de tarieven in de taal van de klant](../images/tarief-potlood.png "Het potlood bij Tarief")
@@ -88,7 +89,8 @@ Wilt u het terug? Zet bovenaan de lijst **Tonen** op **Ook gearchiveerd**, open 
 ## Een tarief op een offerte gebruiken
 
 Op een offertelijn kiest u een tarief. CleanOps vult dan de omschrijving, de eenheid, de prijs, de btw-code en
-de tekst op de offerte in. Op een werkorder komt de tekst op de factuur in de factuuropmerking.
+de tekst op de offerte in. Op een werkorder komt de tekst op de factuur in de factuuropmerking, en komt ook de
+voorziene tijd mee.
 
 Die velden blijven daarna **vrij aanpasbaar**. De prijs uit het tarief is een startwaarde: past u ze op de
 lijn aan, dan verandert er niets aan het tarief zelf, en ook niet aan andere offertes.

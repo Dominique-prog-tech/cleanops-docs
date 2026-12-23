@@ -41,10 +41,21 @@ const VERBERG = '.nav-version, .adm-klok-vast, .dxbl-scroll-viewer-vert-scroll-b
 // een vaste klik op "Volgende week" vond het niet meer (TimeoutError op het planbord, 23/11). Eerst de volgende week, dan terug, week per week
 // tot vier weken: zonder werk geen beeld (het merkteken blijft de grendel), maar een oudere demo is geen reden om te weigeren.
 async function naarDemoWeek(p) {
-  await p.getByRole('button', { name: /^(Volgende week|Semaine suivante) ▶$/ }).first().click();
+  // ⚠️ Na elke klik wachten tot de WEEK veranderd is (23/12/2026): het werk van de vorige week staat er nog tot het bord hertekend is, en dan
+  // meldde de lus "gevonden" en toonde het beeld een lege week.
+  const week = () => p.evaluate(() => document.querySelector('main').innerText.match(/\d{2}\/\d{2}\/\d{4} – \d{2}\/\d{2}\/\d{4}/)?.[0] ?? null);
+  const klik = async naam => {
+    let voor = null;
+    for (let i = 0; i < 40 && !(voor = await week()); i++) await p.waitForTimeout(250);
+    if (!voor) throw new Error('geen week gevonden op het planbord');
+    await p.getByRole('button', { name: naam }).first().click();
+    for (let i = 0; i < 40; i++) { if (await week() !== voor) { await p.waitForTimeout(800); return; } await p.waitForTimeout(250); }
+    throw new Error('de week op het planbord veranderde niet na de klik');
+  };
+  await klik(/^(Volgende week|Semaine suivante) ▶$/);
   for (let i = 0; i <= 4; i++) {
     if (await p.getByText(/Mestkelder ledigen/).first().waitFor({ timeout: 4000 }).then(() => true, () => false)) return;
-    await p.getByRole('button', { name: /^◀ (Vorige week|Semaine précédente)$/ }).first().click();
+    await klik(/^◀ (Vorige week|Semaine précédente)$/);
   }
   await p.getByText(/Mestkelder ledigen/).first().waitFor();   // gooit met de gewone melding
 }
@@ -613,9 +624,9 @@ const SCHOTEN = [
   // Het paneel van de snelle werkorder (04/11/2026), met een nieuwe klant: dat toont de velden die de planner aan de telefoon invult.
   { naam: 'planning-paneel', route: '/planning', verwacht: tekstTaal('Telefoon of gsm', 'Téléphone ou GSM'),
     na: async p => {
-      // Eerst de volgende week, zoals het beeld van het bord: daar staat het werk van de demo.
-      await p.getByRole('button', { name: /^(Volgende week|Semaine suivante) ▶$/ }).first().click();
-      await p.getByText(/Mestkelder ledigen/).first().waitFor();
+      // De week met het werk van de demo, zoals het beeld van het bord (naarDemoWeek sinds 23/12/2026: een vaste klik op "Volgende week"
+      // vond het werk niet meer zodra de demo een week oud was).
+      await naarDemoWeek(p);
       await p.getByRole('button', { name: /^(Nieuwe werkorder|Nouvel ordre de travail)$/ }).first().click();
       await p.getByPlaceholder(/klantnummer|numéro de client/).first().fill('Bakkerij Peeters');
       await p.getByRole('button', { name: /^(Nieuwe klant:|Nouveau client :)/ }).first().click();
@@ -1427,7 +1438,8 @@ async function openRij(p, tekst) {
   await p.getByRole('row').filter({ hasText: tekst }).first().dblclick();
   // De URL alleen is NIET genoeg: Blazor wisselt de URL vóór het scherm hertekend is. Het merkteken van het recept
   // (verwacht) is de echte wachtgrens.
-  await p.waitForURL(/\/[0-9a-f-]{36}$/, { timeout: 15000 });
+  // Met of zonder "?…" erachter: een lijst met een filter of zoekterm geeft haar terugweg mee (gezien 23/12/2026).
+  await p.waitForURL(/\/[0-9a-f-]{36}(\?|$)/, { timeout: 15000 });
 }
 
 // ── De alt-teksten uit de pagina's: per beeld de zin die de pagina belooft ────────────────────────────────────

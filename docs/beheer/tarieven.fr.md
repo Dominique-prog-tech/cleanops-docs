@@ -42,7 +42,7 @@ a au total. Un tarif que vous avez créé vous-même porte l'étiquette **propre
 
 **Double-cliquez** sur un tarif dans la liste, ou cliquez sur **Nouveau tarif**. La fiche du tarif s'ouvre.
 
-![La fiche d'un tarif avec Code, Langue, Description, Unité, Prix unitaire, Code TVA, Compte de vente, Texte sur la facture et Texte sur le devis](../images/tarief-fiche-fr.png "Un tarif")
+![La fiche d'un tarif avec Code, Langue, Description, Unité, Prix unitaire, Code TVA, Compte de vente, Durée prévue (heures), Texte sur la facture et Texte sur le devis](../images/tarief-fiche-fr.png "Un tarif")
 
 | Champ | Ce que vous encodez |
 |---|---|
@@ -53,6 +53,7 @@ a au total. Un tarif que vous avez créé vous-même porte l'étiquette **propre
 | **Prix unitaire** | jamais négatif. Laissez-le à zéro si le prix est fixé par dossier. |
 | **Code TVA** | un choix parmi vos codes TVA ; peut rester vide. |
 | **Compte de vente** | le compte général pour votre bureau comptable, choisi dans le [plan comptable](rekeningplan.fr.md) ; peut rester vide. |
+| **Durée prévue (heures)** | combien de temps ce service prend normalement, en heures : *1,5* vaut une heure et demie. Elle figure sur l'ordre de travail quand vous choisissez ce tarif. Laissez-la vide si la durée varie chaque fois, comme pour les gros travaux. |
 | **Texte sur la facture** | quand vous choisissez ce tarif sur un ordre de travail, il s'ajoute à sa remarque de facturation, et donc à la facture — c'est ce que lit le client. Sur une ligne d'une [nouvelle facture](../facturen.fr.md), il se place dans le champ Texte sous la ligne. |
 | **Texte sur le devis** | s'ajoute au texte de la ligne de devis quand vous choisissez ce tarif — le client le lit aussi. |
 
@@ -61,7 +62,7 @@ Cliquez sur **Enregistrer**. Après la création d'un nouveau tarif, sa fiche s'
 ## Créer ou choisir un tarif sans quitter votre formulaire {#potlood}
 
 À côté de chaque liste **Tarif** se trouve un crayon ✎ : sur un contrat et ses lignes, sur un ordre de travail et ses lignes,
-sur un nouvel ordre de travail, sur un devis et sur une nouvelle facture. Vous le voyez si vous pouvez gérer les tarifs. Un clic
+sur un nouvel ordre de travail (aussi dans le panneau du planning), sur un devis et sur une nouvelle facture. Vous le voyez si vous pouvez gérer les tarifs. Un clic
 ouvre les tarifs dans une fenêtre au-dessus de votre formulaire. Ce que vous y aviez déjà rempli reste en place.
 
 ![La fenêtre Tarifs au-dessus d'un contrat : les boutons Modifier et Nouveau tarif, et la liste des tarifs dans la langue du client](../images/tarief-potlood-fr.png "Le crayon à côté de Tarif")
@@ -89,7 +90,7 @@ tarif et cliquez sur **Rétablir**.
 
 Sur une ligne de devis, vous choisissez un tarif. CleanOps complète alors la description, l'unité, le prix, le
 code TVA et le texte sur le devis. Sur un ordre de travail, le texte sur la facture s'ajoute à la remarque de
-facturation.
+facturation, et la durée prévue suit aussi.
 
 Ces champs restent ensuite **librement modifiables**. Le prix du tarif est une valeur de départ : si vous
 l'adaptez sur la ligne, rien ne change au tarif lui-même, ni aux autres devis.
