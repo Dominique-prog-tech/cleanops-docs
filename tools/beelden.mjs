@@ -24,6 +24,9 @@ const PAKKET_REPO_HOOFD = '/Users/dominique/projects/adm-cleanops';
 import { NIET_SCHERMTEKST_BASIS, altTermen, ontbrekendeTermen, pngMaat, vormBesluit, schermBesluit }
   from '/Users/dominique/projects/adm-appkit/tools/beeldgenerator/kern.mjs';
 
+// ⚠️ TE HERSTELLEN vóór de volgende beeldenronde (genoteerd 23/12/2026): vanaf CleanOps 0.5.134 (DevExpress 26.2.3) schrijft een lijst geen
+//    role="gridcell" meer op haar cellen. Dit script zoekt daar nog 23 keer op (getByRole('gridcell', …) en [role=gridcell]); die recepten vinden dan
+//    niets en lopen vast op een time-out. De beelden van lijsten en menu-iconen tonen tot dan het uitzicht van vóór 0.5.134.
 const { chromium } = await import(PAKKET.playwright);
 
 const HIER = new URL('.', import.meta.url).pathname;
