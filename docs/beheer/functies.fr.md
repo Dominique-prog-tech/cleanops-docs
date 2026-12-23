@@ -27,7 +27,7 @@ Vous pouvez désactiver ces parties :
 | Fonction | Ce qui en fait partie |
 |---|---|
 | Contrats | Le travail périodique qui crée des ordres de travail |
-| Attestations | Les attestations de traitement, avec les produits, les traitements et les entreprises de traitement |
+| Attestations | Les attestations de traitement, avec les produits et les traitements. Les [entreprises de traitement](verwerkingsbedrijven.fr.md) restent, car elles servent aussi au déchargement dans le planning. |
 | Rapports caméra | Les rapports d'inspection caméra |
 | Devis | Les devis et leurs rappels |
 | Bons de travail | Les bons de travail imprimés pour les équipes |

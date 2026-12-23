@@ -56,6 +56,23 @@ ainsi tout en une fois le matin, ou la veille au soir en passant au jour suivant
 - Quand un ordre de travail est terminé, son matériel disparaît de la liste.
 - Si aucun matériel n'est rempli pour ce jour-là, la carte n'apparaît pas.
 
+## Décharger
+
+Si le bureau planifie un [déchargement](../planning.fr.md#decharger-chez-une-entreprise-de-traitement) chez une entreprise de traitement, il figure
+à partir de la version 1.4.20 comme une carte **Déchargement** entre les ordres de travail, à sa place dans la journée. Toute l'équipe de ce
+jour la voit.
+
+![Le planning avec la carte Déchargement : Demo Waterzuivering nv, la durée prévue, le collaborateur, l'instruction, un lien, l'adresse avec Itinéraire et le bouton Déchargé](../images/app-planning-lossen-fr.png "Un déchargement")
+
+- La carte montre l'entreprise, la durée prévue, l'instruction du bureau et les liens utiles. Un appui sur un lien ouvre la page dans le
+  navigateur. **Itinéraire** ouvre le trajet vers l'entreprise.
+- Une fois le déchargement fait, le collaborateur appuie sur **Déchargé**. La carte devient verte, avec l'heure, et le bureau le voit sur le
+  tableau de planning. Le bouton apparaît à partir du jour même.
+- En cas d'erreur, **Finalement pas déchargé** l'annule.
+- Cela fonctionne aussi sans réseau : l'application l'envoie plus tard, avec l'heure de l'appui.
+
+L'**Itinéraire du jour dans Google Maps** passe par l'entreprise, à la place du déchargement dans la journée.
+
 ## Blocs et congés
 
 À côté des ordres de travail, le planning montre aussi ce que le bureau a placé sur le [tableau de planning](../planning.md)

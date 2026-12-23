@@ -69,7 +69,7 @@ brengt u dan terug naar de lijst, met uw filters. Hebt u de klant aan de lijn, d
 | Instructies werknemer | Wat de ploeg ter plaatse moet weten. |
 | Materiaal, Materiaal-opmerkingen | Vink bij **Materiaal** aan wat de ploeg moet meenemen. Met **Invoegen**, of vanzelf bij **Bewaren**, komt het in **Materiaal-opmerkingen**, waar u het kunt aanvullen. |
 | Interne opmerking | Voor uw eigen mensen; deze tekst komt niet op de leveringsbon. Kiest u een uitvoeringsadres, dan staat hier vanzelf de interne opmerking van de vorige werkorder op dat adres, met eronder uit welke werkorder ze komt; had die er geen, dan de opmerking van het adres zelf. U kunt de tekst aanpassen of wissen. Wat u zelf al typte, blijft staan. |
-| Medewerker, Btw-code, Tarief | Mag u nu al kiezen, of later op de fiche. Is de medewerker afwezig op de datum *Uit te voeren* (verlof, ziekte), dan zegt een melding dat; u kunt hem toch kiezen. |
+| Medewerker, Btw-code, Tarief | Mag u nu al kiezen, of later op de fiche. Heeft het tarief een [voorkeurmedewerker](beheer/tarieven.md#een-tarief-bewerken-of-aanmaken), dan staat die gekozen zolang u zelf niemand koos. Is de medewerker afwezig op de datum *Uit te voeren* (verlof, ziekte), dan zegt een melding dat; u kunt hem toch kiezen. |
 | Voorziene tijd (uur) | Hoelang het werk normaal duurt, in uren: *1,5* is anderhalf uur. Kiest u een tarief, dan komt de tijd van dat tarief hier, ook als die leeg is; u kunt ze aanpassen. |
 | Dringend, Nog te bevestigen, Groot werk, Attest vereist | Zie [de vinkjes](#de-vinkjes) hieronder. |
 
@@ -115,9 +115,9 @@ onderaan (zie [Facturatie](#facturatie)).
 | Medewerker, Collega's, Voertuig | Wie het werk doet, wie er mee gaat (zie [Collega's](#collegas)) en met welk voertuig. Is de medewerker afwezig op de geplande dag, dan staat er een melding onder zijn naam. Kiest u een medewerker met een vast voertuig, dan komt dat voertuig erop als het vak leeg was of nog het voertuig van de vorige medewerker droeg; een voertuig dat u zelf koos, blijft staan. Hetzelfde gebeurt op het planbord en bij de werkorders van een contract. |
 | Uit te voeren | Verzet u deze datum, dan schuift **Gepland** mee — zolang de werkorder niet uitgevoerd is. |
 | Gepland, Uitgevoerd | De dag waarop het werk gepland staat en de dag waarop het gedaan is. Verzet u **Gepland** naar een dag die al voorbij is, dan vraagt CleanOps bij **Bewaren** eerst *Toch bewaren?*. |
-| Tijdsdeel | Eerste werk, Voormiddag, Namiddag, Volledige dag of Anders. Bij **Anders** verschijnt een uurafspraak: *vóór*, *tussen*, *na* of *om* een uur. Enkel bij *tussen* staat er een tweede uur (**Tot**); *om* is een vast uur, bijvoorbeeld *Om 10:00*. Het tijdsdeel bepaalt de [volgorde in de planning](planning.md#de-volgorde-in-een-dag). |
+| Tijdsdeel | Eerste werk, Voormiddag, Namiddag, Volledige dag of Anders. Bij **Anders** verschijnt een uurafspraak: *vóór*, *tussen*, *na* of *om* een uur. Enkel bij *tussen* staat er een tweede uur (**Tot**); *om* is een vast uur, bijvoorbeeld *Om 10:00*. Met **2 uur** en **3 uur** maakt u van het ingevulde uur een tijdsslot: van *9:00* wordt het *tussen 9:00 en 11:00*. Het tijdsdeel bepaalt de [volgorde in de planning](planning.md#de-volgorde-in-een-dag). |
 | Start-uur, Eind-uur | Wanneer het werk werkelijk begon en eindigde. Een eind-uur vóór het start-uur wordt geweigerd. |
-| Voorziene tijd (uur) | Hoelang het werk normaal duurt, zoals bij een nieuwe werkorder. U ziet ze ook op het planbord als u de kaart aanwijst. |
+| Voorziene tijd (uur) | Hoelang het werk normaal duurt, zoals bij een nieuwe werkorder. De weergave [Uren](planning.md#uren) van het planbord rekent ermee; in de andere weergaven ziet u ze als u de kaart aanwijst. |
 
 **Adres**
 

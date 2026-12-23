@@ -26,7 +26,7 @@ U kunt deze onderdelen uitzetten:
 | Functie | Wat erbij hoort |
 |---|---|
 | Contracten | Het periodieke werk dat werkorders maakt |
-| Attesten | De verwerkingsattesten, met de producten, verwerkingen en verwerkingsbedrijven |
+| Attesten | De verwerkingsattesten, met de producten en verwerkingen. De [verwerkingsbedrijven](verwerkingsbedrijven.md) blijven, want ze dienen ook voor het lossen in de planning. |
 | Cameraverslagen | De verslagen van camera-inspecties |
 | Offertes | De offertes en hun herinneringen |
 | Werkbonnen | De afgedrukte werkbonnen voor de ploegen |

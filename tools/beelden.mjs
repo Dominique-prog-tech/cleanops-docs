@@ -37,6 +37,15 @@ const VERBERG = '.nav-version, .adm-klok-vast, .dxbl-scroll-viewer-vert-scroll-b
   + ' { visibility: hidden !important; }'
   + '::-webkit-scrollbar, ::-webkit-scrollbar-track, ::-webkit-scrollbar-thumb { background: transparent !important; }';
 
+// De weergave Uren van het planbord (CO-138): de knop Uren, en daarna Dag of Week. De sleutels zijn die van PlanningLayout.Key.
+async function naarUren(p, stand) {
+  await p.getByRole('button', { name: /^(Uren|Heures)$/ }).first().click();
+  await p.locator('[data-uren-balk]').waitFor({ state: 'visible' });
+  await p.locator(`[data-uren-stand="${stand}"]`).first().click();
+  await p.waitForTimeout(800);
+}
+async function kiesDag(p, nr) { await p.locator('[data-dagtab]').nth(nr).click(); await p.waitForTimeout(800); }
+
 // De week met het werk van de demo (23/11/2026). "Demo vullen" zet het in de week NA het vullen; weken later staat het in het verleden, en
 // een vaste klik op "Volgende week" vond het niet meer (TimeoutError op het planbord, 23/11). Eerst de volgende week, dan terug, week per week
 // tot vier weken: zonder werk geen beeld (het merkteken blijft de grendel), maar een oudere demo is geen reden om te weigeren.
@@ -52,6 +61,8 @@ async function naarDemoWeek(p) {
     for (let i = 0; i < 40; i++) { if (await week() !== voor) { await p.waitForTimeout(800); return; } await p.waitForTimeout(250); }
     throw new Error('de week op het planbord veranderde niet na de klik');
   };
+  // De browser onthoudt de weergave (CO-138): na een beeld in Uren stond hier enkel één dag, en dan is het werk van de week niet te vinden.
+  await p.getByRole('button', { name: /^(Per medewerker|Par collaborateur)$/ }).first().click();
   await klik(/^(Volgende week|Semaine suivante) ▶$/);
   for (let i = 0; i <= 4; i++) {
     if (await p.getByText(/Mestkelder ledigen/).first().waitFor({ timeout: 4000 }).then(() => true, () => false)) return;
@@ -621,6 +632,35 @@ const SCHOTEN = [
         await p.waitForFunction(n => document.querySelectorAll('button[data-verwittigd][data-ok="true"]').length > n, voor, { timeout: 10000 });
       }
     } },
+  // De weergave Uren (CO-138, 23/12/2026): de maandag van de demoweek, met de losbeurt van Tom. De browser onthoudt de weergave voor alle
+  // recepten samen: daarom zet naarDemoWeek het bord eerst op "Per medewerker".
+  { naam: 'planning-uren', route: '/planning', verwacht: tekstTaal('Lossen: Demo Waterzuivering', 'Déchargement : Demo Waterzuivering'), hoogte: 1020,
+    na: async p => { await naarDemoWeek(p); await naarUren(p, 'uren'); await kiesDag(p, 0); } },
+  { naam: 'planning-uren-week', route: '/planning', verwacht: tekstTaal('Lossen: Demo Waterzuivering', 'Déchargement : Demo Waterzuivering'), hoogte: 1020,
+    na: async p => {
+      await naarDemoWeek(p); await naarUren(p, 'uren-week');   // de eerste medewerker (Tom) staat vanzelf gekozen
+    } },
+  { naam: 'planning-beschikbare-uren', route: '/planning', verwacht: tekstTaal('Enkel voor deze dag', 'Pour ce jour uniquement'),
+    na: async p => { await naarDemoWeek(p); await naarUren(p, 'uren'); await kiesDag(p, 0); await p.locator('[data-daguren^="Tom Verbeke"]').first().click(); } },
+  // Een nieuwe losbeurt, ingevuld maar NIET bewaard: de verwerker brengt zijn standaardtijd en instructie mee.
+  { naam: 'planning-losbeurt', route: '/planning', verwacht: tekstTaal('Nieuwe losbeurt', 'Nouveau déchargement'),
+    na: async p => {
+      await naarDemoWeek(p);
+      await p.locator('[data-nieuwe-losbeurt]').first().click();
+      const venster = p.locator('.dxbl-popup:not(.dxbl-popup-hidden)').last();
+      await venster.waitFor({ state: 'visible' }); await p.waitForTimeout(800);
+      const kies = async (nr, naam) => {
+        await venster.locator('input').nth(nr).click(); await p.keyboard.press('Alt+ArrowDown'); await p.waitForTimeout(600);
+        await p.locator('[class*="list-box-item"], [role="option"]').filter({ hasText: naam }).first().click(); await p.waitForTimeout(500);
+      };
+      await kies(0, 'Demo Waterzuivering nv'); await kies(1, 'Tom Verbeke');
+      const dag = await p.evaluate(() => { const d = new Date(); d.setDate(d.getDate() + ((8 - d.getDay()) % 7 || 7)); return [d.getDate(), d.getMonth() + 1].map(x => String(x).padStart(2, '0')).join('') + d.getFullYear(); });
+      await venster.locator('input').nth(2).click(); await p.keyboard.press('ControlOrMeta+a'); await p.keyboard.type(dag); await p.keyboard.press('Tab');
+      await venster.getByRole('button', { name: /^\+ (Link|Lien)$/ }).click(); await p.waitForTimeout(400);
+      const link = venster.locator('[data-losbeurt-links] input');
+      await link.nth(0).fill('Aanmeldformulier'); await link.nth(1).fill('https://www.example.com/aanmelden'); await link.nth(1).press('Tab');
+      await p.evaluate(() => document.activeElement?.blur()); await p.waitForTimeout(400);
+    } },
   // Het paneel van de snelle werkorder (04/11/2026), met een nieuwe klant: dat toont de velden die de planner aan de telefoon invult.
   { naam: 'planning-paneel', route: '/planning', verwacht: tekstTaal('Telefoon of gsm', 'Téléphone ou GSM'),
     na: async p => {
@@ -1022,7 +1062,8 @@ const SCHOTEN = [
   // ⚠️ 1400 sinds de aankoopfacturen (06/10/2026, Aankoop laag 6): het blok Boekhouding kreeg een tweede vinkje met adres en uitleg.
   // ⚠️ 1700 sinds het blok Peppol (mailpakket laag 6, 07/10/2026).
   // ⚠️ 2060 sinds de blokken Btw en Uren en starttarief in de app (09/11/2026): gemeten eindigt Peppol op 2002 px.
-  { naam: 'bedrijfsfiche', route: '/beheer/bedrijfsfiche', hoogte: 2060,
+  // ⚠️ 2260 sinds het blok Planning met uren (CO-138, 23/12/2026): het duwde Btw boven uit beeld.
+  { naam: 'bedrijfsfiche', route: '/beheer/bedrijfsfiche', hoogte: 2260,
     verwacht: tekstTaal('Adres voor de aankoopfacturen', "Adresse pour les factures d'achat"),
     na: async p => {
       await p.getByText(/^(Facturen en creditnota's elke dag naar het boekhoudkantoor sturen|Envoyer chaque jour les factures et notes de crédit au bureau comptable)$/).first().click();
@@ -1060,6 +1101,18 @@ const SCHOTEN = [
       await p.evaluate(() => document.activeElement?.blur());
       await p.waitForTimeout(400);
       await p.evaluate(() => document.querySelector('[data-standaard-btw]')?.scrollIntoView({ block: 'center' }));
+      await p.waitForTimeout(400);
+    } },
+  // Het blok Planning met uren (CO-138): ingevuld en NIET bewaard.
+  { naam: 'bedrijfsfiche-planning-uren', route: '/beheer/bedrijfsfiche', verwacht: tekstTaal('Planning met uren', 'Planning avec heures'),
+    na: async p => {
+      const blok = p.locator('[data-planning-uren]').first();
+      await blok.waitFor({ state: 'visible', timeout: 20000 }); await p.waitForTimeout(800);
+      const veld = blok.locator('input');
+      for (const [nr, waarde] of [[0, '0700'], [1, '1700'], [2, '15']]) {
+        await veld.nth(nr).click(); await p.keyboard.press('ControlOrMeta+a'); await p.keyboard.type(waarde); await p.keyboard.press('Tab'); await p.waitForTimeout(300);
+      }
+      await p.evaluate(() => { document.activeElement?.blur(); document.querySelector('[data-planning-uren]').scrollIntoView({ block: 'center' }); });
       await p.waitForTimeout(400);
     } },
   // Het blok Huisstijl van de documenten (CO-91, vraag van Pim — 17/12/2026). De demo heeft GEEN huisstijl (zonder instelling blijven de
@@ -1176,6 +1229,8 @@ const SCHOTEN = [
   { naam: 'verwerkingsbedrijf-venster', route: '/beheer/verwerkingsbedrijven',
     verwacht: tekstTaal('Verwerkingsbedrijf bewerken', "Modifier l'entreprise de traitement"),
     na: async p => { await p.getByRole('gridcell', { name: 'Demo Waterzuivering nv', exact: true }).first().dblclick(); } },
+  { naam: 'verwerkingsbedrijf-lossen', route: '/beheer/verwerkingsbedrijven', verwacht: tekstTaal('Lossen bij Demo Waterzuivering', 'Déchargement chez Demo Waterzuivering'),
+    na: async p => { await p.locator('[data-lossen="Demo Waterzuivering nv"]').first().click(); } },
   // Dagboeken (05/10/2026): lijst + venster, zoals Eenheden.
   { naam: 'dagboeken-lijst', route: '/beheer/dagboeken', verwacht: tekstTaal('Nieuw dagboek', 'Nouveau journal'),
     na: async p => {
@@ -1308,7 +1363,8 @@ const SCHOTEN = [
   // Functies (demopunt 2, 26/10/2026): een ELEMENT, de schakelaars met de uitleg. Alles staat aan in de demo — zo ziet een
   // bedrijf het scherm de eerste keer.
   { naam: 'functies', route: '/beheer/functies', verwacht: tekstTaal('Altijd aan:', 'Toujours actifs'),
-    element: 'main [data-functies]' },
+    // Hoger dan de standaard: met het blok "In de app" is het element 1017 px hoog, en wat onder het venster valt wordt wit.
+    element: 'main [data-functies]', hoogte: 1200 },
   // ── De open plekken van 27/10/2026 (Dominique: "vul de ontbrekende schermafbeeldingen aan") ────────────────────────────────────
   // Beheer › Betaalwijzen en Tijdsdelen: de lijst en het venster. Het merkteken van de lijst is een FRANSE naam: die kolom staat er in
   // beide talen, en ze verschijnt pas als het raster geladen is (de kop en de knoppen staan er eerder).

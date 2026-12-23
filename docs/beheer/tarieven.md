@@ -26,6 +26,7 @@ het zoekveld: typ een code of een deel van de omschrijving.
 | Eenheid | waarin u rekent: uur, stuk, ton, m³ … |
 | Eenheidsprijs | de prijs per eenheid |
 | Btw-code | de btw-code die standaard meekomt |
+| Volgorde | de plaats in de keuzelijst, als u er een instelde |
 | Verkooprekening | de algemene rekening voor het boekhoudkantoor — standaard verborgen: zet ze aan via **Kolommen kiezen** |
 
 Bovenaan staat een teller, bijvoorbeeld **105 van 114**: hoeveel tarieven u nu ziet, en hoeveel er in
@@ -42,7 +43,7 @@ totaal zijn. Een tarief dat u zelf aanmaakte, draagt het label **eigen**.
 
 **Dubbelklik** op een tarief in de lijst, of klik op **Nieuw tarief**. De fiche van het tarief opent.
 
-![De fiche van een tarief met Code, Taal, Omschrijving, Eenheid, Eenheidsprijs, Btw-code, Verkooprekening, Voorziene tijd (uur), Tekst op de factuur en Tekst op de offerte](../images/tarief-fiche.png "Een tarief")
+![De fiche van een tarief met Code, Taal, Omschrijving, Eenheid, Eenheidsprijs, Btw-code, Verkooprekening, Voorziene tijd (uur), Volgorde in de keuzelijst, Voorkeurmedewerker, Tekst op de factuur en Tekst op de offerte](../images/tarief-fiche.png "Een tarief")
 
 | Veld | Wat u invult |
 |---|---|
@@ -54,6 +55,8 @@ totaal zijn. Een tarief dat u zelf aanmaakte, draagt het label **eigen**.
 | **Btw-code** | een keuze uit uw btw-codes; mag leeg blijven. |
 | **Verkooprekening** | de algemene rekening voor uw boekhoudkantoor, gekozen uit het [rekeningplan](rekeningplan.md); mag leeg blijven. |
 | **Voorziene tijd (uur)** | hoelang deze dienst normaal duurt, in uren: *1,5* is anderhalf uur. Komt bij het kiezen van dit tarief op de werkorder. Laat ze leeg als de duur telkens anders is, zoals bij grote werken. |
+| **Volgorde in de keuzelijst** | een getal van 1 tot 999, of leeg. Tarieven met een getal staan bovenaan in elke keuzelijst, 1 eerst; de andere volgen op omschrijving. Zo staan de diensten die u het meest gebruikt vooraan. |
+| **Voorkeurmedewerker** | wie deze dienst gewoonlijk doet; mag leeg blijven. Kiest u het tarief op een nieuwe werkorder, dan staat die medewerker al gekozen. Koos u zelf al iemand, dan blijft die staan. |
 | **Tekst op de factuur** | komt bij het kiezen van dit tarief op een werkorder in haar factuuropmerking, en zo op de factuur — die leest de klant. Op een lijn van een [nieuwe factuur](../facturen.md) komt ze in het vak Tekst onder de lijn. |
 | **Tekst op de offerte** | komt bij het kiezen van dit tarief in de tekst van de offertelijn — ook die leest de klant. |
 

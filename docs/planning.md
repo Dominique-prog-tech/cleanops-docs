@@ -39,12 +39,15 @@ kolom **Nog in te plannen** en de uitleg bovenaan, zodat de week leesbaar blijft
 3. **Werk** — kies bij **Tarief** de dienst: CleanOps vult de omschrijving, het aantal, de prijs, de btw-code en de voorziene tijd
    in. **Aantal** en **Eenheidsprijs** past u hier aan. Zonder tarief kan ook. De **Omschrijving** is verplicht en telt hoogstens
    150 tekens. Waarover het werk precies gaat, schrijft u bij **Instructies werknemer**. Dat leest de chauffeur.
+   Heeft het tarief een [voorkeurmedewerker](beheer/tarieven.md#een-tarief-bewerken-of-aanmaken), dan staat die bij **Meteen inplannen** al gekozen; u
+   kunt iemand anders kiezen.
    Bij **Mee te nemen materiaal** vinkt u aan wat de ploeg moet meenemen; het komt bij **Materiaal-opmerkingen** op de werkorder.
    **Voorziene tijd (uur)** is hoelang het werk normaal duurt: *1,5* is anderhalf uur. Weet u het niet, laat het dan leeg.
 4. **Wanneer** — vink **Dringend** aan als het werk zo snel mogelijk moet gebeuren: de werkorder krijgt dan een rood label en
    staat bovenaan bij **Nog in te plannen**. Vink **Nog te bevestigen** aan als u een plaats vrijhoudt maar de klant nog moet
    antwoorden (zie [Nog te bevestigen](#nog-te-bevestigen)). Sprak u met de klant een uur af, kies dan bij **Afgesproken uur** *Vóór*, *Tussen*,
    *Na* of *Om* en vul het uur in (bij *Tussen* ook het tweede, als dat er is). *Om* is een vast uur: de ploeg moet er dan precies op dat uur zijn. De werkorder krijgt dan het tijdsdeel *volgens uur*.
+   Sprak u een tijdsslot af, vul dan het eerste uur in en klik op **2 uur** of **3 uur**: van *9:00* maakt **2 uur** *tussen 9:00 en 11:00*.
    Standaard komt de werkorder bij **Nog in te plannen**. Vink **Meteen inplannen** aan om de **Dag**, het
    **Tijdsdeel** en de **Medewerker** te kiezen. De dag staat op vandaag, of op de eerste dag van de week die u op het bord
    bekijkt als die nog moet komen. Laat u de medewerker leeg, dan staat de werkorder die dag op de rij **(niet toegewezen)**.
@@ -104,8 +107,8 @@ staan.
   nummer, de labels **dringend** en **nog te bevestigen** en het afgesproken uur als die er zijn, de klant, het adres, het telefoon- of gsm-nummer en de
   omschrijving. De dringende werkorders staan bovenaan. Met het potlood ✎ naast het nummer opent u de werkorderfiche, net
   als op het bord; een klik op de kaart zelf kiest ze om in te plannen.
-- **De weergave** — met **Per medewerker** en **Per dag** naast het vinkje Weekend kiest u hoe het bord ligt. Uw browser
-  onthoudt de keuze.
+- **De weergave** — met **Per medewerker**, **Per dag** en **Uren** naast het vinkje Weekend kiest u hoe het bord ligt. Uw browser
+  onthoudt de keuze. De drie weergaven tonen dezelfde volgorde; zie [Per dag](#per-dag) en [Uren](#uren).
 - **Scrollen** — enkel het bord scrolt, naar onder en opzij. De weekknoppen en **Nog in te plannen** blijven staan, en in het
   bord blijven de dagen bovenaan en de namen links staan. Zo sleept u een kaart uit **Nog in te plannen** ook naar onder in een
   lange kolom; komt u met de kaart aan de rand van het bord, dan schuift het bord mee. **Nog in te plannen** scrolt zelf als de
@@ -124,6 +127,61 @@ dagroute werken hetzelfde. Elke dag begint met een dikkere lijn.
 
 De kolom **(niet toegewezen)** staat er enkel als er die week werk zonder medewerker is. Passen de kolommen niet op het scherm,
 dan schuift het bord opzij; vinkt u **Weekend** uit, dan zijn er minder kolommen.
+
+### Uren
+
+De weergave **Uren** toont hoe laat elk werk begint en hoelang het duurt. Zo ziet u waar er nog tijd vrij is, wie te laat zou komen
+en wie te veel werk heeft.
+
+![De weergave Uren van het planbord voor één dag: per medewerker een kolom met boven de naam de geplande en de beschikbare tijd, op het uurrooster de werkorders als blokjes met hun beginuur, een losbeurt, en de vrije tijd ertussen](images/planning-uren.png "Uren, één dag")
+
+- **Dag** toont alle medewerkers naast elkaar. De dag kiest u met de knoppen naast **Dag** en **Week**.
+- **Week** toont de hele week van de medewerkers die u in het vak ernaast kiest. Uw browser onthoudt wie u koos.
+
+![De weergave Uren met Week: de dagen van de week naast elkaar voor de gekozen medewerker, elk met de geplande en de beschikbare tijd](images/planning-uren-week.png "Uren, een week")
+
+**Hoe het uur berekend wordt.** CleanOps begint bij het begin van de werkdag en volgt de [volgorde van de dag](#de-volgorde-in-een-dag).
+Een werk begint zodra het vorige klaar is, met de marge ertussen. Is er een uur of een tijdsslot afgesproken, dan begint het werk
+nooit vroeger: de ploeg wacht dan. Het begin en het einde van de werkdag en de marge stelt u in op de
+[bedrijfsfiche](beheer/bedrijfsfiche.md#planning-met-uren).
+
+!!! info "Het uur is een berekening, geen afspraak"
+    Het uur op een blokje wordt nergens bewaard. Verandert de volgorde of de voorziene tijd, dan schuiven de uren mee. Wat u met de
+    klant afsprak, vult u in bij [Afgesproken uur](#een-klant-aan-de-lijn-nieuwe-werkorder) of op de werkorderfiche.
+
+**Op een blokje** staan het beginuur, de omschrijving, de klant met de gemeente, de hoeveelheid met haar eenheid (bijvoorbeeld *6 M3*)
+en de uurafspraak. Hoe langer het werk, hoe hoger het blokje. Op een kort blokje past niet alles: wijs het aan voor de rest.
+
+| Teken | Betekenis |
+|---|---|
+| **+** en een tijd, in het rood | De ploeg komt zoveel te laat voor de afspraak. |
+| **!** | Dringend. |
+| **?** | Nog te bevestigen. |
+| ✗ | Niet uitgevoerd: gepland op een dag die al voorbij is. |
+| 📌 | Vaste datum. |
+| Stippellijn, met *geen tijd ingevuld* | De voorziene tijd is leeg. Het werk telt als 1 uur. |
+
+**Boven elke kolom** staat hoeveel tijd er gepland is, van hoeveel beschikbare tijd, bijvoorbeeld *7 u 15 van 10 u*. In het rood staat
+wat er niet past:
+
+- **te veel** — het werk loopt door na het einde van de dag;
+- **te laat** — de ploeg komt na het afgesproken uur of na het tijdsslot aan. Komt ze binnen het tijdsslot aan, dan is het goed, ook
+  als het werk zelf langer duurt;
+- **tegelijk** — de medewerker moet als collega mee op een werk terwijl er eigen werk staat.
+
+Het zijn meldingen: ze houden u nergens tegen.
+
+**Vrije tijd** staat als *vrij 2 u* op het rooster. Sleep een werkorder naar die plaats, of kies ze met een klik en klik dan op de vrije
+tijd: ze komt daar in de volgorde. Op een ander blokje loslaten zet ze ervóór, zoals in de andere weergaven. In **Dag** sleept u een
+werkorder over een andere dagknop om naar die dag te gaan.
+
+**De beschikbare uren van één dag** past u aan met een klik op de naam boven de kolom: vul **Van** en **Tot** in. Ze gelden enkel voor
+die medewerker en die dag; leeg is de gewone werkdag. De uren die afwijken, staan onder de naam.
+
+![Het venster Beschikbare uren met de naam en de dag, en de velden Van en Tot](images/planning-beschikbare-uren.png "Beschikbare uren")
+
+Is iemand de hele dag met verlof, dan is de kolom grijs en staat er **afwezig**. Bij een halve dag verlof blijft de kolom open: kijk
+zelf of het de voor- of de namiddag is, en pas zo nodig de beschikbare uren aan.
 
 ### Een werkorder op het bord
 
@@ -245,6 +303,8 @@ in de garage, een dag op het depot.
   verschijnt; de medewerker en de dag staan dan al ingevuld.
 - Vul de **omschrijving** in en kies eventueel een **tijdsdeel**. Zonder tijdsdeel geldt het blok de hele dag en staat
   het bovenaan het vak; met een tijdsdeel staat het tussen de werkorders, vóór het werk van dat tijdsdeel.
+- Vul bij **Voorziene tijd** in hoelang het blok duurt, in uren. In de weergave [Uren](#uren) neemt het dan die tijd in. Een blok zonder
+  tijdsdeel en zonder voorziene tijd vult daar de hele dag.
 - Een klik op een blok opent het opnieuw, om het te wijzigen of te **verwijderen**.
 - **Sleep** een blok naar een andere dag of een andere medewerker; het tijdsdeel en de omschrijving blijven. Naar een
   andere week gaat het met de stroken *Vorige week* en *Volgende week*, zoals bij een werkorder. Bij
@@ -255,6 +315,32 @@ Een blok staat ook op de afgedrukte planning.
 **Verlof** uit de verlofmodule verschijnt vanzelf als rood blok bovenaan het vak, met de soort, "halve dag" op de eerste
 dag van een halve dag, en de omschrijving. U wijzigt het niet op het planbord maar op de fiche van de medewerker (zie
 [Medewerkers](medewerkers.md)).
+
+### Lossen bij een verwerker
+
+Moet een ploeg onderweg de wagen gaan lossen, dan zet u dat als een losbeurt in de dag. Ze heeft een plaats tussen de werkorders, en
+de chauffeur ziet ze in de [app](app/planning.md#lossen).
+
+![Het venster Nieuwe losbeurt met Verwerker, Medewerker, Dag, Voorziene tijd (uren), Instructie voor de chauffeur en Links](images/planning-losbeurt.png "Een losbeurt")
+
+1. Klik bovenaan op **+ Lossen**.
+2. Kies de **Verwerker**. Zijn standaardtijd en vaste instructie staan dan al ingevuld; u kunt ze voor deze keer aanpassen.
+3. Kies de **Medewerker** en de **Dag**.
+4. Vul zo nodig de **Instructie voor de chauffeur** aan, en voeg met **+ Link** een webpagina toe die de chauffeur nodig heeft, met een
+   naam en het volledige adres (*https://…*).
+5. Klik op **Bewaren**. De losbeurt staat achteraan in de dag.
+
+In de keuzelijst staan de [verwerkingsbedrijven](beheer/verwerkingsbedrijven.md#lossen) met een standaardtijd. Is ze leeg, stel die tijd
+dan eerst in.
+
+- **Verplaatsen** — sleep de losbeurt naar een andere plaats, dag of medewerker, zoals een werkorder. Dat kan in elke weergave.
+- **Wijzigen of verwijderen** — klik erop.
+- **Gelost** — meldt de chauffeur in de app dat er gelost is, dan staat de losbeurt in het groen met ✓, met erbij wanneer en door wie. De
+  verwerker, de medewerker en de dag liggen dan vast. De voorziene tijd, de instructie en de links kunt u nog aanpassen. Was het een
+  vergissing, dan zet de medewerker het in de app terug.
+
+Een losbeurt staat ook op de afgedrukte planning. De planningslijst toont enkel werkorders. Het venster [Dagroute](#de-dagroute)
+rekent de losbeurten niet mee en zegt dat erbij; de dagroute in de app rijdt er wel langs.
 
 ## De planningslijst
 
@@ -412,6 +498,14 @@ U mag klanten enkel bekijken. Vraag uw beheerder om het recht om klanten te wijz
 **De knop Wisselen staat grijs.**
 De aangevinkte werkorders horen bij één medewerker, of bij meer dan twee. Vink het werk van precies twee medewerkers
 aan.
+
+**In Uren staat een werk op een ander uur dan ik met de klant afsprak.**
+Het uur op het blokje is berekend. Vul de afspraak in op de werkorderfiche, bij het tijdsdeel **Anders**. Staat er dan een rode tijd met
+**+**, dan is de dag te vol om er op tijd te zijn: zet de werkorder vroeger in de dag of bij iemand anders.
+
+**In Uren is elk werk één uur lang, met een stippellijn.**
+De voorziene tijd is niet ingevuld. Vul ze in op de werkorder, of op het [tarief](beheer/tarieven.md#een-tarief-bewerken-of-aanmaken): dan komt ze
+bij elke nieuwe werkorder mee.
 
 **Een medewerker heeft geen kleur.**
 Kies een kleur op zijn [medewerkerfiche](medewerkers.md#het-tabblad-fiche).

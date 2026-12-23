@@ -40,7 +40,7 @@ dan de volgorde aan.
 | **Naam (NL)** *(verplicht)* | maximaal 40 tekens. Wilt u de uren op het planbord zien, zet ze dan in de naam: *Ochtend 8–10* |
 | **Naam (FR)** | mag leeg blijven; dan toont CleanOps de Nederlandse naam |
 | **Volgorde** | de plaats op het planbord, de werkbon en in de keuzelijst |
-| **Van** | vanaf wanneer; ter informatie |
+| **Van** | vanaf wanneer. Vult u **Van** én **Tot** in, dan telt dat in de weergave [Uren](../planning.md#uren) van het planbord als tijdsslot: de ploeg moet er in die tijd aankomen |
 | **Tot** | tot wanneer; moet na **Van** liggen. Bepaalt ook waar een opdracht **volgens uur** komt |
 | **Volgens uur** | aanvinken voor het tijdsdeel van de afspraken op een vast uur |
 

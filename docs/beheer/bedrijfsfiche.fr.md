@@ -8,7 +8,7 @@ Les données de votre propre entreprise : nom, adresse, coordonnées, numéro de
 délai entre deux rappels, le code TVA déjà rempli, les heures que l'app facture, et comment votre entreprise figure
 dans une facture électronique via Peppol.
 
-![La fiche d'entreprise avec les blocs Identité et adresse, Contact, Données fiscales et bancaires, Logo, Style des documents, Rappels, Nouveaux clients, TVA, Heures et tarif de démarrage dans l'app, Comptabilité avec l'Adresse du bureau comptable et l'Adresse pour les factures d'achat, et Peppol](../images/bedrijfsfiche-fr.png "Fiche d'entreprise")
+![La fiche d'entreprise avec les blocs TVA, Heures et tarif de démarrage dans l'app, Planning avec heures, Bon de livraison, Facture, Comptabilité avec l'Adresse du bureau comptable et l'Adresse pour les factures d'achat, Peppol et Attestations de traitement](../images/bedrijfsfiche-fr.png "Fiche d'entreprise")
 
 !!! note "Où CleanOps utilise ces données aujourd'hui"
     Le **délai entre deux rappels** détermine directement quels postes figurent dans la liste *Prochain rappel*
@@ -115,6 +115,19 @@ choisissez parmi les [codes TVA](btw-codes.fr.md) actifs. Si vous laissez le cha
 
 Le matériel qu'un collaborateur ajoute dans l'app reçoit le code TVA du tarif. Si le tarif n'en a pas, il reçoit le code TVA
 par défaut.
+
+## Planning avec heures
+
+Ces champs valent pour l'affichage [Heures](../planning.fr.md#heures) du tableau de planning.
+
+| Champ | Ce que vous indiquez |
+|---|---|
+| **Début de la journée de travail**, **Fin de la journée de travail** | les heures de travail normales de vos équipes. Vide, c'est de 7:00 à 17:00. |
+| **Marge entre deux travaux (minutes)** | le temps fixe ajouté entre deux travaux, pour le trajet et le rangement, jusqu'à 120 minutes. Elle ne compte pas avant le premier ni après le dernier travail. |
+
+![Le bloc Planning avec heures avec Début de la journée de travail, Fin de la journée de travail et Marge entre deux travaux (minutes)](../images/bedrijfsfiche-planning-uren-fr.png "Planning avec heures")
+
+Si quelqu'un travaille à d'autres heures un jour donné, vous l'adaptez sur le tableau de planning, d'un clic sur son nom au-dessus de la colonne.
 
 ## Heures et tarif de démarrage dans l'app
 

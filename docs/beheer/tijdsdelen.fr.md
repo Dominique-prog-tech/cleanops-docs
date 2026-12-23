@@ -42,7 +42,7 @@ pour la placer entre deux autres, adaptez l'ordre.
 | **Nom (NL)** *(obligatoire)* | 40 caractères au maximum. Pour voir les heures sur le planning, mettez-les dans le nom : *Matin 8–10* |
 | **Nom (FR)** | peut rester vide ; CleanOps affiche alors le nom néerlandais |
 | **Ordre** | la place sur le planning, le bon de travail et dans la liste de choix |
-| **De** | à partir de quand ; à titre d'information |
+| **De** | à partir de quand. Si vous remplissez **De** et **Jusqu'à**, cela compte comme créneau dans l'affichage [Heures](../planning.fr.md#heures) du tableau de planning : l'équipe doit arriver dans ce temps |
 | **Jusqu'à** | jusqu'à quand ; doit être après **De**. Détermine aussi où vient une intervention **selon l'heure** |
 | **Selon l'heure** | à cocher pour la partie des rendez-vous à heure fixe |
 

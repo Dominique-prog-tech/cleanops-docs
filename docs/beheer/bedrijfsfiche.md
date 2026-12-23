@@ -8,7 +8,7 @@ De gegevens van uw eigen bedrijf: naam, adres, contactgegevens, btw-nummer en ba
 tussen twee rappels, de btw-code die al ingevuld staat, de uren die de app aanrekent, en hoe uw bedrijf in een
 e-factuur via Peppol staat.
 
-![De bedrijfsfiche met de blokken Identiteit en adres, Contact, Fiscaal en bank, Logo, Huisstijl van de documenten, Rappels, Nieuwe klanten, Btw, Uren en starttarief in de app, Boekhouding met het Adres van het boekhoudkantoor en het Adres voor de aankoopfacturen, en Peppol](../images/bedrijfsfiche.png "Bedrijfsfiche")
+![De bedrijfsfiche met de blokken Btw, Uren en starttarief in de app, Planning met uren, Leveringsbon, Factuur, Boekhouding met het Adres van het boekhoudkantoor en het Adres voor de aankoopfacturen, Peppol en Verwerkingsattesten](../images/bedrijfsfiche.png "Bedrijfsfiche")
 
 !!! note "Waar CleanOps deze gegevens vandaag gebruikt"
     De **wachttijd tussen twee rappels** bepaalt meteen welke posten in de lijst *Volgende rappel* van de
@@ -108,6 +108,19 @@ de actieve [btw-codes](btw-codes.md). Laat u het veld leeg, dan kiest u de btw-c
 
 Materiaal dat een medewerker in de app toevoegt, krijgt de btw-code van het tarief. Heeft het tarief er geen, dan krijgt
 het de standaard btw-code.
+
+## Planning met uren
+
+Deze velden gelden voor de weergave [Uren](../planning.md#uren) van het planbord.
+
+| Veld | Wat u invult |
+|---|---|
+| **Begin van de werkdag**, **Einde van de werkdag** | de gewone werkuren van uw ploegen. Leeg is van 7:00 tot 17:00. |
+| **Marge tussen twee werken (minuten)** | de vaste tijd die tussen twee werken bijkomt, voor de rit en het opruimen, tot 120 minuten. Ze telt niet vóór het eerste en niet na het laatste werk. |
+
+![Het blok Planning met uren met Begin van de werkdag, Einde van de werkdag en Marge tussen twee werken (minuten)](../images/bedrijfsfiche-planning-uren.png "Planning met uren")
+
+Werkt iemand op één dag andere uren, dan past u dat op het planbord aan, met een klik op zijn naam boven de kolom.
 
 ## Uren en starttarief in de app
 

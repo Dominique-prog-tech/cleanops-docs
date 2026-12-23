@@ -55,6 +55,22 @@ keer klaar, of de avond voordien door naar de volgende dag te bladeren.
 - Is een werkorder afgerond, dan verdwijnt haar materiaal uit de lijst.
 - Is er voor die dag geen materiaal ingevuld, dan staat de kaart er niet.
 
+## Lossen
+
+Plant het kantoor een [losbeurt](../planning.md#lossen-bij-een-verwerker) bij een verwerker, dan staat ze vanaf versie 1.4.20 als een kaart
+**Lossen** tussen de werkorders, op haar plaats in de dag. De hele ploeg van die dag ziet ze.
+
+![De planning met de kaart Lossen: Demo Waterzuivering nv, de voorziene tijd, de medewerker, de instructie, een link, het adres met Route en de knop Gelost](../images/app-planning-lossen.png "Een losbeurt")
+
+- Op de kaart staan de verwerker, de voorziene tijd, de instructie van het kantoor en de links die erbij horen. Een tik op een link opent de
+  pagina in de browser. **Route** opent de weg naar de verwerker.
+- Is er gelost, dan tikt de medewerker op **Gelost**. De kaart wordt groen, met het uur, en het kantoor ziet het op het planbord. De knop staat
+  er vanaf de dag zelf.
+- Was het een vergissing, dan zet **Toch niet gelost** het terug.
+- Zonder bereik werkt het ook: de app verstuurt het later, met het uur van de tik.
+
+De **Dagroute in Google Maps** rijdt langs de verwerker, op de plaats van de losbeurt in de dag.
+
 ## Blokken en verlof
 
 Naast de werkorders toont de planning ook wat het kantoor op het [planbord](../planning.md) zette zonder werkorder:

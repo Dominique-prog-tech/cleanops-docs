@@ -74,7 +74,7 @@ vous y créez aussi tout de suite un nouveau client.
 | Instructions au collaborateur | Ce que l'équipe doit savoir sur place. |
 | Matériel, Remarques matériel | Cochez sous **Matériel** ce que l'équipe doit emporter. Avec **Insérer**, ou automatiquement à l'enregistrement, cela figure dans **Remarques matériel**, où vous pouvez le compléter. |
 | Remarque interne | Pour vos propres collaborateurs ; ce texte ne figure pas sur le bon de livraison. Quand vous choisissez une adresse d'exécution, la remarque interne de l'ordre de travail précédent à cette adresse y figure d'office, avec en dessous l'ordre dont elle provient ; s'il n'en avait pas, c'est la remarque de l'adresse elle-même. Vous pouvez adapter ou effacer le texte. Ce que vous avez déjà tapé vous-même reste en place. |
-| Collaborateur, Code TVA, Tarif | Vous pouvez les choisir maintenant, ou plus tard sur la fiche. Si le collaborateur est absent à la date *À exécuter* (congé, maladie), un message le signale ; vous pouvez quand même le choisir. |
+| Collaborateur, Code TVA, Tarif | Vous pouvez les choisir maintenant, ou plus tard sur la fiche. Si le tarif a un [collaborateur préféré](beheer/tarieven.fr.md#modifier-ou-creer-un-tarif), il est choisi tant que vous n'avez choisi personne. Si le collaborateur est absent à la date *À exécuter* (congé, maladie), un message le signale ; vous pouvez quand même le choisir. |
 | Durée prévue (heures) | Combien de temps le travail prend normalement, en heures : *1,5* vaut une heure et demie. Si vous choisissez un tarif, sa durée vient ici, même si elle est vide ; vous pouvez l'adapter. |
 | Urgent, À confirmer, Gros travaux, Attestation requise | Voir [les cases à cocher](#les-cases-a-cocher) plus bas. |
 
@@ -123,9 +123,9 @@ en bas (voir [Facturation](#facturation)).
 | Collaborateur, Collègues, Véhicule | Qui fait le travail, qui l'accompagne (voir [Collègues](#collegues)) et avec quel véhicule. Si le collaborateur est absent le jour planifié, un message figure sous son nom. Si vous choisissez un collaborateur avec un véhicule fixe, ce véhicule y figure si la case était vide ou portait encore le véhicule du collaborateur précédent ; un véhicule que vous avez choisi vous-même reste. Il en va de même sur le planning et pour les ordres de travail d'un contrat. |
 | À exécuter | Si vous déplacez cette date, **Planifié** suit — tant que l'ordre n'est pas exécuté. |
 | Planifié, Exécuté | Le jour où le travail est planifié et le jour où il a été fait. Si vous déplacez **Planifié** vers un jour déjà passé, CleanOps demande d'abord *Enregistrer quand même ?* lors de **Enregistrer**. |
-| Partie de la journée | Premier travail, Matin, Après-midi, Journée entière ou Autre. Avec **Autre**, un accord d'heure apparaît : *avant*, *entre*, *après* ou *à* une heure. Seul *entre* a une seconde heure (**À**) ; *à* est une heure fixe, par exemple *À 10:00*. La partie de la journée détermine l'[ordre dans le planning](planning.fr.md#lordre-dans-une-journee). |
+| Partie de la journée | Premier travail, Matin, Après-midi, Journée entière ou Autre. Avec **Autre**, un accord d'heure apparaît : *avant*, *entre*, *après* ou *à* une heure. Seul *entre* a une seconde heure (**À**) ; *à* est une heure fixe, par exemple *À 10:00*. Avec **2 h** et **3 h**, vous faites de l'heure indiquée un créneau : *9:00* devient *entre 9:00 et 11:00*. La partie de la journée détermine l'[ordre dans le planning](planning.fr.md#lordre-dans-une-journee). |
 | Heure de début, Heure de fin | Quand le travail a réellement commencé et fini. Une heure de fin avant l'heure de début est refusée. |
-| Durée prévue (h) | Combien de temps le travail prend normalement, comme pour un nouvel ordre. Vous la voyez aussi sur le tableau de planning quand vous pointez la carte. |
+| Durée prévue (h) | Combien de temps le travail prend normalement, comme pour un nouvel ordre. L'affichage [Heures](planning.fr.md#heures) du tableau de planning l'utilise ; dans les autres affichages, vous la voyez quand vous pointez la carte. |
 
 **Adresse**
 

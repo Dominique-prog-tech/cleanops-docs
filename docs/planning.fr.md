@@ -43,12 +43,15 @@ au maximum, la colonne **Encore à planifier** et l'explication du haut disparai
    obligatoire et compte 150 caractères au maximum. De quoi il s'agit exactement, vous l'écrivez dans **Instructions au
    collaborateur**. C'est ce que lit le chauffeur. Sous **Matériel à emporter**, vous cochez ce que l'équipe doit emporter ; cela
    figure dans **Remarques matériel** sur l'ordre. **Durée prévue (heures)** indique combien de temps le travail prend normalement :
-   *1,5* vaut une heure et demie. Si vous ne la connaissez pas, laissez le champ vide.
+   *1,5* vaut une heure et demie. Si vous ne la connaissez pas, laissez le champ vide. Si le tarif a un
+   [collaborateur préféré](beheer/tarieven.fr.md#modifier-ou-creer-un-tarif), il est déjà choisi sous **Planifier maintenant** ; vous
+   pouvez choisir quelqu'un d'autre.
 4. **Quand** — cochez **Urgent** si le travail doit se faire au plus vite : l'ordre reçoit alors une étiquette rouge et figure
    en haut de **Encore à planifier**. Cochez **À confirmer** si vous réservez une place mais que le client doit encore répondre
    (voir [À confirmer](#a-confirmer)). Si vous avez convenu d'une heure avec le client, choisissez *Avant*, *Entre*, *Après*
    ou *À* dans **Heure convenue** et indiquez l'heure (pour *Entre*, aussi la seconde s'il y en a une). *À* est une heure fixe : l'équipe doit être là exactement à cette heure. L'ordre reçoit alors la partie
-   de journée *selon l'heure*. Par défaut, l'ordre va dans **Encore à planifier**. Cochez **Planifier maintenant** pour choisir le **Jour**, la
+   de journée *selon l'heure*. Si vous avez convenu d'un créneau, indiquez la première heure et cliquez sur **2 h** ou **3 h** : à partir
+   de *9:00*, **2 h** donne *entre 9:00 et 11:00*. Par défaut, l'ordre va dans **Encore à planifier**. Cochez **Planifier maintenant** pour choisir le **Jour**, la
    **Partie de la journée** et le **Collaborateur**. Le jour est celui d'aujourd'hui, ou le premier jour de la semaine affichée
    sur le tableau si elle est encore à venir. Si vous laissez le collaborateur vide, l'ordre figure ce jour-là sur la ligne
    **(non attribué)**. Si le client connaît déjà le rendez-vous, cochez aussi **Client averti (OK)** : la carte est alors tout de
@@ -108,8 +111,9 @@ rempli sur le travail reste en place.
   montre le numéro, les étiquettes **urgent** et **à confirmer** et l'heure convenue s'il y en a, le client, l'adresse, le numéro de téléphone ou de
   GSM et la description. Les ordres urgents figurent en haut. Le crayon ✎ à côté du numéro ouvre la fiche de l'ordre de
   travail, comme sur le tableau ; un clic sur la carte elle-même la choisit pour la planifier.
-- **L'affichage** — avec **Par collaborateur** et **Par jour**, à côté de la case Week-end, vous choisissez la disposition
-  du tableau. Votre navigateur retient ce choix.
+- **L'affichage** — avec **Par collaborateur**, **Par jour** et **Heures**, à côté de la case Week-end, vous choisissez la
+  disposition du tableau. Votre navigateur retient ce choix. Les trois affichages montrent le même ordre ; voir
+  [Par jour](#par-jour) et [Heures](#heures).
 - **Le défilement** — seul le tableau défile, vers le bas et sur le côté. Les boutons de semaine et **Encore à planifier**
   restent en place, et dans le tableau, les jours restent en haut et les noms à gauche. Vous glissez ainsi une carte depuis
   **Encore à planifier** jusqu'en bas d'une longue colonne ; arrivé au bord du tableau avec la carte, le tableau suit. **Encore à
@@ -129,6 +133,61 @@ les congés, les blocs et l'itinéraire du jour fonctionnent de la même façon.
 
 La colonne **(non attribué)** n'apparaît que s'il y a cette semaine du travail sans collaborateur. Si les colonnes ne tiennent
 pas à l'écran, le tableau défile sur le côté ; en décochant **Week-end**, il y a moins de colonnes.
+
+### Heures
+
+L'affichage **Heures** montre à quelle heure chaque travail commence et combien de temps il dure. Vous voyez ainsi où il reste du
+temps libre, qui arriverait trop tard et qui a trop de travail.
+
+![L'affichage Heures du tableau de planning pour un jour : une colonne par collaborateur avec au-dessus le temps planifié et le temps disponible, sur la grille horaire les ordres de travail en blocs avec leur heure de début, un déchargement, et le temps libre entre eux](images/planning-uren-fr.png "Heures, un jour")
+
+- **Jour** montre tous les collaborateurs côte à côte. Vous choisissez le jour avec les boutons à côté de **Jour** et **Semaine**.
+- **Semaine** montre toute la semaine des collaborateurs que vous choisissez dans le champ à côté. Votre navigateur retient ce choix.
+
+![L'affichage Heures avec Semaine : les jours de la semaine côte à côte pour le collaborateur choisi, chacun avec le temps planifié et le temps disponible](images/planning-uren-week-fr.png "Heures, une semaine")
+
+**Comment l'heure est calculée.** CleanOps part du début de la journée de travail et suit l'[ordre de la
+journée](#lordre-dans-une-journee). Un travail commence dès que le précédent est terminé, avec la marge entre les deux. Si une heure ou un
+créneau est convenu, le travail ne commence jamais plus tôt : l'équipe attend. Le début et la fin de la journée de travail et la marge
+se règlent sur la [fiche d'entreprise](beheer/bedrijfsfiche.fr.md#planning-avec-heures).
+
+!!! info "L'heure est un calcul, pas un rendez-vous"
+    L'heure sur un bloc n'est enregistrée nulle part. Si l'ordre ou la durée prévue change, les heures suivent. Ce que vous avez convenu
+    avec le client, vous l'indiquez sous [Heure convenue](#un-client-au-telephone-nouvel-ordre-de-travail) ou sur la fiche de l'ordre.
+
+**Sur un bloc** figurent l'heure de début, la description, le client avec la commune, la quantité avec son unité (par exemple *6 M3*) et
+l'heure convenue. Plus le travail est long, plus le bloc est haut. Un bloc court ne peut pas tout montrer : pointez-le pour voir le reste.
+
+| Signe | Signification |
+|---|---|
+| **+** et une durée, en rouge | L'équipe arrive avec ce retard sur le rendez-vous. |
+| **!** | Urgent. |
+| **?** | À confirmer. |
+| ✗ | Non exécuté : planifié sur un jour déjà passé. |
+| 📌 | Date fixe. |
+| Bord en pointillés, avec *durée non remplie* | La durée prévue est vide. Le travail compte pour 1 heure. |
+
+**Au-dessus de chaque colonne** figure le temps planifié par rapport au temps disponible, par exemple *7 h 15 sur 10 h*. En rouge figure ce
+qui ne convient pas :
+
+- **de trop** — le travail continue après la fin de la journée ;
+- **en retard** — l'équipe arrive après l'heure convenue ou après le créneau. Si elle arrive dans le créneau, c'est bon, même si le travail
+  lui-même dure plus longtemps ;
+- **en même temps** — le collaborateur doit accompagner un travail comme collègue alors qu'il a son propre travail.
+
+Ce sont des avertissements : ils ne bloquent rien.
+
+**Le temps libre** figure comme *libre 2 h* sur la grille. Glissez un ordre à cet endroit, ou choisissez-le d'un clic puis cliquez sur le
+temps libre : il prend cette place dans l'ordre. Lâché sur un autre bloc, il se place avant, comme dans les autres affichages. Dans
+**Jour**, vous glissez un ordre sur un autre bouton de jour pour passer à ce jour.
+
+**Les heures disponibles d'un jour** se modifient d'un clic sur le nom au-dessus de la colonne : remplissez **De** et **À**. Elles ne valent
+que pour ce collaborateur et ce jour ; vide, c'est la journée normale. Les heures différentes figurent sous le nom.
+
+![La fenêtre Heures disponibles avec le nom et le jour, et les champs De et À](images/planning-beschikbare-uren-fr.png "Heures disponibles")
+
+Si quelqu'un est en congé toute la journée, la colonne est grise et indique **absent**. Pour une demi-journée de congé, la colonne reste
+ouverte : vérifiez vous-même s'il s'agit du matin ou de l'après-midi, et adaptez au besoin les heures disponibles.
 
 ### Un ordre de travail sur le tableau
 
@@ -252,6 +311,8 @@ le véhicule au garage, une journée au dépôt.
 - Saisissez la **description** et choisissez éventuellement une **partie de journée**. Sans partie de journée, le bloc
   vaut pour toute la journée et figure en haut de la case ; avec une partie de journée, il se place entre les ordres,
   avant le travail de cette partie de journée.
+- Sous **Durée prévue**, indiquez combien de temps dure le bloc, en heures. Dans l'affichage [Heures](#heures), il prend alors ce temps. Un
+  bloc sans partie de journée et sans durée prévue y remplit toute la journée.
 - Un clic sur un bloc le rouvre, pour le modifier ou le **supprimer**.
 - **Glissez** un bloc vers un autre jour ou un autre collaborateur ; la partie de journée et la description restent.
   Vers une autre semaine, passez par les bandes *Semaine précédente* et *Semaine suivante*, comme pour un ordre. Un
@@ -262,6 +323,34 @@ Un bloc figure aussi sur le planning imprimé.
 Les **congés** du module congés apparaissent d’eux-mêmes comme un bloc rouge en haut de la case, avec le type,
 « demi-journée » le premier jour d’une demi-journée, et la description. Vous ne les modifiez pas sur le tableau de
 planning mais sur la fiche du collaborateur (voir [Collaborateurs](medewerkers.md)).
+
+### Décharger chez une entreprise de traitement
+
+Si une équipe doit aller décharger le véhicule en cours de route, vous placez ce déchargement dans la journée. Il a sa place entre les
+ordres de travail, et le chauffeur le voit dans l'[application](app/planning.fr.md#decharger).
+
+![La fenêtre Nouveau déchargement avec Entreprise de traitement, Collaborateur, Jour, Durée prévue (heures), Instruction pour le chauffeur et Liens](images/planning-losbeurt-fr.png "Un déchargement")
+
+1. Cliquez en haut sur **+ Déchargement**.
+2. Choisissez l'**Entreprise de traitement**. Sa durée standard et son instruction fixe sont alors déjà remplies ; vous pouvez les adapter
+   pour cette fois.
+3. Choisissez le **Collaborateur** et le **Jour**.
+4. Complétez au besoin l'**Instruction pour le chauffeur**, et ajoutez avec **+ Lien** une page web dont le chauffeur a besoin, avec un nom
+   et l'adresse complète (*https://…*).
+5. Cliquez sur **Enregistrer**. Le déchargement se trouve à la fin de la journée.
+
+La liste contient les [entreprises de traitement](beheer/verwerkingsbedrijven.fr.md#dechargement) qui ont une durée standard. Si elle est
+vide, réglez d'abord cette durée.
+
+- **Déplacer** — glissez le déchargement vers une autre place, un autre jour ou un autre collaborateur, comme un ordre de travail. C'est
+  possible dans chaque affichage.
+- **Modifier ou supprimer** — cliquez dessus.
+- **Déchargé** — quand le chauffeur indique dans l'application que c'est fait, le déchargement figure en vert avec ✓, avec le moment et le
+  nom. L'entreprise, le collaborateur et le jour sont alors figés. Vous pouvez encore adapter la durée prévue, l'instruction et les liens.
+  En cas d'erreur, le collaborateur l'annule dans l'application.
+
+Un déchargement figure aussi sur le planning imprimé. La liste du planning ne montre que les ordres de travail. La fenêtre
+[Itinéraire du jour](#litineraire-du-jour) ne compte pas les déchargements et l'indique ; l'itinéraire dans l'application y passe bien.
 
 ## La liste du planning
 
@@ -423,6 +512,15 @@ Vous pouvez seulement consulter les clients. Demandez à votre gestionnaire le d
 **Le bouton Échanger est grisé.**
 Les ordres cochés appartiennent à un seul collaborateur, ou à plus de deux. Cochez le travail d'exactement deux
 collaborateurs.
+
+**Dans Heures, un travail figure à une autre heure que celle convenue avec le client.**
+L'heure sur le bloc est calculée. Indiquez le rendez-vous sur la fiche de l'ordre, avec la partie de journée **Autre**. Si une durée en
+rouge avec **+** apparaît alors, la journée est trop pleine pour arriver à temps : placez l'ordre plus tôt dans la journée ou chez
+quelqu'un d'autre.
+
+**Dans Heures, chaque travail dure une heure, avec un bord en pointillés.**
+La durée prévue n'est pas remplie. Remplissez-la sur l'ordre de travail, ou sur le [tarif](beheer/tarieven.fr.md#modifier-ou-creer-un-tarif) :
+elle suit alors sur chaque nouvel ordre.
 
 **Un collaborateur n'a pas de couleur.**
 Choisissez une couleur sur sa [fiche collaborateur](medewerkers.fr.md#longlet-fiche).

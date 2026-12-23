@@ -26,6 +26,7 @@ dans le champ de recherche : tapez un code ou une partie de la description.
 | Unité | ce en quoi vous comptez : heure, pièce, tonne, m³ … |
 | Prix unitaire | le prix par unité |
 | Code TVA | le code TVA repris par défaut |
+| Ordre | la place dans la liste de choix, si vous en avez réglé une |
 | Compte de vente | le compte général pour le bureau comptable — masqué par défaut : affichez-le via **Choisir les colonnes** |
 
 En haut se trouve un compteur, par exemple **105 sur 114** : combien de tarifs vous voyez, et combien il y en
@@ -42,7 +43,7 @@ a au total. Un tarif que vous avez créé vous-même porte l'étiquette **propre
 
 **Double-cliquez** sur un tarif dans la liste, ou cliquez sur **Nouveau tarif**. La fiche du tarif s'ouvre.
 
-![La fiche d'un tarif avec Code, Langue, Description, Unité, Prix unitaire, Code TVA, Compte de vente, Durée prévue (heures), Texte sur la facture et Texte sur le devis](../images/tarief-fiche-fr.png "Un tarif")
+![La fiche d'un tarif avec Code, Langue, Description, Unité, Prix unitaire, Code TVA, Compte de vente, Durée prévue (heures), Ordre dans la liste, Collaborateur préféré, Texte sur la facture et Texte sur le devis](../images/tarief-fiche-fr.png "Un tarif")
 
 | Champ | Ce que vous encodez |
 |---|---|
@@ -54,6 +55,8 @@ a au total. Un tarif que vous avez créé vous-même porte l'étiquette **propre
 | **Code TVA** | un choix parmi vos codes TVA ; peut rester vide. |
 | **Compte de vente** | le compte général pour votre bureau comptable, choisi dans le [plan comptable](rekeningplan.fr.md) ; peut rester vide. |
 | **Durée prévue (heures)** | combien de temps ce service prend normalement, en heures : *1,5* vaut une heure et demie. Elle figure sur l'ordre de travail quand vous choisissez ce tarif. Laissez-la vide si la durée varie chaque fois, comme pour les gros travaux. |
+| **Ordre dans la liste** | un nombre de 1 à 999, ou vide. Les tarifs avec un nombre figurent en haut de chaque liste de choix, 1 en premier ; les autres suivent par description. Les services que vous utilisez le plus se trouvent ainsi en tête. |
+| **Collaborateur préféré** | qui fait d'habitude ce service ; peut rester vide. Si vous choisissez le tarif sur un nouvel ordre de travail, ce collaborateur est déjà choisi. Si vous avez déjà choisi quelqu'un, ce choix reste. |
 | **Texte sur la facture** | quand vous choisissez ce tarif sur un ordre de travail, il s'ajoute à sa remarque de facturation, et donc à la facture — c'est ce que lit le client. Sur une ligne d'une [nouvelle facture](../facturen.fr.md), il se place dans le champ Texte sous la ligne. |
 | **Texte sur le devis** | s'ajoute au texte de la ligne de devis quand vous choisissez ce tarif — le client le lit aussi. |
 
