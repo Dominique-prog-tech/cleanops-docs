@@ -644,6 +644,19 @@ const SCHOTEN = [
     } },
   { naam: 'planning-beschikbare-uren', route: '/planning', verwacht: tekstTaal('Enkel voor deze dag', 'Pour ce jour uniquement'),
     na: async p => { await naarDemoWeek(p); await naarUren(p, 'uren'); await kiesDag(p, 0); await p.locator('[data-daguren^="Tom Verbeke"]').first().click(); } },
+  // Het voertuig van de dag (CO-141, 24/12/2026), ingevuld maar NIET bewaard. Het gekozen voertuig is het vaste van iemand anders, en daarom
+  // staat de melding erbij die de pagina uitlegt: zonder melding geen beeld.
+  { naam: 'planning-voertuig-dag', route: '/planning', verwacht: tekstTaal('heeft dit voertuig ook', 'a aussi ce véhicule'),
+    na: async p => {
+      await naarDemoWeek(p);
+      await p.locator('[data-voertuigkeuze^="Tom Verbeke|"]').first().click();
+      const venster = p.locator('.dxbl-popup:not(.dxbl-popup-hidden)').last();
+      await venster.waitFor({ state: 'visible' }); await p.waitForTimeout(800);
+      await venster.locator('input').nth(2).click(); await p.keyboard.press('Alt+ArrowDown'); await p.waitForTimeout(600);
+      await p.locator('[class*="list-box-item"], [role="option"]').filter({ hasText: '1-DEM-001' }).first().click();
+      await venster.locator('[data-dubbel-voertuig]').first().waitFor({ state: 'visible', timeout: 10000 });
+      await p.evaluate(() => document.activeElement?.blur()); await p.waitForTimeout(400);
+    } },
   // Een nieuwe losbeurt, ingevuld maar NIET bewaard: de verwerker brengt zijn standaardtijd en instructie mee.
   { naam: 'planning-losbeurt', route: '/planning', verwacht: tekstTaal('Nieuwe losbeurt', 'Nouveau déchargement'),
     na: async p => {

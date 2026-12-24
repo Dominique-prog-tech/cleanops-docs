@@ -38,8 +38,9 @@ En haut de la journée figurent, s'il y a lieu :
 
 - **Avec** et les noms de ceux qui font partie de l'équipe ce jour-là, comme le bureau l'a composée dans
   [Équipes](../ploegen.fr.md) ;
-- la plaque du véhicule : celui du chauffeur de l'équipe, ou sans équipe le véhicule fixe du collaborateur lui-même (sur
-  sa [fiche](../medewerkers.fr.md)) ;
+- la plaque du véhicule : celui du chauffeur de l'équipe, ou sans équipe celui du collaborateur lui-même. C'est le
+  véhicule fixe de la [fiche](../medewerkers.fr.md), ou le [véhicule du jour](../planning.fr.md#le-vehicule-du-jour) si le bureau en a
+  choisi un ;
 - **Chauffeur :** et un nom, si quelqu'un d'autre conduit ;
 - le bouton **Itinéraire du jour dans Google Maps**, dès deux adresses ce jour-là : l'itinéraire part de l'entreprise,
   suit l'ordre du planning et revient. Si la journée compte plus d'arrêts que Google n'en accepte dans un seul itinéraire,

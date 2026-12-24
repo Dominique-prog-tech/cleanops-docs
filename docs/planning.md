@@ -103,8 +103,9 @@ staan.
   pensioen is, krijgt enkel een rij als er die week werk voor hem gepland staat.
 - **De kleur** — de naam van de medewerker staat in zijn kleur in de planning. Die kiest u op de
   [medewerkerfiche](medewerkers.md#het-tabblad-fiche).
-- **Het voertuig** — heeft de medewerker een vast voertuig, dan staat het kenteken onder zijn naam. Ook dat kiest u op
-  de medewerkerfiche.
+- **Het voertuig** — heeft de medewerker een vast voertuig, dan staat het kenteken onder de naam. Ook dat kiest u op
+  de medewerkerfiche. Een ander voertuig voor een dag of een periode kiest u op het bord zelf: zie
+  [Het voertuig van de dag](#het-voertuig-van-de-dag).
 - **Nog in te plannen** — links staat het werk dat nog geen geplande datum heeft, met het aantal erbij. Elke kaart toont het
   nummer, de labels **dringend** en **nog te bevestigen** en het afgesproken uur als die er zijn, de klant, het adres, het telefoon- of gsm-nummer, de
   omschrijving en de geschatte hoeveelheid (bijvoorbeeld *12 m³*) als die ingevuld is. De dringende werkorders staan bovenaan. Met het potlood ✎ naast het nummer opent u de werkorderfiche, net
@@ -317,6 +318,29 @@ Een blok staat ook op de afgedrukte planning.
 **Verlof** uit de verlofmodule verschijnt vanzelf als rood blok bovenaan het vak, met de soort, "halve dag" op de eerste
 dag van een halve dag, en de omschrijving. U wijzigt het niet op het planbord maar op de fiche van de medewerker (zie
 [Medewerkers](medewerkers.md)).
+
+### Het voertuig van de dag
+
+Rijdt een medewerker een dag of langer met een ander voertuig, bijvoorbeeld bij een panne of een verlof, dan kiest u dat één
+keer op het planbord. Al het werk van die dagen volgt mee.
+
+1. Klik op het **kenteken** onder de naam. Heeft de medewerker geen vast voertuig, dan staat er **+ voertuig**.
+2. Kies **Van** en **Tot en met**. Voor één dag zijn beide datums gelijk; een periode duurt hoogstens 366 dagen.
+3. Kies het **Voertuig** en klik op **Bewaren**.
+
+![Het venster Voertuig van de dag met de naam van de medewerker, de velden Van, Tot en met en Voertuig, en de melding dat iemand anders dit voertuig ook heeft](images/planning-voertuig-dag.png "Voertuig van de dag")
+
+Een dag met een ander voertuig toont in **Per medewerker** een eigen kenteken in het vak. In **Per dag** en **Uren** staat het onder de
+naam, in het vet.
+
+- **Wat volgt mee** — de werkorders van die dagen die nog niet uitgevoerd zijn, ook werk dat u er later bij plant of naar die dag
+  verplaatst.
+- **Wat blijft staan** — uitgevoerd werk, en een voertuig dat u met de hand op een werkorder koos.
+- **In de mobiele app** ziet de medewerker het gekozen kenteken bovenaan die dag.
+- **Terug naar het vaste voertuig** — klik opnieuw op het kenteken, kies de dagen en maak het vak **Voertuig** leeg.
+
+Heeft iemand anders dat voertuig op een van die dagen ook, dan zegt een melding wie en wanneer. U kunt gewoon bewaren: twee medewerkers
+mogen samen met één voertuig rijden. Wie die dag verlof heeft, telt niet mee.
 
 ### Lossen bij een verwerker
 

@@ -272,8 +272,8 @@ blijven op de [planning](planning.md) staan. Verzet of verwijder ze daar als het
 ## Veelgestelde vragen
 
 **Ik kan een klant niet bewaren: "Ongeldig e-mailadres" (of telefoonnummer).**
-Het veld bevat een waarde die niet klopt, bijvoorbeeld een spatie midden in een e-mailadres. Verbeter het veld
-en sla opnieuw op.
+Het veld bevat een waarde die niet klopt, bijvoorbeeld een spatie midden in een e-mailadres, of een punt of het teken **>** achteraan.
+Ook een adres dat al langer op de fiche staat, moet kloppen voor u de fiche kunt bewaren. Verbeter het veld en sla opnieuw op.
 
 **Ik vind een klant niet terug.**
 Zoek op een deel van de naam, de straat, de postcode of het telefoonnummer. Staat de klant er echt niet meer,

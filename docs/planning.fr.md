@@ -108,7 +108,8 @@ rempli sur le travail reste en place.
 - **La couleur** — le nom du collaborateur apparaît dans sa couleur de planning. Vous la choisissez sur la
   [fiche collaborateur](medewerkers.fr.md#longlet-fiche).
 - **Le véhicule** — si le collaborateur a un véhicule fixe, sa plaque figure sous son nom. Vous le choisissez aussi
-  sur la fiche collaborateur.
+  sur la fiche collaborateur. Un autre véhicule pour un jour ou une période se choisit sur le tableau même : voir
+  [Le véhicule du jour](#le-vehicule-du-jour).
 - **Encore à planifier** — à gauche se trouve le travail qui n'a pas encore de date planifiée, avec leur nombre. Chaque carte
   montre le numéro, les étiquettes **urgent** et **à confirmer** et l'heure convenue s'il y en a, le client, l'adresse, le numéro de téléphone ou de
   GSM, la description et le volume estimé (par exemple *12 m³*) s'il est rempli. Les ordres urgents figurent en haut. Le crayon ✎ à côté du numéro ouvre la fiche de l'ordre de
@@ -325,6 +326,29 @@ Un bloc figure aussi sur le planning imprimé.
 Les **congés** du module congés apparaissent d’eux-mêmes comme un bloc rouge en haut de la case, avec le type,
 « demi-journée » le premier jour d’une demi-journée, et la description. Vous ne les modifiez pas sur le tableau de
 planning mais sur la fiche du collaborateur (voir [Collaborateurs](medewerkers.md)).
+
+### Le véhicule du jour
+
+Si un collaborateur roule un jour ou plus longtemps avec un autre véhicule, par exemple lors d'une panne ou d'un congé, vous le
+choisissez une seule fois sur le tableau de planning. Tout le travail de ces jours suit.
+
+1. Cliquez sur la **plaque** sous le nom. Si le collaborateur n'a pas de véhicule fixe, vous y voyez **+ véhicule**.
+2. Choisissez **Du** et **Au**. Pour un seul jour, les deux dates sont égales ; une période dure 366 jours au maximum.
+3. Choisissez le **Véhicule** et cliquez sur **Enregistrer**.
+
+![La fenêtre Véhicule du jour avec le nom du collaborateur, les champs Du, Au et Véhicule, et le message que quelqu'un d'autre a aussi ce véhicule](images/planning-voertuig-dag-fr.png "Véhicule du jour")
+
+Un jour avec un autre véhicule montre sa propre plaque dans la case, dans **Par collaborateur**. Dans **Par jour** et **Heures**, elle figure
+sous le nom, en gras.
+
+- **Ce qui suit** — les ordres de travail de ces jours qui ne sont pas encore exécutés, y compris le travail que vous ajoutez plus tard
+  ou déplacez vers ce jour.
+- **Ce qui reste** — le travail exécuté, et un véhicule que vous avez choisi à la main sur un ordre de travail.
+- **Dans l'application mobile**, le collaborateur voit la plaque choisie en haut de ce jour.
+- **Revenir au véhicule fixe** — cliquez à nouveau sur la plaque, choisissez les jours et videz le champ **Véhicule**.
+
+Si quelqu'un d'autre a aussi ce véhicule un de ces jours, un message indique qui et quand. Vous pouvez enregistrer normalement : deux
+collaborateurs peuvent rouler ensemble avec un seul véhicule. Une personne en congé ce jour-là ne compte pas.
 
 ### Décharger chez une entreprise de traitement
 

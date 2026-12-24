@@ -283,8 +283,8 @@ doit plus être fait.
 ## Questions fréquentes
 
 **Je ne peux pas enregistrer un client : « Adresse e-mail invalide » (ou numéro de téléphone).**
-Le champ contient une valeur incorrecte, par exemple une espace au milieu d'une adresse e-mail. Corrigez le champ
-et enregistrez à nouveau.
+Le champ contient une valeur incorrecte, par exemple une espace au milieu d'une adresse e-mail, ou un point ou le signe **>** à la fin.
+Même une adresse qui figure déjà depuis longtemps sur la fiche doit être correcte pour pouvoir enregistrer. Corrigez le champ et enregistrez à nouveau.
 
 **Je ne retrouve pas un client.**
 Cherchez sur une partie du nom, la rue, le code postal ou le numéro de téléphone. Si le client n'y est vraiment

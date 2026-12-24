@@ -37,8 +37,9 @@ Staat het er, dan zegt een label hoe de werkorder ervoor staat:
 Bovenaan de dag staat, als het er is:
 
 - **Met** en de namen van wie die dag mee in de ploeg zit, zoals het kantoor het op [Ploegen](../ploegen.md) samenstelde;
-- het kenteken van de wagen: die van de chauffeur van de ploeg, of zonder ploeg het vaste voertuig van de medewerker zelf
-  (op zijn [fiche](../medewerkers.md));
+- het kenteken van de wagen: die van de chauffeur van de ploeg, of zonder ploeg die van de medewerker zelf. Dat is
+  het vaste voertuig van de [fiche](../medewerkers.md), of het [voertuig van de dag](../planning.md#het-voertuig-van-de-dag) als het
+  kantoor er een koos;
 - **Chauffeur:** en een naam, als iemand anders rijdt;
 - de knop **Dagroute in Google Maps**, vanaf twee adressen op die dag: de route vertrekt aan het bedrijf, volgt de
   volgorde van de planning en komt terug. Telt de dag meer stops dan Google in één route toelaat, dan staan er knoppen
