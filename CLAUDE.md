@@ -165,7 +165,9 @@ vooraf): een module is pas "klaar" als **alle vier** kloppen:
 - **Kopblok met `description:`** bovenaan elke pagina, in NL én FR: één zin van hoogstens 160 tekens die zegt wat de
   pagina behandelt, met het woord waarop iemand zou zoeken. Dat is wat een zoekmachine onder de titel toont (de site
   is sinds 10/10/2026 indexeerbaar). Elke pagina een EIGEN zin; `adm-cleanops` bewaakt het (`HandleidingSiteTests`).
-- **Een nieuwe pagina hoort ook op de startpagina** (`index.md` en `index.fr.md`), in het blok van haar menugroep.
+- **De openingspagina vult zichzelf** (24/12/2026): *Alle onderwerpen* komt bij elke bouw uit de `nav:`. Een nieuwe pagina hoeft er dus
+  niet bij; een nieuw **tabblad** vraagt een `icoon` en een `zin` in de kop van `index.md` en `index.fr.md`, onder `onderwerpen:`, anders
+  weigert de bouw. Uitleg: `adm-appkit/docs/docs-site-vormgeving.md`, *Het onthaal*.
 - Eén `# H1` per pagina (de paginatitel).
 - `## H2` voor hoofdsecties, `### H3` voor subsecties.
 - Admonitions (`!!! tip`, `!!! warning`, `!!! info`, `!!! danger`) volgens

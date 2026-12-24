@@ -50,6 +50,10 @@ jobs:
       # live tot 07/11/2026). Deze meet de GEBOUWDE site en mag de uitrol TEGENHOUDEN.
       - name: Zoeken per taal controleren
         run: python3 _appkit/tools/docs-site/check-zoeken.py site
+      # Staat elke pagina van het menu op de openingspagina? De hook (mkdocs.yml → onthaal_onderwerpen.py) weigert een tabblad zonder
+      # zin, maar niet wanneer hij er zelf niet is: dan bouwt de site groen met een leeg blok. Deze controle meet de gebouwde site.
+      - name: Onthaal controleren
+        run: python3 _appkit/tools/docs-site/check-onthaal.py site
       # Staat elke film onder de H1 van zijn pagina, met een volledig VideoObject? Meet de GEBOUWDE site.
       # --min-paginas: 5 films × 2 talen = 10 handleidingrijen (27/10/2026). Verhoog bij elke nieuwe film — de bodem vangt een
       # uitslagtabel die stil gekrompen is; daarom komt hij niet uit diezelfde tabel.

@@ -88,7 +88,6 @@ html {
    oogt gedateerd; het merk komt terug in links, actieve navigatie en accenten. */
 :root {
   --co-teal: #0d9488;
-  --co-teal-licht: #5eead4;
   /* Kleine TEKST in de merkkleur staat één tint donkerder (oktober 2026). #0d9488 op wit haalt 3,74 op 1; de norm
      voor kleine tekst (WCAG) vraagt 4,5. Gemeten op de gebouwde site: 814 tekstlinks over de 92 pagina's, alle in
      het lichte schema, 48 daarvan op het onthaal. #0f766e haalt 5,47; #115e59 (bij aanwijzen) 7,58. Het zijn de
@@ -154,75 +153,7 @@ html {
   margin-top: 1.8em;
 }
 
-/* === Onthaalpagina =============================================================
-   Kop-blok plus kaartraster (Material's ingebouwde .grid.cards, mogelijk dankzij
-   attr_list + md_in_html). */
-.co-hero {
-  padding: 2.2rem 0 1.6rem;
-  border-bottom: 1px solid var(--md-default-fg-color--lightest);
-  margin-bottom: 2rem;
-}
-.co-hero h1 {
-  font-weight: 700;
-  letter-spacing: -0.02em;
-  margin: 0 0 0.5rem;
-  background: linear-gradient(95deg, var(--co-teal), var(--co-teal-licht));
-  -webkit-background-clip: text;
-  background-clip: text;
-  color: transparent;
-}
-.co-hero p {
-  font-size: 0.9rem;
-  color: var(--md-default-fg-color--light);
-  max-width: 34rem;
-  margin: 0;
-}
-
-/* Drie kolommen op een breed scherm. Met Material's standaard (auto-fit vanaf
-   16rem) worden het er vier en breekt een halve rij af.
-   Let op: het raster staat op de .grid-div zelf — de <ul> erbinnen is
-   display:contents, dus daar heeft grid-template-columns geen effect. */
-@media screen and (min-width: 60em) {
-  .md-typeset .grid.cards {
-    grid-template-columns: repeat(3, 1fr);
-  }
-}
-
-/* Kaartraster: rustige rand, merkteal bij hover */
-.md-typeset .grid.cards > ul > li {
-  border: 1px solid var(--md-default-fg-color--lightest);
-  border-radius: 0.5rem;
-  padding: 1rem 1.1rem;
-  transition: border-color 0.15s ease, box-shadow 0.15s ease, transform 0.15s ease;
-}
-.md-typeset .grid.cards > ul > li:hover {
-  border-color: var(--co-rand);
-  box-shadow: 0 2px 12px rgba(13, 148, 136, 0.09);
-  transform: translateY(-2px);
-}
-.md-typeset .grid.cards > ul > li > hr {
-  margin: 0.6em 0;
-  border-color: var(--md-default-fg-color--lightest);
-}
-.md-typeset .grid.cards > ul > li p:last-child {
-  color: var(--md-default-fg-color--light);
-  font-size: 0.74rem;
-  margin-bottom: 0;
-}
-
-/* Wat er nog niet is, mag zichtbaar zijn zonder klikbaar te lijken.
-
-   ⚠️ Opacity 0.8, niet 0.55. Bij CreditSoft is deze klasse ongebruikt — daar zijn alle zes de kaarten een
-   echte link. Bij ons zijn er vijf van de zes nog in aanbouw, en op 0.55 kleurde dat de hele onthaalpagina
-   grijs: Dominique las het als "de tekst is lichter dan bij Nimble en CreditSoft". Gemeten was de lopende
-   tekst identiek (rgba(0,0,0,0.87), 16,64 px, Inter) — het waren deze vijf titels.
-
-   0.8 houdt ze duidelijk minder present dan de actieve kaart zonder ze te laten vervagen. Wat het onderscheid
-   draagt is niet de vaalheid maar de kleur: de vrijgegeven kaart is teal en klikbaar, deze zijn dat niet. */
-.co-binnenkort {
-  opacity: 0.8;
-  pointer-events: none;
-}
+/* Het onthaal heeft zijn opmaak in adm-appkit/tools/docs-site/onthaal.css; de hook onthaal_onderwerpen.py zet ze mee in de site. */
 
 /* ── De film bovenaan een handleidingpagina (27/10/2026, zoals nimble-docs en creditsoft-docs) ──────────────────
    De gedeelde filmhook (adm-appkit) zet de speler in <div class="film">. Zonder deze regels krijgt de iframe de
