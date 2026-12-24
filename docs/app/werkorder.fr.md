@@ -134,6 +134,11 @@ l'ordre de travail soit terminé. Si la fonction Devis est désactivée pour vot
 Même sans réseau, il peut proposer des travaux et y ajouter des photos. Ils partent dans le bon ordre dès que le réseau
 revient : d'abord la proposition, ensuite les photos (voir [Sans réseau](aan-de-slag.fr.md#sans-reseau)).
 
+!!! tip "Exécuter et encaisser tout de suite ?"
+    Si le client accepte sur place un travail qui a déjà un tarif, aucune offre n'est nécessaire. Le collaborateur l'ajoute à
+    l'ordre de travail avec [Ajouter du matériel](#ajouter-du-materiel). Le prix et la TVA comptent aussitôt dans le total et
+    dans le [paiement sur place](#le-paiement-sur-place).
+
 ## Matériel et heures
 
 !!! note "Activée ou non"
@@ -148,12 +153,17 @@ figure son origine, et si le collaborateur a adapté la quantité. En bas figure
 ### Ajouter du matériel
 
 Avec **Ajouter du matériel**, le collaborateur choisit un tarif et indique la **Quantité**. Avec **Rechercher un tarif**, il
-le retrouve vite. Chaque tarif montre le prix par unité HTVA et la TVA. **Enregistrer** ajoute la ligne à l'ordre de travail.
+le retrouve vite. Il peut s'agir d'un produit, mais aussi d'un service. Chaque tarif montre le prix par unité HTVA et la TVA. **Enregistrer** ajoute la ligne à l'ordre de travail.
 
 ![L'écran Ajouter du matériel avec la Quantité 2, Rechercher un tarif, et la liste des tarifs avec leur prix et leur TVA, où container est sélectionné](../images/app-materiaal-fr.png "Ajouter du matériel"){ width="560" }
 
-- Le prix et la TVA viennent du [tarif](../beheer/tarieven.fr.md). Le collaborateur ne les modifie pas ; le bureau le fait sur la
-  fiche de l'ordre de travail.
+- Le prix et la TVA viennent du [tarif](../beheer/tarieven.fr.md). Le collaborateur ne modifie pas le prix ; le bureau le fait sur
+  la fiche de l'ordre de travail.
+- Si la TVA du tarif ne convient pas, le collaborateur en choisit une autre sous le tarif choisi, à **TVA pour ce matériel**
+  (à partir de la version 1.4.22 de l'app). Les choix sont vos [codes TVA](../beheer/btw-codes.fr.md) actifs. Si la TVA diffère de
+  celle de l'ordre de travail, l'app le signale. Ensuite, la TVA choisie figure à côté de la ligne.
+- Le choix ne vaut que pour cette ligne. La TVA de l'ordre de travail lui-même, des heures et du tarif de démarrage, c'est le
+  bureau qui la modifie.
 - Pour un tarif sans prix figure *prix complété par le bureau* : le bureau complète le prix avant la facturation.
 - Il supprime son propre matériel avec la corbeille. Une ligne du bureau, les heures et le tarif de démarrage, il ne les
   supprime pas.
@@ -215,6 +225,9 @@ montant. L'application ajoute la TVA et affiche le calcul en dessous, par exempl
   TVA.
 - L'application ne modifie pas un code TVA que l'ordre de travail a déjà. C'est le bureau qui le fait sur la fiche de l'ordre de
   travail.
+- Si l'ordre de travail porte des lignes avec une autre TVA, l'app demande uniquement le montant TVAC (à partir de la version
+  1.4.22). Un seul taux donnerait alors un montant erroné. Le total sous **Matériel et heures** compte chaque ligne avec sa
+  propre TVA.
 
 ### Payer avec un code QR
 

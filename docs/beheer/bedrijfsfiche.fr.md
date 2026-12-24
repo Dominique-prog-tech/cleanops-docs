@@ -114,7 +114,7 @@ choisissez parmi les [codes TVA](btw-codes.fr.md) actifs. Si vous laissez le cha
 à chaque fois.
 
 Le matériel qu'un collaborateur ajoute dans l'app reçoit le code TVA du tarif. Si le tarif n'en a pas, il reçoit le code TVA
-par défaut.
+par défaut. Le collaborateur peut choisir un autre code TVA pour cette ligne.
 
 ## Planning avec heures
 

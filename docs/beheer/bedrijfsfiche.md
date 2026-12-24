@@ -107,7 +107,7 @@ factuurlijn, een tarief, en in de [app](../app/werkorder.md#materiaal-en-uren). 
 de actieve [btw-codes](btw-codes.md). Laat u het veld leeg, dan kiest u de btw-code telkens zelf.
 
 Materiaal dat een medewerker in de app toevoegt, krijgt de btw-code van het tarief. Heeft het tarief er geen, dan krijgt
-het de standaard btw-code.
+het de standaard btw-code. De medewerker kan voor die lijn een andere btw-code kiezen.
 
 ## Planning met uren
 

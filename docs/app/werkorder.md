@@ -131,6 +131,11 @@ Staat de functie Offertes uit voor uw bedrijf, dan is de kaart er niet.
 Ook zonder bereik kan hij meerwerk voorstellen en er foto's bij zetten. Ze vertrekken in de juiste volgorde zodra er weer
 bereik is: eerst het voorstel, dan de foto's (zie [Zonder bereik](aan-de-slag.md#zonder-bereik)).
 
+!!! tip "Meteen uitvoeren en afrekenen?"
+    Gaat de klant ter plaatse akkoord met werk dat al een tarief heeft, dan hoeft er geen offerte aan te pas te komen. De
+    medewerker zet het met [Materiaal toevoegen](#materiaal-toevoegen) op de werkorder. Prijs en btw tellen meteen mee in het
+    totaal en in de [betaling ter plaatse](#de-betaling-ter-plaatse).
+
 ## Materiaal en uren
 
 !!! note "Aan of uit"
@@ -145,11 +150,15 @@ medewerker het aantal aanpaste. Onderaan staat het totaal van de werkorder inclu
 ### Materiaal toevoegen
 
 Met **Materiaal toevoegen** kiest de medewerker een tarief en vult hij het **Aantal** in. Met **Zoek een tarief** vindt hij het
-snel terug. Bij elk tarief staan de prijs per eenheid zonder btw en de btw. **Bewaren** zet de lijn op de werkorder.
+snel terug. Dat kan een product zijn, maar ook een dienst. Bij elk tarief staan de prijs per eenheid zonder btw en de btw. **Bewaren** zet de lijn op de werkorder.
 
 ![Het scherm Materiaal toevoegen met het Aantal 2, Zoek een tarief, en de lijst met tarieven met hun prijs en btw, waarin container aangeduid is](../images/app-materiaal.png "Materiaal toevoegen"){ width="560" }
 
-- Prijs en btw komen uit het [tarief](../beheer/tarieven.md). De medewerker wijzigt ze niet; dat doet kantoor op de werkorderfiche.
+- Prijs en btw komen uit het [tarief](../beheer/tarieven.md). De prijs wijzigt de medewerker niet; dat doet kantoor op de werkorderfiche.
+- Past de btw van het tarief niet, dan kiest de medewerker onder het gekozen tarief een andere bij **Btw voor dit materiaal**
+  (vanaf versie 1.4.22 van de app). De keuzes zijn uw actieve [btw-codes](../beheer/btw-codes.md). Verschilt de btw van die van de
+  werkorder, dan zegt de app dat. Daarna staat de gekozen btw bij de lijn.
+- De keuze geldt enkel voor die ene lijn. De btw van de werkorder zelf, van de uren en van het starttarief wijzigt kantoor.
 - Bij een tarief zonder prijs staat *prijs vult het kantoor in*: kantoor vult de prijs in vóór de facturatie.
 - Zijn eigen materiaal haalt hij weg met het vuilnisbakje. Een lijn van het kantoor, de uren en het starttarief haalt hij niet weg.
 - Ook zonder bereik kan hij materiaal toevoegen. De lijn staat er meteen, met *Nog niet verstuurd*, en vertrekt zodra er weer
@@ -205,6 +214,8 @@ toont de som eronder, bijvoorbeeld *€ 75,00 + 21 % btw = € 90,75*.
 - Heeft de werkorder nog geen btw-code, dan kiest de medewerker er een onder **Btw-code**. Die komt bij het bewaren op de
   werkorder. Zonder btw-code kan de app een bedrag zonder btw niet omrekenen: dan vraagt ze eerst de btw-code.
 - Een btw-code die de werkorder al heeft, wijzigt de app niet. Dat doet kantoor op de werkorderfiche.
+- Staan er lijnen met een andere btw op de werkorder, dan vraagt de app het bedrag enkel inclusief btw (vanaf versie 1.4.22). Eén
+  percentage zou dan een verkeerd bedrag geven. Het totaal bij **Materiaal en uren** telt elke lijn met haar eigen btw.
 
 ### Betalen met een QR
 
