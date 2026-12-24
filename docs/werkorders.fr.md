@@ -71,6 +71,7 @@ vous y créez aussi tout de suite un nouveau client.
 | À exécuter | Le jour où le travail doit être fait. Si ce jour est déjà passé, CleanOps demande d'abord *Enregistrer quand même ?* lors de **Enregistrer** — enregistrer un travail après coup est permis. |
 | Chantier (nom) | Un nom reconnaissable pour le lieu, 100 caractères au maximum. Si vous choisissez une adresse d'exécution, CleanOps y inscrit la rue et le numéro ; vous pouvez modifier ce texte. |
 | Description * | Ce qu'il faut faire, 150 caractères au maximum. Si vous choisissez un tarif alors que le champ est vide ou porte encore le texte d'un tarif précédent, CleanOps y inscrit la description du tarif ; vous pouvez la modifier. Sur la facture figure le texte du tarif s'il y en a un, sinon cette description. |
+| Volume estimé (m³) | Combien d'eaux usées vous attendez, par exemple pour une grande fosse : le planificateur voit ainsi s'il reste de la place dans la citerne. Ce n'est pas obligatoire : remplissez-le seulement s'il s'écarte de l'habitude. Vous le voyez sur le [planning](planning.fr.md), sur le [bon de travail](werkbonnen.fr.md) et dans l'application mobile. **Il ne figure pas sur la facture** : ce que vous facturez se trouve sous **Quantité**, dans le bloc Facturation de la fiche. |
 | Instructions au collaborateur | Ce que l'équipe doit savoir sur place. |
 | Matériel, Remarques matériel | Cochez sous **Matériel** ce que l'équipe doit emporter. Avec **Insérer**, ou automatiquement à l'enregistrement, cela figure dans **Remarques matériel**, où vous pouvez le compléter. |
 | Remarque interne | Pour vos propres collaborateurs ; ce texte ne figure pas sur le bon de livraison. Quand vous choisissez une adresse d'exécution, la remarque interne de l'ordre de travail précédent à cette adresse y figure d'office, avec en dessous l'ordre dont elle provient ; s'il n'en avait pas, c'est la remarque de l'adresse elle-même. Vous pouvez adapter ou effacer le texte. Ce que vous avez déjà tapé vous-même reste en place. |
@@ -140,6 +141,7 @@ en bas (voir [Facturation](#facturation)).
 |---|---|
 | Description | Comme pour un nouvel ordre. |
 | Type de travail | Une courte description du travail, par exemple *fosse septique*. |
+| Volume estimé (m³) | Comme pour un nouvel ordre : seulement pour le planning et le chauffeur, pas sur la facture. |
 | Travaux, Matériel | Cochez ce qui s'applique et cliquez sur **Insérer** : les lignes choisies vont dans **Instructions au collaborateur** ou **Remarques matériel**, où vous pouvez encore les compléter. |
 | Instructions au collaborateur, Remarques matériel | Ce que l'équipe doit faire et emporter. Les deux figurent sur le bon de livraison. |
 | Remarque interne | Pour vos propres collaborateurs. |

@@ -37,7 +37,7 @@ pas affiché.
 |---|---|
 | En haut | Le client, le chantier et le statut. Le **mode de paiement**, s'il a été choisi (le montant sur place figure sous Planning). L'adresse avec **Itinéraire**, qui ouvre le trajet dans l'application de cartes ; le numéro de téléphone avec **Appeler**. |
 | Planning | **Planifié** : le jour et la partie de journée. **Exécuté** : le jour où le travail a été exécuté. Le **collaborateur** et ses collègues, le **véhicule** et le **montant sur place**. |
-| Travail | L'**instruction**, la **mission**, la **remarque**, le **matériel** et le **tarif**. |
+| Travail | L'**instruction**, la **mission**, à partir de la version 1.4.21 le **volume estimé**, la **remarque**, le **matériel** et le **tarif**. |
 | Temps | Chaque enregistrement du chrono : **travail** ou **déplacement**, qui, de quand à quand et combien de temps. |
 | Notes, Photos | Ce que l'équipe a noté et photographié. |
 | Attestations, Rapport caméra, Travaux supplémentaires | Ce que l'équipe a complété sur place. |
@@ -79,7 +79,7 @@ travail**, et avec le droit **Modifier les clients** aussi pour un nouveau clien
 
 Touchez **Nouvel ordre** en bas à droite : sur l'**Aperçu** ou le [Planning de la semaine](weekplanning.fr.md) et, à partir de la version 1.3.1, aussi sur cet écran et, si vous êtes également collaborateur, sur votre [planning](planning.fr.md). Le formulaire comporte quatre parties :
 
-1. **Client.** Cherchez par nom, téléphone, commune ou numéro de client. Si le client n'y figure pas, touchez **Nouveau client :** suivi de ce que vous avez tapé. Un nom
+1. **Client.** Cherchez par nom, téléphone, commune ou numéro de client. S'il s'agit d'un nouveau client, touchez **Nouveau client**. À partir de la version 1.4.21, cette carte est là tout de suite ; dans une application plus ancienne, elle apparaît après deux caractères. Si vous avez déjà tapé quelque chose, l'application le reprend. Un nom
    va dans le champ Nom, un numéro dans le champ **Téléphone ou GSM** (peut rester vide). À partir de la version 1.3.3, vous indiquez aussi l'**adresse e-mail** (peut rester vide). Choisissez **Particulier** ou **Entreprise**, remplissez l'adresse et choisissez la langue du client, **NL** ou **FR**. Pour une entreprise,
    **Récupérer** reprend le nom et l'adresse de la BCE. Le numéro de TVA peut rester vide, mais sans numéro, CleanOps ne crée pas encore de facture.
 2. **Adresse.** Pour un client existant, vous choisissez l'une de ses adresses. Si le chantier est ailleurs, activez **Le chantier est à une autre adresse**.
@@ -97,7 +97,7 @@ complète le tarif, la TVA et le montant plus tard sur l'ordinateur.
 Votre rôle n'a pas le droit Modifier les ordres de travail, ou votre version de l'application est plus ancienne. Demandez à votre gestionnaire.
 
 **Je ne vois pas Nouveau client.**
-Votre rôle n'a pas le droit Modifier les clients. Vous pouvez créer un ordre de travail pour un client existant.
+Dans une application antérieure à la version 1.4.21, tapez d'abord deux caractères. Si la carte n'apparaît toujours pas, votre rôle n'a pas le droit Modifier les clients. Vous pouvez créer un ordre de travail pour un client existant.
 
 **L'application dit que les ordres de travail sont tenus dans l'application précédente.**
 Tant que votre entreprise tient les ordres de travail dans l'application précédente, vous ne pouvez pas les créer dans l'application. Faites-le là.

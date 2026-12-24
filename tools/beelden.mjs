@@ -24,9 +24,8 @@ const PAKKET_REPO_HOOFD = '/Users/dominique/projects/adm-cleanops';
 import { NIET_SCHERMTEKST_BASIS, altTermen, ontbrekendeTermen, pngMaat, vormBesluit, schermBesluit }
   from '/Users/dominique/projects/adm-appkit/tools/beeldgenerator/kern.mjs';
 
-// ⚠️ TE HERSTELLEN vóór de volgende beeldenronde (genoteerd 23/12/2026): vanaf CleanOps 0.5.134 (DevExpress 26.2.3) schrijft een lijst geen
-//    role="gridcell" meer op haar cellen. Dit script zoekt daar nog 23 keer op (getByRole('gridcell', …) en [role=gridcell]); die recepten vinden dan
-//    niets en lopen vast op een time-out. De beelden van lijsten en menu-iconen tonen tot dan het uitzicht van vóór 0.5.134.
+// ⚠️ Vanaf CleanOps 0.5.134 (DevExpress 26.2.3) schrijft een lijst geen role="gridcell" meer op haar cellen. getByRole('gridcell', …) werkt nog (Playwright leidt
+//    de rol af uit <td> in <table role="grid">), de CSS-zoeker [role=gridcell] niet. Gebruik daarom de gegevensrij: [role=row][data-visible-index] (24/12/2026).
 const { chromium } = await import(PAKKET.playwright);
 
 const HIER = new URL('.', import.meta.url).pathname;
@@ -1342,8 +1341,8 @@ const SCHOTEN = [
       await p.waitForFunction(() => {
         // De rijen die OP HET BEELD komen (binnen de hoogte van het venster): dat is wat gepubliceerd wordt. Lager op de pagina staan
         // oudere regels van vorige vullingen (22/10/2026: "admin" vanaf rij 35 van 50) — die komen niet op het beeld.
-        const rijen = [...document.querySelectorAll('[role=row]')].filter(r => r.querySelector('[role=gridcell]')
-          && r.getBoundingClientRect().top < window.innerHeight);
+        const rijen = [...document.querySelectorAll('[role=row][data-visible-index]')]
+          .filter(r => r.getBoundingClientRect().top < window.innerHeight);
         // ⚠️ Streng: ELKE rij "Demo". Sinds 22/10/2026 schrijft de demo ook de regels van de diensten die ze aanroept op naam van "Demo"
         // (DemoDataGenerator.DemoAuditRecorder); oudere "admin"-regels van vorige vullingen staan lager, de nieuwste eerst.
         return rijen.length > 0 && rijen.every(r => r.innerText.includes('Demo'));
@@ -1407,8 +1406,8 @@ async function openWerkorder(p, werf) {
   const zoek = p.getByPlaceholder(/^(Zoeken|Rechercher)…$/).filter({ visible: true }).first();
   await zoek.fill(werf); await zoek.press('Enter');
   await p.waitForFunction(() =>
-    [...document.querySelectorAll('[role=row]')].filter(r => r.querySelector('[role=gridcell]')).length === 1, null, { timeout: 15000 });
-  await p.locator('[role=row]').filter({ has: p.locator('[role=gridcell]') }).first().dblclick();
+    document.querySelectorAll('[role=row][data-visible-index]').length === 1, null, { timeout: 15000 });
+  await p.locator('[role=row][data-visible-index]').first().dblclick();
   await p.waitForURL(/\/werkorders\/[0-9a-f-]{36}(\?|$)/, { timeout: 15000 });
 }
 

@@ -43,7 +43,9 @@ au maximum, la colonne **Encore à planifier** et l'explication du haut disparai
    obligatoire et compte 150 caractères au maximum. De quoi il s'agit exactement, vous l'écrivez dans **Instructions au
    collaborateur**. C'est ce que lit le chauffeur. Sous **Matériel à emporter**, vous cochez ce que l'équipe doit emporter ; cela
    figure dans **Remarques matériel** sur l'ordre. **Durée prévue (heures)** indique combien de temps le travail prend normalement :
-   *1,5* vaut une heure et demie. Si vous ne la connaissez pas, laissez le champ vide. Si le tarif a un
+   *1,5* vaut une heure et demie. Si vous ne la connaissez pas, laissez le champ vide. Sous **Volume estimé (m³)**, vous indiquez combien
+   d'eaux usées vous attendez, par exemple pour une grande fosse. Ce n'est pas obligatoire : remplissez-le seulement s'il s'écarte de
+   l'habitude. Il figure alors sur le planning et chez le chauffeur, et pas sur la facture. Si le tarif a un
    [collaborateur préféré](beheer/tarieven.fr.md#modifier-ou-creer-un-tarif), il est déjà choisi sous **Planifier maintenant** ; vous
    pouvez choisir quelqu'un d'autre.
 4. **Quand** — cochez **Urgent** si le travail doit se faire au plus vite : l'ordre reçoit alors une étiquette rouge et figure
@@ -109,7 +111,7 @@ rempli sur le travail reste en place.
   sur la fiche collaborateur.
 - **Encore à planifier** — à gauche se trouve le travail qui n'a pas encore de date planifiée, avec leur nombre. Chaque carte
   montre le numéro, les étiquettes **urgent** et **à confirmer** et l'heure convenue s'il y en a, le client, l'adresse, le numéro de téléphone ou de
-  GSM et la description. Les ordres urgents figurent en haut. Le crayon ✎ à côté du numéro ouvre la fiche de l'ordre de
+  GSM, la description et le volume estimé (par exemple *12 m³*) s'il est rempli. Les ordres urgents figurent en haut. Le crayon ✎ à côté du numéro ouvre la fiche de l'ordre de
   travail, comme sur le tableau ; un clic sur la carte elle-même la choisit pour la planifier.
 - **L'affichage** — avec **Par collaborateur**, **Par jour** et **Heures**, à côté de la case Week-end, vous choisissez la
   disposition du tableau. Votre navigateur retient ce choix. Les trois affichages montrent le même ordre ; voir
@@ -155,7 +157,7 @@ se règlent sur la [fiche d'entreprise](beheer/bedrijfsfiche.fr.md#planning-avec
     L'heure sur un bloc n'est enregistrée nulle part. Si l'ordre ou la durée prévue change, les heures suivent. Ce que vous avez convenu
     avec le client, vous l'indiquez sous [Heure convenue](#un-client-au-telephone-nouvel-ordre-de-travail) ou sur la fiche de l'ordre.
 
-**Sur un bloc** figurent l'heure de début, la description, le client avec la commune, la quantité avec son unité (par exemple *6 M3*) et
+**Sur un bloc** figurent l'heure de début, la description, le client avec la commune, le volume estimé s'il est rempli (par exemple *12 m³*) et
 l'heure convenue. Plus le travail est long, plus le bloc est haut. Un bloc court ne peut pas tout montrer : pointez-le pour voir le reste.
 
 | Signe | Signification |
@@ -193,7 +195,7 @@ ouverte : vérifiez vous-même s'il s'agit du matin ou de l'après-midi, et adap
 
 Chaque carte montre en haut le GSM du client (sans GSM : le numéro de téléphone comme sur le bon de travail), la partie de journée et le rendez-vous horaire (par exemple *Matin* ou
 *Entre 13:00 et 15:00*), le client avec le code postal et la commune, la description et le type de travail (par exemple *vetput +/- 3 T*)
-— ce dernier seulement s'il dit autre chose que la description. Un ordre urgent porte l'étiquette rouge **urgent**,
+— ce dernier seulement s'il dit autre chose que la description. Si vous avez rempli un volume estimé, il figure en dessous, par exemple *12 m³*. Un ordre urgent porte l'étiquette rouge **urgent**,
 jusqu'à son exécution. Si l'équipe doit repasser pour le même bon de travail, l'ordre porte l'étiquette orange **retour** :
 glissez-le vers le jour de la deuxième visite. Cette étiquette reste aussi jusqu'à l'exécution.
 Si vous attendez encore la réponse du client, l'ordre porte **à confirmer**. Si vous pointez une carte, vous voyez aussi le numéro de
@@ -367,7 +369,7 @@ description et le type de travail. Avec le sélecteur de colonnes (l'icône à c
 localité.
 
 À droite se trouve le volet **Journal**. Dépliez-le pour voir l'ordre sélectionné sans quitter la liste : le client,
-l'adresse et le téléphone, la date demandée et les heures, qui et avec quel véhicule, la description, les instructions
+l'adresse et le téléphone, la date demandée et les heures, qui et avec quel véhicule, la description, le volume estimé, les instructions
 pour le collaborateur, le matériel et la remarque interne — et en dessous les pièces jointes et l'historique. Il reste
 ouvert quand vous choisissez une autre ligne.
 
@@ -469,14 +471,14 @@ pas.
   de travail est du travail encore à faire, pour un chauffeur.
 - **Excel avec tous les champs** — un fichier Excel de ce que la liste montre, avec tous les champs de chaque ordre, aussi
   ceux des colonnes masquées : entre autres le jour, le nom du collaborateur, les heures, les cases à cocher, le téléphone,
-  les instructions, le matériel, les remarques internes, le véhicule, le contrat et la facture.
+  le volume estimé, les instructions, le matériel, les remarques internes, le véhicule, le contrat et la facture.
 
 **Planning par date et collaborateur** crée l'aperçu *Planning par date et par collaborateur* : ce que la liste montre maintenant, donc la même
 période, le même jour, contrat, collaborateur et la même recherche. L'en-tête mentionne le collaborateur et la recherche
 si vous en avez choisi. Par jour et par collaborateur figurent la partie de journée avec la date demandée par le client
 (*Demandé le*), le numéro, le
 client et le chantier, l'adresse, le téléphone de l'adresse (sinon celui du client, et celui de l'ordre en plus s'il est différent — avec
-*Rappeler* tant que le client doit encore être rappelé), la description,
+*Rappeler* tant que le client doit encore être rappelé), la description avec le volume estimé,
 les instructions et le matériel (précédé de *Matériel :*), et le véhicule — cette colonne n'apparaît que si au moins un
 ordre de la feuille a un véhicule. Sous chaque ordre figurent des cases vides **Heure de début**,
 **Heure de fin** et **Notes**, que l'équipe remplit à la main. Le travail sans date se trouve à la fin sous *À planifier*.

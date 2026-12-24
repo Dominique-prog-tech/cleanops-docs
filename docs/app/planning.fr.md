@@ -15,6 +15,11 @@ Chaque carte montre la partie de la journée, le client, le numéro de l'ordre d
 faut faire et l'adresse. **Itinéraire** ouvre le trajet dans l'application de cartes de l'appareil, ou dans celle que le
 collaborateur a choisie sous [Profil](aan-de-slag.fr.md#le-profil).
 
+À partir de la version 1.4.21, le **volume estimé**, par exemple *12 m³*, figure aussi sur un ordre de travail si le bureau l'a
+[rempli](../werkorders.fr.md#un-nouvel-ordre-de-travail). Le chauffeur sait ainsi d'avance s'il reste de la place dans la citerne.
+
+![Le planning du lundi 28 décembre : l'ordre de travail de Tuincentrum De Linde avec Premier travail et 12 m³, en dessous celui de Janssens Koen avec Matin, et la carte Déchargement](../images/app-planning-volume-fr.png "Le volume estimé")
+
 Le cas échéant, une étiquette indique où en est l'ordre de travail :
 
 | Étiquette | Signification |

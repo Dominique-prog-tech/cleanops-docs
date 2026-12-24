@@ -34,7 +34,7 @@ De fiche toont wat de ploeg ter plaatse ziet, en daarbij hoe het werk uitgevoerd
 |---|---|
 | Bovenaan | De klant, de werf en de status. De **betaalwijze**, als er een gekozen is (het bedrag ter plaatse staat onder Planning). Het adres met **Route**, die de weg opent in de kaartapp; het telefoonnummer met **Bellen**. |
 | Planning | **Gepland**: de dag en het dagdeel. **Uitgevoerd**: de dag waarop het werk uitgevoerd werd. De **medewerker** en zijn collega's, het **voertuig** en het **bedrag ter plaatse**. |
-| Werk | De **instructie**, de **opdracht**, de **opmerking**, het **materiaal** en het **tarief**. |
+| Werk | De **instructie**, de **opdracht**, vanaf versie 1.4.21 de **geschatte hoeveelheid**, de **opmerking**, het **materiaal** en het **tarief**. |
 | Tijd | Elke registratie van de teller: **werken** of **verplaatsing**, wie, van wanneer tot wanneer en hoelang. |
 | Notities, Foto's | Wat de ploeg noteerde en fotografeerde. |
 | Attesten, Cameraverslag, Meerwerk | Wat de ploeg ter plaatse invulde. |
@@ -75,8 +75,8 @@ met het recht **Klanten bewerken** ook voor een nieuwe klant. U hebt een verbind
 
 Tik rechtsonder op **Nieuwe werkorder**: op het **Overzicht** of de [Weekplanning](weekplanning.md), en vanaf versie 1.3.1 ook op dit scherm en, als u ook medewerker bent, op uw [planning](planning.md). Het formulier heeft vier delen:
 
-1. **Klant.** Zoek op naam, telefoon, gemeente of klantnummer. Staat de klant er niet tussen, tik dan op **Nieuwe klant:** gevolgd
-   door wat u typte. Een naam komt in het veld Naam, een nummer in het veld **Telefoon of gsm** (mag leeg). Vanaf versie 1.3.3 vult u ook het **e-mailadres** in (mag leeg). Kies **Particulier** of **Bedrijf**, vul het adres in en kies de taal van de klant, **NL** of **FR**.
+1. **Klant.** Zoek op naam, telefoon, gemeente of klantnummer. Is het een nieuwe klant, tik dan op **Nieuwe klant**. Vanaf versie 1.4.21
+   staat die kaart er meteen; in een oudere app verschijnt ze zodra u twee tekens typte. Typte u al iets, dan neemt de app het over. Een naam komt in het veld Naam, een nummer in het veld **Telefoon of gsm** (mag leeg). Vanaf versie 1.3.3 vult u ook het **e-mailadres** in (mag leeg). Kies **Particulier** of **Bedrijf**, vul het adres in en kies de taal van de klant, **NL** of **FR**.
    Bij een bedrijf haalt **Ophalen** de naam en het adres uit de KBO. Het btw-nummer mag leeg blijven, maar zonder nummer maakt CleanOps nog geen factuur.
 2. **Adres.** Bij een bestaande klant kiest u een van zijn adressen. Ligt de werf ergens anders, zet dan **De werf ligt op een ander adres** aan.
 3. **Werk.** De **omschrijving** komt op de factuur en telt hoogstens 150 tekens (in een app van vóór versie 1.4.3: 35). Waarover het precies gaat, zet u in de **instructies**, die de ploeg leest.
@@ -93,7 +93,7 @@ vult kantoor later aan op de computer.
 Uw rol heeft het recht Werkorders bewerken niet, of u hebt een oudere versie van de app. Vraag het aan uw beheerder.
 
 **Ik zie Nieuwe klant niet.**
-Uw rol heeft het recht Klanten bewerken niet. U kunt wel een werkorder maken voor een bestaande klant.
+In een app van vóór versie 1.4.21 typt u eerst twee tekens. Ziet u de kaart dan nog niet, dan heeft uw rol het recht Klanten bewerken niet. U kunt wel een werkorder maken voor een bestaande klant.
 
 **De app zegt dat de werkorders in de vorige toepassing bijgehouden worden.**
 Zolang uw bedrijf de werkorders nog in de vorige toepassing bijhoudt, kunt u ze in de app niet aanmaken. Doe het daar.

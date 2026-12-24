@@ -15,6 +15,11 @@ Op elke kaart staan het tijdsdeel, de klant, het nummer van de werkorder met de 
 adres. Met **Route** opent de weg in de kaartapp van het toestel, of in de app die de medewerker onder
 [Profiel](aan-de-slag.md#het-profiel) koos.
 
+Vanaf versie 1.4.21 staat bij een werkorder ook de **geschatte hoeveelheid**, bijvoorbeeld *12 m³*, als het kantoor die
+[invulde](../werkorders.md#een-nieuwe-werkorder). Zo weet de chauffeur vooraf of er nog plaats is in de tank.
+
+![De planning op maandag 28 december: de werkorder van Tuincentrum De Linde met Eerste werk en 12 m³, daaronder die van Janssens Koen met Voormiddag, en de kaart Lossen](../images/app-planning-volume.png "De geschatte hoeveelheid")
+
 Staat het er, dan zegt een label hoe de werkorder ervoor staat:
 
 | Label | Betekenis |

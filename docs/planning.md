@@ -43,6 +43,8 @@ kolom **Nog in te plannen** en de uitleg bovenaan, zodat de week leesbaar blijft
    kunt iemand anders kiezen.
    Bij **Mee te nemen materiaal** vinkt u aan wat de ploeg moet meenemen; het komt bij **Materiaal-opmerkingen** op de werkorder.
    **Voorziene tijd (uur)** is hoelang het werk normaal duurt: *1,5* is anderhalf uur. Weet u het niet, laat het dan leeg.
+   Bij **Geschatte hoeveelheid (m³)** zet u hoeveel afvalwater u verwacht, bijvoorbeeld bij een grote put. Het hoeft niet: vul het enkel in als
+   het afwijkt van wat gewoon is. Het staat dan op de planning en bij de chauffeur, en niet op de factuur.
 4. **Wanneer** — vink **Dringend** aan als het werk zo snel mogelijk moet gebeuren: de werkorder krijgt dan een rood label en
    staat bovenaan bij **Nog in te plannen**. Vink **Nog te bevestigen** aan als u een plaats vrijhoudt maar de klant nog moet
    antwoorden (zie [Nog te bevestigen](#nog-te-bevestigen)). Sprak u met de klant een uur af, kies dan bij **Afgesproken uur** *Vóór*, *Tussen*,
@@ -104,8 +106,8 @@ staan.
 - **Het voertuig** — heeft de medewerker een vast voertuig, dan staat het kenteken onder zijn naam. Ook dat kiest u op
   de medewerkerfiche.
 - **Nog in te plannen** — links staat het werk dat nog geen geplande datum heeft, met het aantal erbij. Elke kaart toont het
-  nummer, de labels **dringend** en **nog te bevestigen** en het afgesproken uur als die er zijn, de klant, het adres, het telefoon- of gsm-nummer en de
-  omschrijving. De dringende werkorders staan bovenaan. Met het potlood ✎ naast het nummer opent u de werkorderfiche, net
+  nummer, de labels **dringend** en **nog te bevestigen** en het afgesproken uur als die er zijn, de klant, het adres, het telefoon- of gsm-nummer, de
+  omschrijving en de geschatte hoeveelheid (bijvoorbeeld *12 m³*) als die ingevuld is. De dringende werkorders staan bovenaan. Met het potlood ✎ naast het nummer opent u de werkorderfiche, net
   als op het bord; een klik op de kaart zelf kiest ze om in te plannen.
 - **De weergave** — met **Per medewerker**, **Per dag** en **Uren** naast het vinkje Weekend kiest u hoe het bord ligt. Uw browser
   onthoudt de keuze. De drie weergaven tonen dezelfde volgorde; zie [Per dag](#per-dag) en [Uren](#uren).
@@ -149,8 +151,8 @@ nooit vroeger: de ploeg wacht dan. Het begin en het einde van de werkdag en de m
     Het uur op een blokje wordt nergens bewaard. Verandert de volgorde of de voorziene tijd, dan schuiven de uren mee. Wat u met de
     klant afsprak, vult u in bij [Afgesproken uur](#een-klant-aan-de-lijn-nieuwe-werkorder) of op de werkorderfiche.
 
-**Op een blokje** staan het beginuur, de omschrijving, de klant met de gemeente, de hoeveelheid met haar eenheid (bijvoorbeeld *6 M3*)
-en de uurafspraak. Hoe langer het werk, hoe hoger het blokje. Op een kort blokje past niet alles: wijs het aan voor de rest.
+**Op een blokje** staan het beginuur, de omschrijving, de klant met de gemeente, de geschatte hoeveelheid als die ingevuld is (bijvoorbeeld
+*12 m³*) en de uurafspraak. Hoe langer het werk, hoe hoger het blokje. Op een kort blokje past niet alles: wijs het aan voor de rest.
 
 | Teken | Betekenis |
 |---|---|
@@ -187,7 +189,7 @@ zelf of het de voor- of de namiddag is, en pas zo nodig de beschikbare uren aan.
 
 Elke kaart toont bovenaan de gsm van de klant (zonder gsm: het telefoonnummer zoals op de werkbon), het tijdsdeel en de uurafspraak (bijvoorbeeld *Voormiddag* of *Tussen 13:00 en 15:00*),
 de klant met postcode en gemeente, de omschrijving en de typering (bijvoorbeeld *vetput +/- 3 T*) — die laatste enkel als ze iets
-anders zegt dan de omschrijving. Een dringende werkorder draagt het rode label **dringend**, tot ze uitgevoerd is. Moet de
+anders zegt dan de omschrijving. Vulde u een geschatte hoeveelheid in, dan staat die eronder, bijvoorbeeld *12 m³*. Een dringende werkorder draagt het rode label **dringend**, tot ze uitgevoerd is. Moet de
 ploeg nog eens terug voor dezelfde werkbon, dan draagt ze het oranje label **teruggaan**: sleep ze naar de dag van het tweede
 bezoek. Ook dat label blijft tot de werkorder uitgevoerd is. Wacht u nog op het antwoord van de klant, dan draagt ze
 **nog te bevestigen**. Wijst u een kaart aan, dan ziet u ook het nummer van de werkorder, de werf, de typering, de voorziene tijd
@@ -356,7 +358,7 @@ de typering. Met de kolomkiezer (het pictogram naast **Exporteren**) zet u er **
 **Gemeente**, **Status** en **RWZI** bij; op een kolom klikken sorteert erop, bijvoorbeeld op gemeente.
 
 Rechts staat de strook **Journaal**. Klap ze open om de gekozen werkorder te zien zonder de lijst te verlaten: de klant, het
-adres en de telefoon, de gevraagde datum en de tijden, wie en met welk voertuig, de omschrijving, de instructies voor de
+adres en de telefoon, de gevraagde datum en de tijden, wie en met welk voertuig, de omschrijving, de geschatte hoeveelheid, de instructies voor de
 werknemer, het materiaal en de interne opmerking — en daaronder de bijlagen en het logboek. Ze blijft open terwijl u een
 andere rij kiest.
 
@@ -456,15 +458,15 @@ Uitgevoerd werk staat met ✓ in de route: het telt mee in de kilometers. Een we
   keuze kan enkel bij de status **Te doen**, en niet bij **Niet toegewezen**: een werkbon is werk dat nog moet gebeuren,
   voor een chauffeur.
 - **Excel met alle velden** — een Excel-bestand van wat de lijst toont, met alle velden van elke werkorder, ook die van
-  de verborgen kolommen: onder meer de dag, de naam van de medewerker, de tijden, de vinkjes, de telefoon, de instructies,
-  het materiaal, de interne opmerkingen, het voertuig, het contract en de factuur.
+  de verborgen kolommen: onder meer de dag, de naam van de medewerker, de tijden, de vinkjes, de telefoon, de geschatte
+  hoeveelheid, de instructies, het materiaal, de interne opmerkingen, het voertuig, het contract en de factuur.
 
 **Planning per datum en medewerker** maakt het overzicht *Planning per datum en werknemer*: wat de lijst nu toont, dus dezelfde periode, dag,
 contract, medewerker en zoekterm. De kop vermeldt de medewerker en de zoekterm als u er een koos. Per dag en per
 medewerker staan het tijdsdeel met de datum die de klant vroeg (*Gevraagd op*), het nummer, de klant en de werf, het adres,
 de telefoon van het adres (anders die van de klant, en die van de werkorder erbij als ze anders is — met
-*Terugbellen* zolang de klant nog teruggebeld moet worden), de omschrijving, de instructies en het materiaal (met
-*Materiaal:* ervoor), en het voertuig — die kolom staat er enkel als minstens één werkorder op het blad een voertuig heeft.
+*Terugbellen* zolang de klant nog teruggebeld moet worden), de omschrijving met de geschatte hoeveelheid, de instructies en het
+materiaal (met *Materiaal:* ervoor), en het voertuig — die kolom staat er enkel als minstens één werkorder op het blad een voertuig heeft.
 Onder elke werkorder staan lege vakken **Starttijd**, **Eindtijd** en **Notities**, die de ploeg met de
 hand invult. Het werk zonder datum staat achteraan onder *Nog in te plannen*. Een dag of een medewerker staat nooit alleen
 onderaan een blad: de kop gaat mee naar het volgende blad, bij zijn werkorders.

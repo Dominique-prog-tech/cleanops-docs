@@ -7,6 +7,9 @@ description: "De werkorder in de mobiele app van CleanOps: de teller, de tekst v
 Op de werkorder registreert de medewerker zijn tijd, vult hij de tekst voor op de factuur in, noteert hij wat het kantoor moet weten, neemt hij foto's en noteert
 hij een betaling ter plaatse. Hoe hij de werkorder opent, leest u in [De planning](planning.md).
 
+Vulde het kantoor een **geschatte hoeveelheid** in, dan staat die vanaf versie 1.4.21 bij de opdracht, bijvoorbeeld *12 m³*. Het is een
+schatting voor de tank: ze komt niet op de factuur.
+
 ## De teller
 
 Onder **Mijn teller** registreert de medewerker zijn tijd op deze werkorder:

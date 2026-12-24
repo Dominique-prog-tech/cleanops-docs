@@ -7,6 +7,9 @@ description: "L'ordre de travail dans l'application mobile CleanOps : le chrono,
 Sur l'ordre de travail, le collaborateur enregistre son temps, remplit le texte pour la facture, note ce que le bureau doit savoir, prend des photos et
 note un paiement sur place. Comment il ouvre l'ordre de travail est décrit dans [Le planning](planning.fr.md).
 
+Si le bureau a rempli un **volume estimé**, il figure à partir de la version 1.4.21 avec la mission, par exemple *12 m³*. C'est une
+estimation pour la citerne : elle ne figure pas sur la facture.
+
 ## Le chrono
 
 Sous **Mon chrono**, le collaborateur enregistre son temps sur cet ordre de travail :

@@ -66,6 +66,7 @@ brengt u dan terug naar de lijst, met uw filters. Hebt u de klant aan de lijn, d
 | Uit te voeren | De dag waarop het werk moet gebeuren. Ligt die dag al achter u, dan vraagt CleanOps bij **Bewaren** eerst *Toch bewaren?* — werk achteraf inboeken mag. |
 | Werf (naam) | Een herkenbare naam voor de plaats, hoogstens 100 tekens. Kiest u een uitvoeringsadres, dan vult CleanOps hier straat en huisnummer in; u kunt die tekst aanpassen. |
 | Omschrijving * | Wat er moet gebeuren, hoogstens 150 tekens. Kiest u een tarief terwijl het veld leeg is of nog de tekst van een vorig tarief draagt, dan vult CleanOps de omschrijving van het tarief in; u kunt ze aanpassen. Op de factuur staat bij een tarief de tarieftekst, zonder tarief deze omschrijving. |
+| Geschatte hoeveelheid (m³) | Hoeveel afvalwater u verwacht, bijvoorbeeld bij een grote put: zo ziet de planner of er nog plaats is in de tank. Het hoeft niet: vul het enkel in als het afwijkt van wat gewoon is. U ziet het op de [planning](planning.md), op de [werkbon](werkbonnen.md) en in de mobiele app. **Het komt niet op de factuur**: wat u factureert, staat bij **Aantal** in het blok Facturatie van de fiche. |
 | Instructies werknemer | Wat de ploeg ter plaatse moet weten. |
 | Materiaal, Materiaal-opmerkingen | Vink bij **Materiaal** aan wat de ploeg moet meenemen. Met **Invoegen**, of vanzelf bij **Bewaren**, komt het in **Materiaal-opmerkingen**, waar u het kunt aanvullen. |
 | Interne opmerking | Voor uw eigen mensen; deze tekst komt niet op de leveringsbon. Kiest u een uitvoeringsadres, dan staat hier vanzelf de interne opmerking van de vorige werkorder op dat adres, met eronder uit welke werkorder ze komt; had die er geen, dan de opmerking van het adres zelf. U kunt de tekst aanpassen of wissen. Wat u zelf al typte, blijft staan. |
@@ -132,6 +133,7 @@ onderaan (zie [Facturatie](#facturatie)).
 |---|---|
 | Omschrijving | Zoals bij een nieuwe werkorder. |
 | Typering | Een korte typering van het werk, bijvoorbeeld *septische put + vetput*. |
+| Geschatte hoeveelheid (m³) | Zoals bij een nieuwe werkorder: enkel voor de planning en de chauffeur, niet op de factuur. |
 | Werkzaamheden, Materiaal | Vink aan wat van toepassing is en klik op **Invoegen**: de gekozen regels komen in **Instructies werknemer** of **Materiaal-opmerkingen**, waar u ze nog kunt aanvullen. |
 | Instructies werknemer, Materiaal-opmerkingen | Wat de ploeg moet doen en meenemen. Beide komen op de leveringsbon. |
 | Interne opmerking | Voor uw eigen mensen. |
