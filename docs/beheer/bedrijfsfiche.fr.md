@@ -176,9 +176,30 @@ Sous **Heures sur le bon de livraison**, vous choisissez ce que le [bon de livra
 | **Heures de travail** | les heures de travail facturées : la quantité de la ligne *heures de travail de l'app*, par exemple *5,00 h*. Sans ligne d'heures, aucune ligne n'y figure. |
 | **Pas d'heures** | rien sur les heures. |
 
-![Le bloc Bon de livraison avec la liste Heures sur le bon de livraison sur Début et fin, et l'explication des trois choix en dessous](../images/bedrijfsfiche-leveringsbon-fr.png "Bon de livraison")
+![Le bloc Bon de livraison avec les listes Heures sur le bon de livraison sur Début et fin et Prix sur le bon de livraison sur Pas de prix, et l'explication en dessous](../images/bedrijfsfiche-leveringsbon-fr.png "Bon de livraison")
 
-Un bon déjà signé par le client reste tel qu'il a été signé.
+### Prix sur le bon de livraison
+
+Sous **Prix sur le bon de livraison**, vous choisissez si le client signe avec ou sans les prix :
+
+| Choix | Ce qui figure sur le bon |
+|---|---|
+| **Pas de prix** | aucun prix. C'est le réglage par défaut. |
+| **Uniquement en cas de paiement sur place** | les prix, pour un client qui paie sur place : les ordres de travail où l'app montre le bloc *Paiement sur place*. |
+| **Toujours** | les prix, sur chaque bon de livraison. |
+
+Avec les prix, le bon montre chaque ligne avec sa quantité, son prix, sa TVA et son montant, puis le total hors TVA, la TVA par
+taux et le **total TVA comprise**. C'est le même total que sur la facture. Dans l'app, le client vérifie les mêmes lignes avant de
+signer (voir [Faire signer](../app/laten-tekenen.fr.md#1-verifier)).
+
+- **S'il manque un prix ou un code TVA, le bon ne montre aucun prix.** Sinon, le client signerait pour un total trop bas. Un prix de
+  0 compte aussi comme manquant. Au bureau, un message au-dessus du bon indique quelle ligne n'a pas encore de prix.
+- **Après la signature, les prix sont figés.** Pour en modifier un malgré tout, retirez la signature (voir
+  [Signé par le client](../werkorders.fr.md#signe-par-le-client)).
+- Les collaborateurs ont besoin de la version 1.4.22 de l'app. N'activez ce choix que lorsque tous l'ont : dans une version plus
+  ancienne, le client ne voit pas les prix à la vérification, mais bien sur le bon signé.
+
+Un bon déjà signé par le client reste tel qu'il a été signé, même si vous changez ce choix.
 
 ## Facture
 

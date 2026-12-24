@@ -282,7 +282,10 @@ les signatures. La date y figure toujours au format
 jour/mois/année. **Imprimer** n'imprime que le bon.
 
 Les heures qui figurent sur le bon se choisissent sur la [fiche d'entreprise](beheer/bedrijfsfiche.fr.md#bon-de-livraison) : le début
-et la fin (le réglage par défaut), les heures de travail facturées, ou pas d'heures.
+et la fin (le réglage par défaut), les heures de travail facturées, ou pas d'heures. Vous y choisissez aussi si les
+[prix](beheer/bedrijfsfiche.fr.md#prix-sur-le-bon-de-livraison) figurent sur le bon : chaque ligne avec sa TVA, et le total. Si
+*Pas de prix sur ce bon* apparaît au-dessus du bon, le message indique quelle ligne n'a pas encore de prix ou de code TVA. Il
+n'est pas imprimé.
 
 ![Le bon de livraison d'un ordre de Résidence Les Tilleuls, avec en bas les cases pour les signatures](images/leveringsbon-fr.png "Bon de livraison")
 
@@ -309,6 +312,10 @@ livraison : le client et l'adresse d'exécution, l'exécutant, la date d'exécut
 travail demandé, le matériel, le montant du terrain, le mode de paiement et les cases **Attestation requise** et
 **Gros travaux**. Le déplacer sur le [planning](planning.fr.md) ou le supprimer n'est pas possible non plus. La
 **facturation** reste ouverte : vous complétez normalement le tarif, le montant et le code TVA.
+
+**Si le client a signé un bon avec les prix** (voir
+[Prix sur le bon de livraison](beheer/bedrijfsfiche.fr.md#prix-sur-le-bon-de-livraison)), le tarif, la quantité, l'unité, le prix, le
+montant et le code TVA sont figés aussi. Seuls le commentaire facture et la référence client restent alors ouverts.
 
 Si quelque chose doit malgré tout changer, retirez la signature. Vous pouvez alors à nouveau modifier l'ordre de
 travail, et le client peut signer à nouveau dans l'application tant que l'ordre n'est pas facturé.
@@ -393,7 +400,7 @@ pour *À facturer*.
 
 **Je ne peux pas modifier le montant.**
 Le montant vaut quantité × prix unitaire. Pour un montant propre, mettez la quantité et le prix unitaire à zéro. Si
-l'ordre est facturé, il est figé.
+l'ordre est facturé, ou si le client a signé un bon de livraison avec les prix, il est figé.
 
 **Le bouton Bon de livraison ne fonctionne pas.**
 Vous avez modifié quelque chose qui n'est pas encore enregistré. Cliquez d'abord sur **Enregistrer**.

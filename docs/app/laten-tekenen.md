@@ -31,6 +31,11 @@ niemand hem: de medewerker vult hem vooraf in op de werkorder (zie
 [Tekst voor op de factuur](werkorder.md#tekst-voor-op-de-factuur), vanaf app-versie 1.4.13). Staat er geen tekst, dan
 staat de titel er ook niet. In app-versie 1.4.9 tot 1.4.12 paste de medewerker de tekst nog hier aan.
 
+**Prijzen.** Zet uw bedrijf de [prijzen op de leveringsbon](../beheer/bedrijfsfiche.md#prijzen-op-de-leveringsbon), dan staan
+hier vanaf app-versie 1.4.22 onder **Prijzen** alle lijnen met hun prijs en btw, en het **Totaal incl. btw**. De klant leest dus
+vóór het tekenen wat er op de bon komt. Een bedrag ter plaatse staat er enkel nog bij als het verschilt van dat totaal. Wijzigt
+het kantoor een prijs terwijl de klant nakijkt, dan weigert de app de handtekening en vraagt ze om opnieuw na te kijken.
+
 ### 2. Tekenen
 
 De medewerker vult de **Naam van wie tekent** in. Wil de klant iets kwijt, dan tikt hij op **Opmerking toevoegen**.
@@ -102,6 +107,10 @@ Ja, zolang de werkorder niet gefactureerd is. Open de werkorder in de app en tik
 Laat het kantoor de handtekening intrekken op de werkorder (zie
 [Getekend door de klant](../werkorders.md#getekend-door-de-klant)). Daarna kan het kantoor de werkorder verbeteren, en
 kan de klant opnieuw tekenen.
+
+**Ons bedrijf zet prijzen op de bon, maar de app toont er geen.**
+Een lijn heeft nog geen prijs of geen btw-code. Het kantoor vult die aan op de werkorder; open de werkorder daarna opnieuw. De
+klant kan ook zonder prijzen tekenen: dan staan ze ook niet op de bon.
 
 **De klant wil bij het nakijken een andere tekst op de factuur.**
 Sluit het nakijken met het kruisje bovenaan, pas de tekst aan onder **Tekst voor op de factuur** op de werkorder en laat

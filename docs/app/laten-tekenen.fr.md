@@ -33,6 +33,12 @@ texte ici.
 Un montant que le collaborateur a saisi sans l'enregistrer est d'abord transmis : le client signe ce qu'il a vu à
 l'écran.
 
+**Prix.** Si votre entreprise affiche les [prix sur le bon de livraison](../beheer/bedrijfsfiche.fr.md#prix-sur-le-bon-de-livraison),
+toutes les lignes figurent ici sous **Prix** avec leur prix et leur TVA, ainsi que le **Total TVAC**, à partir de la version 1.4.22
+de l'application. Le client lit donc avant de signer ce qui figurera sur le bon. Un montant sur place n'est plus repris que s'il
+diffère de ce total. Si le bureau modifie un prix pendant que le client vérifie, l'application refuse la signature et demande de
+vérifier à nouveau.
+
 ### 2. Signer
 
 Le collaborateur indique le **Nom du signataire**. Si le client veut ajouter quelque chose, il appuie sur **Ajouter une
@@ -106,6 +112,10 @@ client**.
 Demandez au bureau de retirer la signature sur l'ordre de travail (voir
 [Signé par le client](../werkorders.fr.md#signe-par-le-client)). Le bureau peut ensuite corriger l'ordre, et le client
 peut signer à nouveau.
+
+**Notre entreprise affiche les prix sur le bon, mais l'application n'en montre aucun.**
+Une ligne n'a pas encore de prix ou de code TVA. Le bureau les complète sur l'ordre de travail ; ouvrez ensuite l'ordre à nouveau.
+Le client peut aussi signer sans prix : ils ne figurent alors pas non plus sur le bon.
 
 **À la vérification, le client veut un autre texte sur la facture.**
 Fermez la vérification avec la croix en haut, adaptez le texte sous **Texte pour la facture** sur l'ordre de travail et

@@ -272,7 +272,10 @@ handtekeningen. De datum staat er altijd als dag/maand/jaar.
 Met **Afdrukken** drukt u enkel de bon af.
 
 Welke uren er op de bon staan, kiest u op de [Bedrijfsfiche](beheer/bedrijfsfiche.md#leveringsbon): het begin- en einduur
-(zo staat het standaard ingesteld), de werkuren die gefactureerd worden, of geen uren.
+(zo staat het standaard ingesteld), de werkuren die gefactureerd worden, of geen uren. Daar kiest u ook of de
+[prijzen](beheer/bedrijfsfiche.md#prijzen-op-de-leveringsbon) op de bon staan: elke lijn met haar btw, en het totaal. Staat er
+*Geen prijzen op deze bon* boven de bon, dan zegt die melding welke lijn nog geen prijs of btw-code heeft. De melding komt niet
+mee op papier.
 
 ![De leveringsbon van werkorder 900118 voor Tuincentrum De Linde, met onderaan de vakken voor de handtekeningen](images/leveringsbon.png "Leveringsbon")
 
@@ -299,6 +302,10 @@ wijzigen: de klant en het uitvoeringsadres, de uitvoerder, de uitvoeringsdatum e
 opdracht, het materiaal, het bedrag uit het veld, de betaalwijze en de vinkjes **Attest vereist** en **Groot werk**.
 Ook verslepen op de [planning](planning.md) en verwijderen kan niet. De **facturatie** blijft wel open: het tarief, het
 bedrag en de btw-code vult u gewoon verder in.
+
+**Tekende de klant met prijzen op de bon** (zie [Prijzen op de leveringsbon](beheer/bedrijfsfiche.md#prijzen-op-de-leveringsbon)),
+dan liggen ook het tarief, het aantal, de eenheid, de prijs, het bedrag en de btw-code vast. Enkel de factuuropmerking en de
+klantreferentie blijven dan open.
 
 Moet er toch iets veranderen, trek dan de handtekening in. Daarna kunt u de werkorder weer wijzigen, en kan de klant
 in de app opnieuw tekenen zolang de werkorder niet gefactureerd is.
@@ -378,7 +385,7 @@ De status volgt uit de datums. Vul een geplande datum en een medewerker in voor 
 
 **Ik kan het bedrag niet aanpassen.**
 Het bedrag is aantal × eenheidsprijs. Wilt u een eigen bedrag, zet dan aantal en eenheidsprijs op nul. Is de werkorder
-gefactureerd, dan ligt het vast.
+gefactureerd, of tekende de klant een leveringsbon met prijzen, dan ligt het vast.
 
 **Ik kan de datum, de medewerker of de opdracht niet wijzigen.**
 De klant tekende de leveringsbon af. Wat op de bon staat, ligt dan vast. Klik op **Handtekening intrekken** in de kaart

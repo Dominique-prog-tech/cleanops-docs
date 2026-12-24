@@ -169,9 +169,30 @@ Onder **Uren op de leveringsbon** kiest u wat de [leveringsbon](../werkorders.md
 | **Werkuren** | de werkuren die gefactureerd worden: het aantal van de lijn *werkuren uit de app*, bijvoorbeeld *5,00 uur*. Heeft de werkorder geen urenlijn, dan staat er geen regel. |
 | **Geen uren** | niets over de uren. |
 
-![Het blok Leveringsbon met de keuzelijst Uren op de leveringsbon op Begin- en einduur, en de uitleg van de drie keuzes eronder](../images/bedrijfsfiche-leveringsbon.png "Leveringsbon")
+![Het blok Leveringsbon met de keuzelijsten Uren op de leveringsbon op Begin- en einduur en Prijzen op de leveringsbon op Geen prijzen, en de uitleg eronder](../images/bedrijfsfiche-leveringsbon.png "Leveringsbon")
 
-Een bon die de klant al tekende, blijft zoals hij getekend werd.
+### Prijzen op de leveringsbon
+
+Onder **Prijzen op de leveringsbon** kiest u of de klant tekent met of zonder prijzen:
+
+| Keuze | Wat er op de bon staat |
+|---|---|
+| **Geen prijzen** | geen prijzen. Zo staat het standaard ingesteld. |
+| **Enkel bij betaling ter plaatse** | de prijzen, bij een klant die ter plaatse betaalt: de werkorders waar de app het blok *Betaling ter plaatse* toont. |
+| **Altijd** | de prijzen, op elke leveringsbon. |
+
+Met prijzen toont de bon elke lijn met haar aantal, prijs, btw en bedrag, en eronder het totaal zonder btw, de btw per
+percentage en het **totaal met btw**. Dat is hetzelfde totaal als op de factuur. In de app kijkt de klant dezelfde lijnen na
+vóór het tekenen (zie [Laten tekenen](../app/laten-tekenen.md#1-nakijken)).
+
+- **Ontbreekt er een prijs of een btw-code, dan toont de bon geen enkele prijs.** Anders tekent de klant voor een totaal dat te
+  laag is. Een prijs van 0 telt ook als ontbrekend. Op kantoor staat boven de bon welke lijn nog geen prijs heeft.
+- **Na het tekenen liggen de prijzen vast.** Wilt u er toch een wijzigen, trek dan de handtekening in (zie
+  [Getekend door de klant](../werkorders.md#getekend-door-de-klant)).
+- Medewerkers hebben versie 1.4.22 van de app nodig. Zet dit pas aan als iedereen die heeft: in een oudere versie ziet de klant
+  de prijzen niet bij het nakijken, maar wel op de getekende bon.
+
+Een bon die de klant al tekende, blijft zoals hij getekend werd, ook als u hier iets wijzigt.
 
 ## Factuur
 
