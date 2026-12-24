@@ -155,8 +155,10 @@ snel terug. Dat kan een product zijn, maar ook een dienst. Bij elk tarief staan 
 ![Het scherm Materiaal toevoegen met het Aantal 2, Zoek een tarief, en de lijst met tarieven met hun prijs en btw, waarin container aangeduid is](../images/app-materiaal.png "Materiaal toevoegen"){ width="560" }
 
 - Prijs en btw komen uit het [tarief](../beheer/tarieven.md). De prijs wijzigt de medewerker niet; dat doet kantoor op de werkorderfiche.
-- Past de btw van het tarief niet, dan kiest de medewerker onder het gekozen tarief een andere bij **Btw voor dit materiaal**
-  (vanaf versie 1.4.22 van de app). De keuzes zijn uw actieve [btw-codes](../beheer/btw-codes.md). Verschilt de btw van die van de
+- Uw bedrijf beslist of de medewerker ook de btw mag kiezen. Dat staat standaard uit; u zet het aan op de
+  [Bedrijfsfiche](../beheer/bedrijfsfiche.md#btw). Staat het uit, dan geldt de btw van het tarief en wijzigt enkel kantoor ze.
+- Staat het aan en past de btw van het tarief niet, dan kiest de medewerker onder het gekozen tarief een andere bij
+  **Btw voor dit materiaal** (vanaf versie 1.4.22 van de app). De keuzes zijn uw actieve [btw-codes](../beheer/btw-codes.md). Verschilt de btw van die van de
   werkorder, dan zegt de app dat. Daarna staat de gekozen btw bij de lijn.
 - De keuze geldt enkel voor die ene lijn. De btw van de werkorder zelf, van de uren en van het starttarief wijzigt kantoor.
 - Bij een tarief zonder prijs staat *prijs vult het kantoor in*: kantoor vult de prijs in vóór de facturatie.

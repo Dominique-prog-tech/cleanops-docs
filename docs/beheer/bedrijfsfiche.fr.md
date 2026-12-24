@@ -114,7 +114,12 @@ choisissez parmi les [codes TVA](btw-codes.fr.md) actifs. Si vous laissez le cha
 à chaque fois.
 
 Le matériel qu'un collaborateur ajoute dans l'app reçoit le code TVA du tarif. Si le tarif n'en a pas, il reçoit le code TVA
-par défaut. Le collaborateur peut choisir un autre code TVA pour cette ligne.
+par défaut.
+
+Avec **Les collaborateurs peuvent choisir la TVA du matériel dans l'app**, vous laissez le collaborateur choisir un autre code TVA
+pour cette ligne, par exemple 6 % s'il apparaît sur place que l'habitation y a droit. Par défaut, c'est désactivé : seul le bureau
+modifie alors la TVA. Le réglage vaut pour tous les collaborateurs de votre entreprise, à partir de la version 1.4.22 de l'app. Un
+ordre de travail déjà ouvert dans l'app suit la modification après actualisation (tirer l'écran vers le bas).
 
 ## Planning avec heures
 

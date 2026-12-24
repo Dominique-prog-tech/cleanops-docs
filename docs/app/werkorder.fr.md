@@ -159,8 +159,11 @@ le retrouve vite. Il peut s'agir d'un produit, mais aussi d'un service. Chaque t
 
 - Le prix et la TVA viennent du [tarif](../beheer/tarieven.fr.md). Le collaborateur ne modifie pas le prix ; le bureau le fait sur
   la fiche de l'ordre de travail.
-- Si la TVA du tarif ne convient pas, le collaborateur en choisit une autre sous le tarif choisi, à **TVA pour ce matériel**
-  (à partir de la version 1.4.22 de l'app). Les choix sont vos [codes TVA](../beheer/btw-codes.fr.md) actifs. Si la TVA diffère de
+- Votre entreprise décide si le collaborateur peut aussi choisir la TVA. Par défaut, c'est désactivé ; vous l'activez sur la
+  [Fiche d'entreprise](../beheer/bedrijfsfiche.fr.md#tva). Si c'est désactivé, la TVA du tarif s'applique et seul le bureau la
+  modifie.
+- Si c'est activé et que la TVA du tarif ne convient pas, le collaborateur en choisit une autre sous le tarif choisi, à
+  **TVA pour ce matériel** (à partir de la version 1.4.22 de l'app). Les choix sont vos [codes TVA](../beheer/btw-codes.fr.md) actifs. Si la TVA diffère de
   celle de l'ordre de travail, l'app le signale. Ensuite, la TVA choisie figure à côté de la ligne.
 - Le choix ne vaut que pour cette ligne. La TVA de l'ordre de travail lui-même, des heures et du tarif de démarrage, c'est le
   bureau qui la modifie.
