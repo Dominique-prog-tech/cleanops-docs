@@ -81,6 +81,9 @@ déplacement ou une livraison de matériel.
    suivant, une échéance selon le délai de paiement du client et une communication structurée, et figure dans les
    [Postes ouverts](openstaande-posten.fr.md). Elle s'ouvre aussitôt.
 
+Si l'écran affiche en haut, en rouge, **Vous ne pouvez pas encore comptabiliser de facture.**, il manque des données de votre propre
+entreprise. Voir [Vos propres données manquent](facturatie.fr.md#vos-propres-donnees-manquent).
+
 ![L'écran Nouvelle facture pour Dubois Marie avec un Texte d'en-tête, deux lignes libres sous Lignes et les totaux, avec le bouton Comptabiliser la facture](images/factuur-nieuw-fr.png "Nouvelle facture")
 
 Si quelque chose ne va pas, par exemple une ligne sans code TVA, l'écran indique ce qui manque et rien n'est comptabilisé. Si une
@@ -194,7 +197,9 @@ marquée *Peppol* ; l'e-mail figure sous **Journal** › **E-mails**.
 - **Cci** — une copie invisible, par exemple pour votre propre archive.
 - **Objet** et **Message** — le texte d'e-mail pour une facture ou une note de crédit, dans la langue de la facture, avec le
   numéro, le montant, l'échéance et la communication structurée remplis. Vous réglez ce texte dans
-  [Textes d'e-mail](beheer/mailteksten.fr.md) ; ici, vous l'adaptez pour cet e-mail seulement.
+  [Textes d'e-mail](beheer/mailteksten.fr.md) ; ici, vous l'adaptez pour cet e-mail seulement. Si plus rien n'est ouvert sur la
+  facture, le texte **Facture déjà payée** est proposé, qui ne demande pas de paiement. Si une partie est déjà payée, la fenêtre vous
+  avertit : adaptez alors le montant dans le texte.
 - En bas figurent la **Pièce jointe** (la facture en PDF) et l'**Expéditeur** (voir [Expéditeurs](beheer/mailafzenders.fr.md)). **Voir** à côté de la pièce jointe l'ouvre dans un aperçu ; ce que vous avez déjà modifié dans la fenêtre reste en place.
   En haut à droite, **Fiche client ↗** ouvre la fiche du client dans un nouvel onglet.
 - **Attestations** — si la facture porte des ordres de travail avec une [attestation](attesten.fr.md), ces attestations
@@ -214,6 +219,9 @@ et ne peut plus être rouverte. Si elle était déjà partie par Peppol, elle re
 
 Si le client n'a pas d'adresse e-mail, la fenêtre l'indique : saisissez vous-même une adresse. Si une donnée reste vide pour
 cette facture, par exemple l'échéance d'une ancienne facture, la fenêtre la nomme. Vérifiez alors cette phrase avant d'envoyer.
+
+Si la fenêtre indique en orange **Les réponses ne vous parviennent pas.**, l'e-mail n'a pas d'expéditeur propre et votre
+[fiche d'entreprise](beheer/bedrijfsfiche.fr.md#contact) n'a pas d'adresse e-mail. Ajoutez-y une adresse. L'envoi reste possible sans.
 
 Une facture déjà envoyée peut être renvoyée ; CleanOps vous demande d'abord si vous le souhaitez. Dans l'**Aperçu avant
 impression**, **Envoyer par courriel** envoie la même facture via la même fenêtre.

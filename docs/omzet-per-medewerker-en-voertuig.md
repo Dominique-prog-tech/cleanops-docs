@@ -37,7 +37,7 @@ Onder de werkbalk staat het **totaal**: het aantal werkorders en de omzet, voor 
 | Medewerker of Voertuig | wie of waarmee het werk gedaan werd |
 | Werkorders | hoeveel werkorders er in de periode uitgevoerd werden |
 | Omzet excl. btw | de som van de bedragen van die werkorders, zonder btw |
-| Zonder bedrag | hoeveel van die werkorders geen bedrag hebben — ze tellen met 0 mee |
+| Zonder bedrag | hoeveel van die werkorders geen bedrag hebben, of een tarief waarvan de prijs nog niet ingevuld is — ze tellen met 0 mee |
 
 De lijst staat op de hoogste omzet eerst.
 

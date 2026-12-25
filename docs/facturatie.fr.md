@@ -44,6 +44,9 @@ Si le client a payé sur place avec un [code QR](beheer/betaalwijzen.fr.md#payer
 **payé par code QR**. Si le montant de l'ordre a changé depuis, vous voyez en rouge par exemple
 **code QR : 100,00 € scanné, facture 90,75 €**. Vérifiez-le avant de comptabiliser : le client a payé le montant scanné.
 
+Si le client a payé **sur place** un autre montant que celui de la facture, vous voyez en rouge par exemple
+**reçu 100,00 €, facture 145,20 €**. Voir [Moins ou plus reçu](#moins-ou-plus-recu).
+
 Cliquez sur le numéro, ou double-cliquez sur la ligne, pour ouvrir l'ordre de travail et le compléter. **← Facturation** vous ramène au même
 client et à la même date, avec les nouvelles données. Sans accès aux ordres de travail, le numéro reste du texte simple.
 
@@ -74,6 +77,23 @@ En haut figure la date **Facturer jusqu'au**, par défaut aujourd'hui. Elle fait
 
 Une date à plus de 50 jours dans le futur est refusée. Plus de 51 jours dans le passé est possible, mais CleanOps vous avertit.
 
+### Vos propres données manquent
+
+Votre nom, votre adresse et votre numéro de TVA doivent figurer sur chaque facture. S'il en manque un sur la
+[fiche d'entreprise](beheer/bedrijfsfiche.fr.md), l'écran affiche en haut, en rouge, **Vous ne pouvez pas encore comptabiliser de
+facture.**, avec ce qui manque.
+
+1. Cliquez sur **Ouvrir la fiche d'entreprise ↗**. La fiche s'ouvre dans un nouvel onglet.
+2. Complétez les données et cliquez sur **Enregistrer**.
+3. Dans la facturation, cliquez sur **Vérifier à nouveau**. Le bloc rouge disparaît et vous pouvez comptabiliser.
+
+Le lien n'apparaît que si vous pouvez modifier la fiche d'entreprise ; sinon, demandez-le à votre administrateur. Si votre entreprise est
+établie aux Pays-Bas, le numéro KvK est aussi nécessaire. Une note de crédit reste toujours possible.
+
+Un bloc **orange** ne bloque rien. Il indique que la fiche d'entreprise n'a pas d'IBAN, si bien que le client ne voit pas sur la facture où
+il doit payer, ou qu'elle n'a pas d'adresse e-mail. Le même bloc figure dans [Nouvelle facture](facturen.fr.md#une-nouvelle-facture) et
+dans la fenêtre **Facture d'acompte**.
+
 ## Comptabiliser une facture
 
 Cliquez sur **Facturer…** à côté du client. La fenêtre affiche ses ordres de travail à facturer, tous cochés.
@@ -84,6 +104,9 @@ Cliquez sur **Facturer…** à côté du client. La fenêtre affiche ses ordres 
   que vous décochez reste à facturer.
 - Sous la description figure en rouge ce qui manque : **attestation manquante**, **sans montant**, **sans code TVA**. Un ordre
   de travail sans montant ou sans code TVA ne peut pas être comptabilisé.
+- **pas encore de prix** figure en rouge lorsqu'un ordre de travail a un tarif ou une quantité, mais un montant de 0,00 €. Cliquez sur
+  le numéro et complétez le prix. Si vous comptabilisez quand même, CleanOps cite d'abord ces ordres : ils figurent alors pour 0,00 €
+  sur la facture. Ne cliquez sur **Oui, c'est gratuit** que si c'est le cas.
 - Cliquez sur **attestation manquante**, ou sur **attestation** en vert s'il y en a déjà une, pour ouvrir les
   [attestations](attesten.fr.md) de cet ordre de travail dans un nouvel onglet. Votre choix dans la fenêtre reste tel quel.
 - Le **rapport caméra** figure en vert lorsqu'un rapport est lié à l'ordre de travail, et en rouge sous la forme **rapport caméra
@@ -124,7 +147,8 @@ de paiement**. La fenêtre montre le mode par ordre et indique d'avance combien 
 
 - La facture mentionne son mode de paiement.
 - Si le mode est **payé sur place**, CleanOps enregistre directement le paiement dans le journal de ce mode. La facture est payée,
-  ne demande pas de virement et n'arrive pas dans les rappels. L'impression et la facture électronique indiquent **Payé via …**.
+  ne demande pas de virement et n'arrive pas dans les rappels. L'impression et la facture électronique indiquent **Payé via …**. Si le
+  collaborateur a noté un autre montant, voyez [Moins ou plus reçu](#moins-ou-plus-recu).
 - Si un mode payé sur place n'a pas de journal valable, **rien** n'est comptabilisé, pas non plus les autres factures.
 - Avec un acompte, un seul mode de paiement est possible : la déduction figure sur une seule facture.
 - Un ordre payé avec un **code QR** reçoit toujours **sa propre facture**, avec la communication de ce code. La fenêtre le compte
@@ -134,6 +158,21 @@ Si le total net est négatif, le document devient une **note de crédit**. La fe
 parle de la note de crédit et le bouton s'appelle **Comptabiliser la note de crédit**. Si des ordres avec un montant positif et
 négatif sont cochés, la fenêtre signale qu'ils sont compensés sur un seul document ; pour une note de crédit séparée, décochez
 les ordres négatifs et comptabilisez-les ensuite à part.
+
+### Moins ou plus reçu
+
+Le collaborateur note sur l'ordre de travail ce que le client a payé sur place (**Montant du terrain**). Si ce montant diffère de plus de
+2 cents de la facture, les deux montants figurent en rouge près de l'ordre.
+
+**Moins reçu.** La fenêtre Facturer demande ce que vous voulez enregistrer :
+
+- **Le montant reçu** (choisi d'avance) : le reste demeure ouvert dans les [Postes ouverts](openstaande-posten.fr.md) et suit les rappels.
+  La facture indique par exemple *Reçu via Espèces : 100,00 €* et ne demande que le solde.
+- **Le montant total** : la facture est entièrement payée. Choisissez-le si le montant noté n'est pas correct et que le client a
+  bien tout payé.
+
+**Plus reçu.** La facture est payée pour son propre montant. Après la comptabilisation, CleanOps indique combien a été reçu en trop, pour
+que vous puissiez le vérifier.
 
 ## Acomptes
 
@@ -145,7 +184,7 @@ l'acompte, et décochée pour un travail plus petit. Si vous la cochez quand mê
 indique que la facture de solde devient une note de crédit et que l'acompte est épuisé. La confirmation mentionne aussi la déduction.
 
 Si un ordre choisi a été **payé sur place** (un mode de paiement comme Cash ou Payconiq), la case est décochée et grisée. Le
-technicien y a encaissé le montant complet : la facture reste normale et la caisse enregistre ce qu'il a reçu. L'acompte reste
+client a déjà payé ce travail : la facture reste normale, sans déduction. L'acompte reste
 ouvert pour une prochaine facture. Si vous décochez cet ordre, vous pouvez à nouveau déduire l'acompte du reste.
 
 ### Un acompte sur un devis
@@ -169,8 +208,9 @@ La déduction sur la facture de solde se fait par taux de TVA, comme l'acompte a
 Il n'a pas le statut À facturer, il porte la case Payé en espèces, sans facture, ou il a été exécuté après la date Facturer jusqu'au.
 
 **La comptabilisation est refusée.**
-CleanOps dit pourquoi : un ordre de travail sans montant ou sans code TVA, un délai de paiement inconnu sur la fiche client, ou
-un ordre de travail qui figure entre-temps déjà sur une facture. Corrigez-le et comptabilisez à nouveau.
+CleanOps dit pourquoi : un ordre de travail sans montant ou sans code TVA, un délai de paiement inconnu sur la fiche client,
+[des données manquantes de votre propre entreprise](#vos-propres-donnees-manquent), ou un ordre de travail qui figure entre-temps déjà sur
+une facture. Corrigez-le et comptabilisez à nouveau.
 
 **Je ne vois pas le bouton Facturer….**
 Il faut pour cela le droit *Établir des factures*. Demandez-le à votre administrateur.

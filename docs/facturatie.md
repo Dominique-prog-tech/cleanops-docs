@@ -42,6 +42,9 @@ Betaalde de klant op het werk met een [betaal-QR](beheer/betaalwijzen.md#betalen
 **betaald met betaal-QR**. Veranderde het bedrag van de werkorder daarna, dan staat er in het rood bijvoorbeeld
 **betaal-QR: € 100,00 gescand, factuur € 90,75**. Kijk dat na vóór u boekt: de klant betaalde het gescande bedrag.
 
+Betaalde de klant **ter plaatse** een ander bedrag dan de factuur wordt, dan staat er in het rood bijvoorbeeld
+**ontvangen € 100,00, factuur € 145,20**. Zie [Minder of meer ontvangen](#minder-of-meer-ontvangen).
+
 Klik op het nummer, of dubbelklik op de rij, om de werkorder te openen en aan te vullen. Met **← Facturatie** komt u terug bij dezelfde
 klant en dezelfde datum, met de nieuwe gegevens. Zonder toegang tot de werkorders ziet u het nummer als gewone tekst.
 
@@ -71,6 +74,22 @@ Bovenaan staat de datum **Factureren tot en met**, standaard vandaag. Ze doet dr
 
 Een datum meer dan 50 dagen vooruit wordt geweigerd. Meer dan 51 dagen terug mag, maar CleanOps waarschuwt.
 
+### Uw eigen gegevens ontbreken
+
+Op elke factuur horen uw naam, adres en btw-nummer. Ontbreekt er een van op de [bedrijfsfiche](beheer/bedrijfsfiche.md), dan staat
+er bovenaan in het rood **U kunt nog geen factuur boeken.**, met wat er ontbreekt.
+
+1. Klik op **Bedrijfsfiche openen ↗**. De fiche opent in een nieuw tabblad.
+2. Vul de gegevens in en klik op **Bewaren**.
+3. Klik in de facturatie op **Opnieuw nakijken**. Het rode blok verdwijnt en u kunt boeken.
+
+De link staat er enkel als u de bedrijfsfiche mag wijzigen; vraag het anders aan uw beheerder. Is uw bedrijf in Nederland gevestigd,
+dan is ook het KvK-nummer nodig. Een creditnota kunt u altijd boeken.
+
+Een **oranje** blok houdt niets tegen. Het zegt dat er geen IBAN op de bedrijfsfiche staat, waardoor de klant op de factuur niet ziet waar
+hij moet betalen, of dat er geen e-mailadres op staat. Hetzelfde blok staat op [Nieuwe factuur](facturen.md#een-nieuwe-factuur) en in
+het venster **Voorschotfactuur**.
+
 ## Een factuur boeken
 
 Klik bij de klant op **Factureren…**. Het venster toont zijn te factureren werkorders, allemaal aangevinkt.
@@ -80,6 +99,9 @@ Klik bij de klant op **Factureren…**. Het venster toont zijn te factureren wer
 - Vink uit wat (nog) niet op de factuur mag; met **Alles** en **Niets** kiest u in één keer. Wat u uitvinkt, blijft te factureren.
 - Onder de omschrijving staat in het rood wat ontbreekt: **attest ontbreekt**, **geen bedrag**, **geen btw-code**. Een werkorder
   zonder bedrag of btw-code kan niet geboekt worden.
+- **nog geen prijs** staat er in het rood als een werkorder een tarief of een aantal heeft, maar een bedrag van € 0,00. Klik op het
+  nummer en vul de prijs in. Boekt u toch, dan noemt CleanOps die werkorders eerst: ze komen dan voor € 0,00 op de factuur. Klik enkel
+  op **Ja, het is gratis** als dat klopt.
 - Klik op **attest ontbreekt**, of op het groene **attest** als er al een is, om de [attesten](attesten.md) van die werkorder in
   een nieuw tabblad te openen. Uw keuze in het venster blijft staan.
 - Het **cameraverslag** staat er in het groen als er een aan de werkorder hangt, en in het rood als **cameraverslag ontbreekt —
@@ -118,7 +140,8 @@ factuur**. Het venster toont de betaalwijze per werkorder en zegt vooraf hoeveel
 
 - De factuur vermeldt haar betaalwijze.
 - Is de betaalwijze **ter plaatse betaald**, dan boekt CleanOps meteen de betaling op het dagboek van die betaalwijze. De factuur
-  staat betaald, vraagt geen overschrijving en komt niet in de rappels. Op de afdruk en de e-factuur staat **Betaald via …**.
+  staat betaald, vraagt geen overschrijving en komt niet in de rappels. Op de afdruk en de e-factuur staat **Betaald via …**. Noteerde
+  de medewerker een ander bedrag, zie dan [Minder of meer ontvangen](#minder-of-meer-ontvangen).
 - Heeft een betaalwijze ter plaatse geen geldig dagboek, dan wordt er **niets** geboekt, ook de andere facturen niet.
 - Met een voorschot kan er maar één betaalwijze zijn: de aftrek hoort op één factuur.
 - Een werkorder die met een **betaal-QR** betaald werd, krijgt altijd **een eigen factuur**, met de mededeling uit die QR. Het
@@ -128,6 +151,21 @@ Is het nettototaal negatief, dan wordt het document een **creditnota**. Het vens
 spreekt van de creditnota en de knop heet **Creditnota boeken**. Staan er werkorders met een positief én een negatief bedrag
 aangevinkt, dan meldt het venster dat ze op één document verrekend worden; wilt u een aparte creditnota, vink dan de negatieve uit
 en boek ze daarna apart.
+
+### Minder of meer ontvangen
+
+De medewerker noteert op de werkorder wat de klant ter plaatse betaalde (**Bedrag uit het veld**). Wijkt dat meer dan 2 cent af van de
+factuur, dan staan beide bedragen in het rood bij de werkorder.
+
+**Minder ontvangen.** Het venster Factureren vraagt wat u wilt boeken:
+
+- **Het ontvangen bedrag** (staat klaar): de rest blijft open in [Openstaande posten](openstaande-posten.md) en volgt de herinneringen.
+  Op de factuur staat bijvoorbeeld *Ontvangen via Contant: € 100,00*, en ze vraagt enkel de rest.
+- **Het volledige bedrag**: de factuur staat helemaal betaald. Kies dit als het genoteerde bedrag niet klopt en de klant wel alles
+  betaalde.
+
+**Meer ontvangen.** De factuur staat betaald voor haar eigen bedrag. Na het boeken zegt CleanOps hoeveel er te veel ontvangen is, zodat u
+het kunt nakijken.
 
 ## Voorschotten
 
@@ -139,7 +177,7 @@ dekt, en uit bij een kleiner werk. Zet u het toch aan terwijl het voorschot grot
 creditnota wordt en het voorschot opgebruikt is. Ook de bevestiging noemt de aftrek.
 
 Werd een gekozen werkorder **ter plaatse betaald** (een betaalwijze zoals Cash of Payconiq), dan staat het vinkje uit en grijs.
-De technieker inde daar het volle bedrag, dus de factuur blijft gewoon en de kas boekt wat hij ontving. Het voorschot blijft open
+De klant betaalde dat werk al, dus de factuur blijft gewoon, zonder aftrek. Het voorschot blijft open
 voor een volgende factuur. Vinkt u die werkorder uit, dan kan u het voorschot weer aftrekken van de rest.
 
 ### Een voorschot op een offerte
@@ -163,8 +201,9 @@ De aftrek op de saldofactuur gebeurt per btw-tarief, zoals het voorschot betaald
 Ze heeft niet de status Te factureren, ze draagt het vinkje Contant betaald, niet factureren, of ze werd ná de datum Factureren tot en met uitgevoerd.
 
 **De boeking wordt geweigerd.**
-CleanOps zegt waarom: een werkorder zonder bedrag of btw-code, een onbekende betalingstermijn op de klantfiche, of een werkorder die
-intussen al op een factuur staat. Zet het recht en boek opnieuw.
+CleanOps zegt waarom: een werkorder zonder bedrag of btw-code, een onbekende betalingstermijn op de klantfiche,
+[ontbrekende gegevens van uw eigen bedrijf](#uw-eigen-gegevens-ontbreken), of een werkorder die intussen al op een factuur staat. Zet het
+recht en boek opnieuw.
 
 **Ik zie de knop Factureren… niet.**
 Daarvoor is het recht *Facturen opmaken* nodig. Vraag het aan uw beheerder.

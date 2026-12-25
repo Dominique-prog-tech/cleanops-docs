@@ -43,9 +43,12 @@ Klik op **Nieuwe betaalwijze**, of dubbelklik op een bestaande rij.
 | **Betaal-QR tonen in de app** | aanvinken als de medewerker de klant op het werk een QR toont om met zijn bankapp te betalen (zie hieronder); niet samen met **ter plaatse betaald** |
 
 !!! note "Wat ter plaatse betaald doet"
-    Bij het boeken van de factuur boekt CleanOps meteen de betaling op het gekozen dagboek, voor het volle bedrag, op de dag
-    van het werk. De factuur staat dan betaald: ze vraagt geen overschrijving en komt nooit in de rappels. Op de afdruk en op
-    de e-factuur staat **Betaald via Payconiq** (of de naam van uw betaalwijze).
+    Bij het boeken van de factuur boekt CleanOps meteen de betaling op het gekozen dagboek, op de dag van het werk. De factuur
+    staat dan betaald: ze vraagt geen overschrijving en komt niet in de rappels. Op de afdruk en op de e-factuur staat
+    **Betaald via Payconiq** (of de naam van uw betaalwijze).
+
+    Noteerde de medewerker een kleiner bedrag dan de factuur, dan kiest u bij het factureren of u het ontvangen bedrag boekt of
+    het volledige. Zie [Minder of meer ontvangen](../facturatie.md#minder-of-meer-ontvangen).
 
 Enkel een **financieel** dagboek kan gekozen worden (zie [Dagboeken](dagboeken.md)).
 

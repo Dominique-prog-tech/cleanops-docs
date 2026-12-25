@@ -12,6 +12,8 @@ document, in het Nederlands en het Frans.
 CleanOps gebruikt de teksten wanneer u mailt:
 
 - **Factuur** en **Creditnota** — met **Mailen…** op de factuur (zie [Facturen](../facturen.md));
+- **Factuur, al betaald** — in de plaats van **Factuur** wanneer er op de factuur niets meer open staat, bijvoorbeeld omdat de
+  klant ter plaatse betaalde. Deze tekst vraagt geen betaling;
 - **Offerte** en **Offerteherinnering** — met **Mailen…** en **Herinnering mailen…** op de offerte (zie [Offertes](../offertes.md));
 - **Eerste**, **Tweede** en **Derde herinnering** — met **Rappel mailen…** op Openstaande posten, volgens de graad van de rappel
   (zie [Openstaande posten](../openstaande-posten.md));
@@ -31,7 +33,7 @@ Klik onderaan in het menu op **Platformbeheer** en daarna op de tegel **Mailteks
 
 | Kolom | Wat het is |
 |---|---|
-| Soort | het document waarvoor de tekst dient: factuur, creditnota, offerte, offerteherinnering, rappel 1 tot 3, attest, cameraverslag, getekende leveringsbon, opvolging contract |
+| Soort | het document waarvoor de tekst dient: factuur, factuur die al betaald is, creditnota, offerte, offerteherinnering, rappel 1 tot 3, attest, cameraverslag, getekende leveringsbon, opvolging contract |
 | Onderwerp | het onderwerp van de mail, in de taal van het scherm |
 | Nederlands, Français | **eigen tekst** als u voor die taal een eigen tekst bewaarde, anders **standaardtekst** |
 | Afzender | het adres waarvan de mail vertrekt — zie [Mailafzenders](mailafzenders.md) |
@@ -104,6 +106,8 @@ geweigerd. CleanOps noemt ze dan.
 | **Afzender** | het adres waarvan deze mail vertrekt. Leeg: het standaardadres van ADM One. |
 | **Cc** | adressen die bij elke mail van deze soort een kopie krijgen, gescheiden door een puntkomma |
 | **Bcc** | idem, maar onzichtbaar voor de klant — bijvoorbeeld uw eigen archiefadres |
+
+Zolang u bij **Factuur, al betaald** niets bewaarde, gelden de afzender en de kopieën van **Factuur**.
 
 ## Het journaal
 

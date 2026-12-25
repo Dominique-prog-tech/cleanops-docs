@@ -45,7 +45,7 @@ De bonnen staan per chauffeur, dan per dag, en binnen de dag in dezelfde volgord
 | Werk | De omschrijving van het werk, de geschatte hoeveelheid in m³ als die ingevuld is, de instructies en het materiaal van de werkorder. |
 | Labels | *eerst bellen* (als er nog niet teruggebeld is), *attest vereist*, *groot werk*, *cameraverslag*, *RWZI*, het voertuig en elke [collega](werkorders.md#collegas) met **+** voor zijn naam. |
 | Start, Einde, Notities | Vakken die de chauffeur met de hand invult. Staat het start- of einduur al op de werkorder, dan staat het op de lijn. |
-| Te innen, Ontvangen | Het bedrag van de werkorder **inclusief btw**, en een lijn voor wat de klant werkelijk betaalde. Staat er al een *bedrag uit het veld* op de werkorder, dan staat het op de lijn. Kent CleanOps de btw-code niet, dan staat er het bedrag *excl. btw*, en dat staat er ook zo. |
+| Betaling | Betaalt de klant ter plaatse, dan staan er **Te innen**, het bedrag van de werkorder **inclusief btw**, en **Ontvangen**, een lijn voor wat hij werkelijk betaalde. Betaalt hij later, dan staat er **Op factuur**, zonder bedrag. Heeft de werkorder nog geen bedrag, dan staat deze regel er niet. Staat er al een *bedrag uit het veld* op de werkorder, dan staat het op de lijn. Kent CleanOps de btw-code niet, dan staat er het bedrag *excl. btw*, en dat staat er ook zo. |
 
 ## Afdrukken
 

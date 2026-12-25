@@ -17,6 +17,9 @@ e-factuur via Peppol staat.
     Naam, adres, contact, btw-nummer, IBAN, BIC en logo vormen het **briefhoofd** van de facturen, creditnota's,
     offertes, rappelbrieven en attesten die u in CleanOps afdrukt of mailt — zie [Facturen](../facturen.md#afdrukken).
 
+    Naam, straat, postcode, gemeente en btw-nummer zijn **nodig om te factureren**, in Nederland ook het KvK-nummer. Ontbreekt er
+    een, dan boekt CleanOps geen factuur: zie [Uw eigen gegevens ontbreken](../facturatie.md#uw-eigen-gegevens-ontbreken).
+
     De **algemene voorwaarden** komen op een eigen blad achteraan elke factuur en offerte — zie
     [Algemene voorwaarden](#algemene-voorwaarden).
 
@@ -42,6 +45,9 @@ ingevuld. Per adres kiest u een ander land.
 
 Telefoon, e-mail en website. CleanOps controleert bij het bewaren of een ingevuld nummer en e-mailadres geldig
 zijn. Leeg laten mag; half ingevuld niet.
+
+Antwoordt een klant op een mail waarvoor u geen eigen [afzender](mailafzenders.md) koos, dan komt zijn antwoord op dit e-mailadres
+toe. Staat er geen, dan bereikt dat antwoord u niet; het mailvenster en de facturatie zeggen dat in het oranje.
 
 ## Fiscaal en bank
 

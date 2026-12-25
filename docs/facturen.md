@@ -77,6 +77,9 @@ materiaallevering.
    volgens de betalingstermijn van de klant en een gestructureerde mededeling, en komt in [Openstaande posten](openstaande-posten.md).
    Ze opent meteen.
 
+Staat er bovenaan in het rood **U kunt nog geen factuur boeken.**, dan ontbreken er gegevens van uw eigen bedrijf. Zie
+[Uw eigen gegevens ontbreken](facturatie.md#uw-eigen-gegevens-ontbreken).
+
 ![Het scherm Nieuwe factuur voor Camping Zonnedal met een Koptekst, twee vrije Lijnen en de totalen, met de knop Factuur boeken](images/factuur-nieuw.png "Nieuwe factuur")
 
 Staat er iets niet goed, bijvoorbeeld een lijn zonder btw-code, dan zegt het scherm wat er ontbreekt en wordt er niets geboekt.
@@ -180,7 +183,8 @@ niet vervangt. Een factuur die via Peppol vertrok, blijft op *Peppol* staan; de 
 - **Bcc** — een onzichtbare kopie, bijvoorbeeld voor uw eigen archief.
 - **Onderwerp** en **Bericht** — de mailtekst voor een factuur of creditnota, in de taal van de factuur, met het nummer, het
   bedrag, de vervaldag en de gestructureerde mededeling ingevuld. U stelt die tekst in bij [Mailteksten](beheer/mailteksten.md);
-  hier past u ze aan voor deze ene mail.
+  hier past u ze aan voor deze ene mail. Staat er op de factuur niets meer open, dan staat de tekst **Factuur, al betaald** klaar,
+  die geen betaling vraagt. Is er al een deel betaald, dan waarschuwt het venster: pas het bedrag in de tekst dan aan.
 - Onderaan staan de **Bijlage** (de factuur als PDF) en de **Afzender** (zie [Mailafzenders](beheer/mailafzenders.md)). Met **Bekijken** naast de bijlage opent u ze in een afdrukvoorbeeld; wat u in het venster al aanpaste, blijft staan.
   Rechts bovenaan opent **Klantfiche ↗** de fiche van de klant in een nieuw tabblad.
 - **Attesten** — draagt de factuur werkorders met een [attest](attesten.md), dan staan die attesten eronder om aan te vinken.
@@ -200,6 +204,9 @@ meer heropend worden. Vertrok ze eerder via Peppol, dan blijft er *Peppol* staan
 
 Heeft de klant geen e-mailadres, dan zegt het venster dat: vul zelf een adres in. Blijft een gegeven leeg voor deze factuur,
 bijvoorbeeld de vervaldag van een oude factuur, dan noemt het venster welk. Kijk die zin dan na vóór u verstuurt.
+
+Staat er in het oranje **Antwoorden komen niet bij u aan.**, dan heeft de mail geen eigen afzender en staat er geen e-mailadres op uw
+[bedrijfsfiche](beheer/bedrijfsfiche.md#contact). Vul daar een adres in. Versturen kan ook zonder.
 
 Een factuur die al verstuurd is, kunt u opnieuw mailen; CleanOps vraagt eerst of u dat wilt. In het **Afdrukvoorbeeld** stuurt
 **Doorsturen per mail** dezelfde factuur door via hetzelfde venster.

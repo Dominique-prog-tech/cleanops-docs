@@ -18,6 +18,10 @@ dans une facture électronique via Peppol.
     notes de crédit, devis, lettres de rappel et attestations que vous imprimez ou envoyez par e-mail dans CleanOps —
     voir [Factures](../facturen.fr.md#imprimer).
 
+    Le nom, la rue, le code postal, la commune et le numéro de TVA sont **nécessaires pour facturer**, aux Pays-Bas aussi le numéro KvK.
+    S'il en manque un, CleanOps ne comptabilise pas de facture : voir
+    [Vos propres données manquent](../facturatie.fr.md#vos-propres-donnees-manquent).
+
     Les **conditions générales** figurent sur une page à part à la fin de chaque facture et de chaque devis — voir
     [Conditions générales](#conditions-generales).
 
@@ -43,6 +47,9 @@ planning, il est déjà rempli. Pour chaque adresse, vous choisissez un autre pa
 
 Téléphone, e-mail et site web. Lors de l'enregistrement, CleanOps vérifie qu'un numéro et une adresse e-mail
 saisis sont valides. Les laisser vides est permis ; les remplir à moitié ne l'est pas.
+
+Si un client répond à un e-mail pour lequel vous n'avez pas choisi d'[expéditeur](mailafzenders.fr.md) propre, sa réponse arrive à cette
+adresse e-mail. S'il n'y en a pas, cette réponse ne vous parvient pas ; la fenêtre d'envoi et la facturation l'indiquent en orange.
 
 ## Données fiscales et bancaires
 

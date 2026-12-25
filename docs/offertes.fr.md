@@ -18,7 +18,7 @@ devis.
 
 | Colonne | Contenu |
 |---|---|
-| N° | Le numéro du devis. La numérotation recommence à 1 chaque année. |
+| N° | Le numéro du devis. La numérotation recommence à 1 chaque année. Les devis de l'année la plus récente figurent en haut. |
 | Version | La version du devis. |
 | Date, Validité | La date du devis et jusqu'à quand il est valable (sur la fiche : **Valable jusqu'au**). |
 | Client, Description | Pour qui, et à quel sujet. |
@@ -122,12 +122,12 @@ et **Dupliquer…** se trouvent sous **Plus…** en bas de la fiche, pour que le
 | Statut… | Change le statut, par exemple en **Accepté** ou **Perdu**, sans ouvrir le devis pour le modifier. |
 | Envoyer par e-mail… | Envoie le devis au client avec le PDF — voir [Envoyer par e-mail](#envoyer-par-e-mail). |
 | Envoyer un rappel… | Remplace **Envoyer par e-mail…** tant que le devis est **Envoyé**. Renvoie le devis avec le texte de rappel — voir [Un rappel](#un-rappel). |
-| Créer un ordre de travail | Crée un ordre de travail à l'adresse du client, avec la description et les lignes du devis comme travail et le montant hors TVA. Les pièces jointes du devis sont reprises. Le devis passe à **Accepté**. Si un ordre de travail a déjà été créé à partir de ce devis, le nouveau ne reçoit pas de montant et CleanOps l'indique. |
+| Créer un ordre de travail | Crée un ordre de travail à l'adresse du client, avec la description et les lignes du devis comme travail et le montant hors TVA. Les pièces jointes du devis sont reprises. Le devis passe à **Accepté**. Si le devis a des lignes avec des codes TVA différents, par exemple 6 % et 21 %, l'ordre de travail contient une ligne par code TVA, chacune avec son propre montant. Si un ordre de travail a déjà été créé à partir de ce devis, le nouveau ne reçoit pas de montant et CleanOps l'indique ; avec des codes TVA différents, vous choisissez alors aussi le code TVA vous-même. |
 | Devis en ligne… | Met le devis sur une page où le client l'accepte ou le refuse — voir [Faire accepter en ligne](#faire-accepter-en-ligne). |
 | Facture d'acompte | Uniquement sur un devis **accepté**, si vous pouvez facturer. Un pourcentage ou un montant hors TVA, réparti sur les taux de TVA du devis — la fenêtre montre la répartition avant la création. La facturation propose cet acompte pour le travail de ce devis ; voir [Facturation](facturatie.fr.md#un-acompte-sur-un-devis). |
 | Dupliquer… | Crée un nouveau devis avec son propre numéro à partir de celui-ci, pour le même client ou un autre. Les lignes, la description et les remarques pour le client sont reprises ; la référence et la remarque interne non. Le doublon porte votre nom comme utilisateur. |
 | Aperçu | Affiche le devis en PDF, dans la langue du client. **Télécharger** l'enregistre. À la fin figurent, sur une page à part, les conditions générales de la [fiche d'entreprise](beheer/bedrijfsfiche.fr.md#conditions-generales) dans la langue du devis — si elles y sont remplies. L'aperçu montre le devis enregistré : si vous avez modifié quelque chose qui n'est pas encore enregistré, CleanOps demande d'abord si vous voulez enregistrer, puis affiche l'aperçu. Pour un devis déjà envoyé au client, cette question enregistre dans une **nouvelle version** ; pour écraser la version, annulez et utilisez **Écraser la version**. |
-| Supprimer | Déplace le devis vers la [corbeille](beheer/prullenbak.fr.md), après confirmation. |
+| Supprimer | Déplace le devis vers la [corbeille](beheer/prullenbak.fr.md), après confirmation. S'il est en ligne, CleanOps retire aussi le lien. |
 
 ### Le statut
 
@@ -253,6 +253,18 @@ Si vous créez une nouvelle version d'un devis en ligne, le lien affiche encore 
 quelle version est en ligne. Cliquez sur **Présenter à nouveau** : la nouvelle version vient derrière le même lien, et le
 client n'a pas besoin d'un nouveau lien.
 
+### Modifier le devis alors qu'il est en ligne
+
+Si vous modifiez le devis lui-même, par exemple un prix, avec **Écraser la version**, le client voit encore le contenu précédent derrière
+le lien. En haut du devis figure alors en orange : *Ce devis a changé depuis sa mise en ligne. Derrière le lien, le client voit encore le
+contenu précédent, pour 1.000,00 € TVA comprise.* La fenêtre d'envoi par e-mail dit la même chose.
+
+Cliquez sur **Présenter à nouveau…** et présentez le devis à nouveau : le même lien affiche alors le nouveau contenu. Si vous ne le faites
+pas et que le client répond entre-temps, CleanOps conserve sa réponse, mais le statut du devis ne change pas : le client a vu autre chose
+que ce qui figure maintenant.
+
+Une remarque interne ou une autre date de suivi ne compte pas comme une modification : le client ne la voit pas.
+
 ### Retirer
 
 **Retirer** met le devis hors ligne. Le client ne peut alors plus l'accepter ni le refuser ; qui ouvre le lien reçoit un
@@ -276,10 +288,10 @@ l'adresse IP et le navigateur, le texte d'accord, le titre et le montant tels qu
 
 ![Le devis de Tuincentrum De Linde avec en haut, en vert : Accepté en ligne par Els Peeters, avec la date et l'heure](images/offerte-online-aanvaard-fr.png "Accepté en ligne")
 
-!!! warning "Un message jaune : la réponse n'a pas été appliquée"
+!!! warning "Un message orange : la réponse n'a pas été appliquée"
     Parfois, CleanOps ne peut pas appliquer la réponse au devis, par exemple parce que vous l'avez entre-temps mis vous-même
-    sur **Accepté** ou **Perdu**, que vous avez retiré le lien, ou qu'il existe une version plus récente qui n'est pas
-    encore en ligne. La réponse figure alors en jaune en haut du devis, avec la raison, et le statut ne change pas. Le
+    sur **Accepté** ou **Perdu**, que vous avez retiré le lien, que vous avez modifié le devis sans le présenter à nouveau, ou
+    qu'il existe une version plus récente qui n'est pas encore en ligne. La réponse figure alors en orange en haut du devis, avec la raison, et le statut ne change pas. Le
     client a pourtant vu « Merci » et pense que c'est réglé : contactez-le.
 
 ## Travaux supplémentaires de l'app
@@ -311,7 +323,7 @@ Vous consultez une version plus ancienne, ou vous n'avez pas le droit de modifie
 Vous consultez une version antérieure, ou vous n'avez pas le droit de modifier les devis.
 
 **Le client dit qu'il a accepté, mais le devis est toujours Envoyé.**
-Regardez en haut du devis. S'il y a un message jaune, la réponse n'a pas été appliquée ; la raison y figure. S'il n'y a
+Regardez en haut du devis. S'il y a un message orange, la réponse n'a pas été appliquée ; la raison y figure. S'il n'y a
 rien, aucune réponse n'est arrivée : le client a peut-être fermé la page avant de cliquer sur **Accepter le devis**.
 
 **Il est écrit « Pas encore ouvert » : le client n'a-t-il pas reçu l'e-mail ?**

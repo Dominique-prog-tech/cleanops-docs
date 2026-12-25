@@ -37,7 +37,7 @@ Sous la barre d'outils figure le **total** : le nombre d'ordres et le chiffre d'
 | Collaborateur ou Véhicule | qui a fait le travail ou avec quoi |
 | Ordres | combien d'ordres de travail ont été exécutés sur la période |
 | Chiffre d'affaires HTVA | la somme des montants de ces ordres, hors TVA |
-| Sans montant | combien de ces ordres n'ont pas de montant — ils comptent pour 0 |
+| Sans montant | combien de ces ordres n'ont pas de montant, ou ont un tarif dont le prix n'est pas encore rempli — ils comptent pour 0 |
 
 La liste est triée par chiffre d'affaires, le plus élevé d'abord.
 

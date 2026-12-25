@@ -12,6 +12,8 @@ document, en néerlandais et en français.
 CleanOps utilise les textes lorsque vous envoyez par e-mail :
 
 - **Facture** et **Note de crédit** — avec **Envoyer par e-mail…** sur la facture (voir [Factures](../facturen.fr.md)) ;
+- **Facture déjà payée** — à la place de **Facture** lorsque plus rien n'est ouvert sur la facture, par exemple parce que le client
+  a payé sur place. Ce texte ne demande pas de paiement ;
 - **Devis** et **Rappel de devis** — avec **Envoyer par e-mail…** et **Envoyer un rappel…** sur le devis (voir
   [Devis](../offertes.fr.md)) ;
 - **Premier rappel**, **Deuxième rappel** et **Dernier rappel** — avec **Rappel par e-mail…** dans Postes ouverts, selon le
@@ -33,7 +35,7 @@ Cliquez en bas du menu sur **Administration**, puis sur la tuile **Textes d'e-ma
 
 | Colonne | Ce que c'est |
 |---|---|
-| Type | le document auquel le texte sert : facture, note de crédit, devis, rappel de devis, rappel 1 à 3, attestation, rapport caméra, bon de livraison signé, suivi de contrat |
+| Type | le document auquel le texte sert : facture, facture déjà payée, note de crédit, devis, rappel de devis, rappel 1 à 3, attestation, rapport caméra, bon de livraison signé, suivi de contrat |
 | Objet | l'objet de l'e-mail, dans la langue de l'écran |
 | Nederlands, Français | **texte propre** si vous avez enregistré un texte propre pour cette langue, sinon **texte standard** |
 | Expéditeur | l'adresse depuis laquelle l'e-mail part — voir [Expéditeurs](mailafzenders.fr.md) |
@@ -109,6 +111,8 @@ l'enregistrement. CleanOps la nomme.
 | **Expéditeur** | l'adresse depuis laquelle cet e-mail part. Vide : l'adresse standard d'ADM One. |
 | **Cc** | des adresses qui reçoivent une copie de chaque e-mail de ce type, séparées par un point-virgule |
 | **Cci** | idem, mais invisibles pour le client — par exemple votre propre adresse d'archive |
+
+Tant que vous n'avez rien enregistré pour **Facture déjà payée**, l'expéditeur et les copies de **Facture** s'appliquent.
 
 ## Le journal
 

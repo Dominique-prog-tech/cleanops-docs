@@ -17,7 +17,7 @@ Klik links in het menu, onder **Verkoop**, op **Offertes**. De lijst toont stand
 
 | Kolom | Wat erin staat |
 |---|---|
-| Nr | Het offertenummer. De nummering begint elk jaar opnieuw bij 1. |
+| Nr | Het offertenummer. De nummering begint elk jaar opnieuw bij 1. De offertes van het jongste jaar staan bovenaan. |
 | Versie | Welke versie van de offerte dit is. |
 | Datum, Geldig tot | De offertedatum en tot wanneer de offerte geldt. |
 | Klant, Omschrijving | Voor wie, en waarover. |
@@ -120,12 +120,12 @@ staan onder **Meer…** onderaan de fiche, zodat de knoppen op één rij blijven
 | Status… | Zet de status, bijvoorbeeld op **Aanvaard** of **Verloren**, zonder de offerte te openen voor wijzigingen. |
 | Mailen… | Mailt de offerte met de PDF naar de klant — zie [Mailen](#mailen). |
 | Herinnering mailen… | Staat er in de plaats van **Mailen…** zolang de offerte op **Verstuurd** staat. Mailt de offerte opnieuw, met de herinneringstekst — zie [Een herinnering](#een-herinnering). |
-| Werkorder maken | Maakt een werkorder op het adres van de klant, met de omschrijving en de lijnen van de offerte als werk en het bedrag zonder btw. De bijlagen van de offerte gaan mee. De offerte komt op **Aanvaard**. Is er al een werkorder uit deze offerte gemaakt, dan krijgt de nieuwe geen bedrag en zegt CleanOps dat. |
+| Werkorder maken | Maakt een werkorder op het adres van de klant, met de omschrijving en de lijnen van de offerte als werk en het bedrag zonder btw. De bijlagen van de offerte gaan mee. De offerte komt op **Aanvaard**. Heeft de offerte lijnen met verschillende btw-codes, bijvoorbeeld 6 % en 21 %, dan staat er één lijn per btw-code op de werkorder, elk met haar eigen bedrag. Is er al een werkorder uit deze offerte gemaakt, dan krijgt de nieuwe geen bedrag en zegt CleanOps dat; bij verschillende btw-codes kiest u dan ook de btw-code zelf. |
 | Offerte online… | Zet de offerte op een pagina waar de klant ze aanvaardt of weigert — zie [Online laten aanvaarden](#online-laten-aanvaarden). |
 | Voorschotfactuur | Enkel op een **aanvaarde** offerte, als u mag factureren. Een percentage of een bedrag zonder btw, verdeeld over de btw-tarieven van de offerte — het venster toont de verdeling vóór u aanmaakt. De facturatie stelt dit voorschot voor bij het werk van deze offerte; zie [Facturatie](facturatie.md#een-voorschot-op-een-offerte). |
 | Dupliceren… | Maakt een nieuwe offerte met een eigen nummer op basis van deze, voor dezelfde of een andere klant. De lijnen, de omschrijving en de opmerkingen voor de klant gaan mee; de referentie en de interne opmerking niet. U staat als gebruiker op het duplicaat. |
 | Afdrukvoorbeeld | Toont de offerte als PDF, in de taal van de klant. **Downloaden** bewaart ze. Achteraan staan, op een eigen blad, de algemene voorwaarden uit de [bedrijfsfiche](beheer/bedrijfsfiche.md#algemene-voorwaarden) in de taal van de offerte — als ze daar ingevuld zijn. Het voorbeeld toont de bewaarde offerte: hebt u iets gewijzigd dat nog niet bewaard is, dan vraagt CleanOps eerst of u wilt bewaren, en toont daarna het voorbeeld. Bij een offerte die al naar de klant is, bewaart die vraag in een **nieuwe versie**; wilt u de versie overschrijven, annuleer dan en gebruik **Versie overschrijven**. |
-| Verwijderen | Verplaatst de offerte naar de [prullenbak](beheer/prullenbak.md), na een bevestiging. |
+| Verwijderen | Verplaatst de offerte naar de [prullenbak](beheer/prullenbak.md), na een bevestiging. Staat ze online, dan trekt CleanOps ook de link in. |
 
 ### De status
 
@@ -246,6 +246,17 @@ Maakt u een nieuwe versie van een offerte die online staat, dan toont de link no
 versie online staat. Klik op **Opnieuw voorleggen**: de nieuwe versie komt achter dezelfde link, en de klant hoeft geen
 nieuwe link te krijgen.
 
+### De offerte wijzigen terwijl ze online staat
+
+Wijzigt u de offerte zelf, bijvoorbeeld een prijs, met **Versie overschrijven**, dan ziet de klant achter de link nog de vorige inhoud.
+Bovenaan de offerte staat dan in het oranje: *Deze offerte is gewijzigd sinds ze online staat. Achter de link ziet de klant nog de vorige
+inhoud, voor € 1.000,00 incl. btw.* Het mailvenster zegt hetzelfde.
+
+Klik op **Opnieuw voorleggen…** en leg de offerte opnieuw voor: dezelfde link toont dan de nieuwe inhoud. Doet u dat niet en antwoordt de
+klant intussen, dan bewaart CleanOps zijn antwoord, maar verandert de status van de offerte niet: hij zag iets anders dan wat er nu staat.
+
+Een interne opmerking of een andere opvolgdatum telt niet als wijziging: die ziet de klant niet.
+
 ### Intrekken
 
 Met **Intrekken** haalt u de offerte offline. De klant kan ze dan niet meer aanvaarden of weigeren; wie de link opent,
@@ -268,10 +279,10 @@ IP-adres en de browser, de akkoordtekst, de titel en het bedrag zoals hij ze zag
 
 ![De offerte van Tuincentrum De Linde met bovenaan in het groen: Online aanvaard door Els Peeters, met datum en uur](images/offerte-online-aanvaard.png "Online aanvaard")
 
-!!! warning "Een gele melding: het antwoord werd niet toegepast"
+!!! warning "Een oranje melding: het antwoord werd niet toegepast"
     Soms kan CleanOps het antwoord niet op de offerte zetten, bijvoorbeeld omdat u ze intussen zelf op **Aanvaard** of
-    **Verloren** zette, de link introk, of er een nieuwere versie bestaat die nog niet online staat. Dan staat het antwoord
-    in het geel bovenaan de offerte, met de reden, en verandert de status niet. De klant zag wel "Bedankt" en denkt dat het
+    **Verloren** zette, de link introk, de offerte wijzigde zonder ze opnieuw voor te leggen, of er een nieuwere versie bestaat
+    die nog niet online staat. Dan staat het antwoord in het oranje bovenaan de offerte, met de reden, en verandert de status niet. De klant zag wel "Bedankt" en denkt dat het
     geregeld is: neem contact met hem op.
 
 ## Meerwerk uit de app
@@ -303,7 +314,7 @@ offerte op **Verstuurd** **Herinnering mailen…**, anders **Mailen…**.
 U bekijkt een oudere versie, of u hebt niet het recht om offertes te bewerken.
 
 **De klant zegt dat hij aanvaard heeft, maar de offerte staat nog op Verstuurd.**
-Kijk bovenaan de offerte. Staat er een gele melding, dan werd het antwoord niet toegepast; de reden staat erbij. Staat er
+Kijk bovenaan de offerte. Staat er een oranje melding, dan werd het antwoord niet toegepast; de reden staat erbij. Staat er
 niets, dan kwam er geen antwoord binnen: misschien sloot de klant de pagina vóór hij op **Offerte aanvaarden** klikte.
 
 **Staat er "Nog niet geopend", heeft de klant de mail dan niet gekregen?**

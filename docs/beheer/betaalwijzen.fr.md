@@ -43,9 +43,12 @@ Cliquez sur **Nouveau mode**, ou double-cliquez sur une ligne existante.
 | **Afficher un code QR de paiement dans l'application** | à cocher si le collaborateur montre au client, sur place, un code QR à payer avec son app bancaire (voir ci-dessous) ; pas avec **payé sur place** |
 
 !!! note "Ce que fait « payé sur place »"
-    À la comptabilisation de la facture, CleanOps enregistre directement le paiement dans le journal choisi, pour le montant total,
-    au jour de l'intervention. La facture est alors payée : elle ne demande pas de virement et n'arrive jamais dans les rappels.
-    L'impression et la facture électronique indiquent **Payé via Payconiq** (ou le nom de votre mode de paiement).
+    À la comptabilisation de la facture, CleanOps enregistre directement le paiement dans le journal choisi, au jour de
+    l'intervention. La facture est alors payée : elle ne demande pas de virement et n'arrive pas dans les rappels. L'impression et la
+    facture électronique indiquent **Payé via Payconiq** (ou le nom de votre mode de paiement).
+
+    Si le collaborateur a noté un montant inférieur à la facture, vous choisissez lors de la facturation d'enregistrer le montant reçu
+    ou le montant total. Voir [Moins ou plus reçu](../facturatie.fr.md#moins-ou-plus-recu).
 
 Seul un journal **financier** peut être choisi (voir [Journaux](dagboeken.fr.md)).
 
