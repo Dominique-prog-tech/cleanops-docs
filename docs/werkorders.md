@@ -69,7 +69,7 @@ klik dan op **Staat hij er niet bij? Nieuwe klant:**; na het bewaren gaat u verd
 | Veld | Toelichting |
 |---|---|
 | Uitvoeringsadres | Het hoofdadres van de klant of een van zijn uitvoeringsadressen. Heeft de klant precies één uitvoeringsadres, dan staat dat al gekozen (ook bij een werkorder uit een offerte). De werkinstructie, het materiaal en de opmerkingen van het adres komen op de werkorder. Staat het adres er nog niet, klik dan op **Nieuw uitvoeringsadres**; met **Adres openen** past u het gekozen adres aan. Na **Bewaren** keert u terug, met dat adres gekozen en alles wat u al invulde. Lopen er op het gekozen adres contracten, dan noemt een melding ze; hoort de opdracht bij een contract, koppel ze dan na het bewaren met **Koppelen…** op de fiche. **Historiek…** toont de vorige werkorders op dat adres; met **Invoegen** komen de instructies, het materiaal en de interne opmerking van de gekozen werkorder achter wat er al staat. |
-| Uit te voeren | De dag waarop het werk moet gebeuren. Ligt die dag al achter u, dan vraagt CleanOps bij **Bewaren** eerst *Toch bewaren?* — werk achteraf inboeken mag. |
+| Uit te voeren | De dag waarop het werk moet gebeuren. Ligt die dag al achter u, dan vraagt CleanOps bij **Bewaren** eerst *Toch bewaren?* — werk achteraf inboeken mag. Is het een feestdag of een sluitingsdag, dan staat dat eronder. |
 | Werf (naam) | Een herkenbare naam voor de plaats, hoogstens 100 tekens. Kiest u een uitvoeringsadres, dan vult CleanOps hier straat en huisnummer in; u kunt die tekst aanpassen. |
 | Omschrijving * | Wat er moet gebeuren, hoogstens 150 tekens. Kiest u een tarief terwijl het veld leeg is of nog de tekst van een vorig tarief draagt, dan vult CleanOps de omschrijving van het tarief in; u kunt ze aanpassen. Op de factuur staat bij een tarief de tarieftekst, zonder tarief deze omschrijving. |
 | Geschatte hoeveelheid (m³) | Hoeveel afvalwater u verwacht, bijvoorbeeld bij een grote put: zo ziet de planner of er nog plaats is in de tank. Het hoeft niet: vul het enkel in als het afwijkt van wat gewoon is. U ziet het op de [planning](planning.md), op de [werkbon](werkbonnen.md) en in de mobiele app. **Het komt niet op de factuur**: wat u factureert, staat bij **Aantal** in het blok Facturatie van de fiche. |
@@ -121,7 +121,7 @@ onderaan (zie [Facturatie](#facturatie)).
 | Status | Volgt uit de datums, u kiest hem niet zelf. Zie [de status](#de-status). |
 | Medewerker, Collega's, Voertuig | Wie het werk doet, wie er mee gaat (zie [Collega's](#collegas)) en met welk voertuig. Is de medewerker afwezig op de geplande dag, dan staat er een melding onder zijn naam. Kiest u een medewerker met een vast voertuig, dan komt dat voertuig erop als het vak leeg was of nog het voertuig van de vorige medewerker droeg; een voertuig dat u zelf koos, blijft staan. Koos u op het planbord een [voertuig van de dag](planning.md#het-voertuig-van-de-dag), dan geldt dat in plaats van het vaste. Hetzelfde gebeurt op het planbord en bij de werkorders van een contract. |
 | Uit te voeren | Verzet u deze datum, dan schuift **Gepland** mee — zolang de werkorder niet uitgevoerd is. |
-| Gepland, Uitgevoerd | De dag waarop het werk gepland staat en de dag waarop het gedaan is. Verzet u **Gepland** naar een dag die al voorbij is, dan vraagt CleanOps bij **Bewaren** eerst *Toch bewaren?*. |
+| Gepland, Uitgevoerd | De dag waarop het werk gepland staat en de dag waarop het gedaan is. Verzet u **Gepland** naar een dag die al voorbij is, dan vraagt CleanOps bij **Bewaren** eerst *Toch bewaren?*. Valt het werk op een feestdag of een sluitingsdag, dan staat dat onder **Gepland** tot het uitgevoerd is. |
 | Tijdsdeel | Eerste werk, Voormiddag, Namiddag, Volledige dag of Anders. Bij **Anders** verschijnt een uurafspraak: *vóór*, *tussen*, *na* of *om* een uur. Enkel bij *tussen* staat er een tweede uur (**Tot**); *om* is een vast uur, bijvoorbeeld *Om 10:00*. Met **2 uur** en **3 uur** maakt u van het ingevulde uur een tijdsslot: van *9:00* wordt het *tussen 9:00 en 11:00*. Het tweede uur moet na het eerste liggen. Kiest u daarna een ander tijdsdeel, dan vervalt het afgesproken uur. Het tijdsdeel bepaalt de [volgorde in de planning](planning.md#de-volgorde-in-een-dag). |
 | Start-uur, Eind-uur | Wanneer het werk werkelijk begon en eindigde. Een eind-uur vóór het start-uur wordt geweigerd. |
 | Voorziene tijd (uur) | Hoelang het werk normaal duurt, zoals bij een nieuwe werkorder. De weergave [Uren](planning.md#uren) van het planbord rekent ermee; in de andere weergaven ziet u ze als u de kaart aanwijst. |
@@ -167,6 +167,7 @@ Zo werkt een collega door in de rest van CleanOps:
 |---|---|
 | Planbord | In de rij van de collega staat op die dag een kaart **mee met** en de naam van de medewerker. Zie [Collega's op het bord](planning.md#collegas-op-het-bord). |
 | App | De collega ziet de werkorder in zijn [planning van de dag](app/planning.md) en noteert er zijn eigen uren op. Het voorstel van de [uren](app/werkorder.md#uren-en-starttarief) telt de tijd van iedereen samen. |
+| Planningslijst en afdruk | Onder de medewerker staat wie er meegaat, en wie op een collega filtert, vindt de werkorder ook. |
 | Werkbon | Elke collega staat erop met een label **+** en zijn naam. |
 | Verlof | Boekt u verlof voor een collega, dan telt CleanOps ook de werkorders waar hij collega is. |
 | Werkorderlijst | Met **Zoeken** op de code van een medewerker vindt u ook de werkorders waar hij collega was. De kolom **Collega's** zet u erbij met de kolomkiezer. |
@@ -352,7 +353,7 @@ teller** naast.
 ![Het tabblad Tijd (2) op een werkorder: bovenaan Werken en Verplaatsing, daaronder een verplaatsing en een registratie Met de hand met de omschrijving Teller vergeten te stoppen, en de knop Tijd toevoegen](images/werkorder-tijd.png "Het tabblad Tijd")
 
 Met **Tijd toevoegen** geeft u tijd in voor een medewerker: de medewerker, de soort, de datum, **Van**, **Tot** en de
-pauze. Dubbelklik op een registratie om ze recht te zetten. In dat venster stopt **Teller stoppen** een teller die de
+pauze. De medewerker en de dag van de werkorder staan al ingevuld; pas ze aan als dat nodig is. Dubbelklik op een registratie om ze recht te zetten. In dat venster stopt **Teller stoppen** een teller die de
 medewerker vergat te stoppen, en haalt **Verwijderen** de registratie weg.
 
 CleanOps weigert tijd in de toekomst, een registratie van meer dan 16 uur, en tijd die overlapt met andere tijd van

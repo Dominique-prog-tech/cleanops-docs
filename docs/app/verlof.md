@@ -54,7 +54,7 @@ Dan houdt uw bedrijf het verlof niet in CleanOps bij: de functie Verlof staat ui
 [Platformbeheer › Functies](../beheer/functies.md).
 
 **De app weigert de aanvraag: er staat al verlof of een aanvraag in die periode.**
-Voor dezelfde dagen kan er maar één verlof of één wachtende aanvraag zijn. Kies andere dagen, of trek de wachtende aanvraag
+Voor dezelfde dagen kan er maar één verlof of één wachtende aanvraag zijn. Twee halve dagen op dezelfde dag kunnen wel. Kies andere dagen, of trek de wachtende aanvraag
 eerst in.
 
 **Het aantal dagen verschilt na het goedkeuren.**

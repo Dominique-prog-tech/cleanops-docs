@@ -35,10 +35,19 @@ Double-cliquez sur une demande. La fenêtre montre la période, les jours de con
 
 ![La fenêtre Demande de congé de Julien Lambert : la période, les jours de congé, demandé le et la remarque, avec en dessous la description du congé et la raison en cas de refus, et les boutons Approuver, Refuser et Annuler](images/verlofaanvraag-venster-fr.png "Demande de congé")
 
+Avant de décider, regardez deux choses que la fenêtre ajoute :
+
+- **Solde après approbation** : combien de jours de congé il reste au collaborateur cette année-là. En rouge : il lui en manque. Vous le
+  voyez pour le type Congé, avec le droit sur les soldes de congés et si des jours sont attribués pour cette année.
+- **Travail durant cette période** : si le collaborateur figure sur des ordres ouverts ou dans une équipe, un message indique combien.
+  **Voir le travail** ouvre la liste du planning de ces jours dans un nouvel onglet. Vous pouvez approuver, mais le travail ne se déplace pas tout seul.
+
+Vous décidez ensuite :
+
 - **Approuver** enregistre le congé, comme dans l'onglet [Congés](medewerkers.fr.md#longlet-conges) du collaborateur. Il
   apparaît aussitôt dans le [planning](planning.fr.md), les [Équipes](ploegen.fr.md), l'[agenda des congés](verlofkalender.fr.md)
   et les [Soldes de congés](verlofsaldi.fr.md). Sous **Description du congé**, vous trouvez la remarque du collaborateur, ou
-  sinon le type ; adaptez-la si vous le souhaitez. CleanOps recalcule les jours de congé, avec les jours fériés et le régime
+  sinon le type ; adaptez-la si vous le souhaitez, ou laissez-la vide. CleanOps recalcule les jours de congé, avec les jours fériés et le régime
   de travail d'aujourd'hui.
 - **Refuser** demande une **Raison**. Écrivez-la pour le collaborateur : il la lit dans l'application.
 

@@ -26,7 +26,8 @@ par le collaborateur* et *Réservé deux fois*.
   [jours fériés](beheer/feestdagen.fr.md). Ce jour est gris pour tout le monde.
 - **Les hachures** (*Jour non presté par le collaborateur*) signalent un jour où ce collaborateur-là ne travaille pas selon
   son régime de travail, par exemple le mercredi libre de quelqu'un qui travaille quatre jours.
-- **Un bord rouge avec un 2** (*Réservé deux fois*) signifie que deux périodes de congé sont réservées pour ce jour. Ouvrez-les et corrigez.
+- **Un bord rouge avec un 2** (*Réservé deux fois*) signifie que deux périodes de congé sont réservées pour ce jour. Ouvrez-les et corrigez :
+  un clic ouvre la première, un nouveau clic la suivante. Deux demi-journées le même jour ne sont pas une double réservation : la case est entièrement colorée.
 - **Absents**, en bas, compte par jour les collaborateurs absents un jour où ils travaillent.
 - **Jours**, à droite, compte par collaborateur les jours prestés avec une absence dans le mois affiché. Ce nombre vient du
   calendrier ; le solde de congés figure dans [Soldes de congés](verlofsaldi.fr.md).
@@ -46,7 +47,7 @@ description.
 ![La fenêtre Réserver un congé pour Tom Verbeke après avoir fait glisser la souris sur quatre jours ouvrables, avec Du et Au remplis et les jours de congé comptés](images/verlofkalender-boeken-fr.png "Réserver un congé")
 
 La fenêtre est la même que sur la [fiche du collaborateur](medewerkers.fr.md#longlet-conges) : choisissez le type, indiquez
-une description et enregistrez. CleanOps compte les jours de congé selon le régime de travail et les jours fériés.
+éventuellement une description et enregistrez. CleanOps compte les jours de congé selon le régime de travail et les jours fériés.
 
 ## La liste
 

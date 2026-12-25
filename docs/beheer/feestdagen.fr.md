@@ -36,8 +36,8 @@ jour n'était pas un jour de travail.
 
 !!! note "L'année ne peut pas être chargée ?"
     Un message apparaît alors au-dessus de la liste, et vous ne voyez que vos propres jours de fermeture. Réessayez un
-    peu plus tard. Tant que les jours fériés ne peuvent pas être chargés, CleanOps refuse aussi d'encoder des congés :
-    sinon, un jour férié compterait comme jour de congé.
+    peu plus tard. Tant que les jours fériés ne peuvent pas être chargés, CleanOps refuse aussi d'encoder des congés,
+    et d'enregistrer un jour de fermeture sur des jours où un congé figure déjà : sinon, un jour férié compterait comme jour de congé.
 
 ### Jours de fermeture
 
@@ -52,6 +52,9 @@ Les jours de fermeture sont décidés par votre entreprise : un pont, la fermetu
 - **Supprimer** — ouvrez la ligne et cliquez sur **Supprimer**. Après confirmation, le jour de fermeture disparaît
   définitivement.
 
+S'il reste du travail ouvert ces jours-là, un message au-dessus de la liste indique après l'enregistrement combien d'ordres de travail
+sont concernés. **Voir dans le planning** les ouvre, pour que vous puissiez les déplacer. CleanOps ne déplace rien lui-même.
+
 ## Le journal
 
 À droite se trouve le **Journal**. L'onglet **Historique** montre qui a créé, modifié ou supprimé quel jour de
@@ -63,3 +66,4 @@ concerné.
 - **Congés** — pour une période de congé sur la [fiche collaborateur](../medewerkers.fr.md), CleanOps ne compte que
   les jours de travail du collaborateur, sans jours fériés ni jours de fermeture.
 - **Équipes** — le tableau des équipes colore le jour et en affiche le nom.
+- **Ordres de travail** — si vous planifiez un ordre un tel jour, CleanOps le signale. Vous pouvez enregistrer normalement.

@@ -51,6 +51,9 @@ Un nouveau contrat se crée depuis la fiche du [client](klanten.fr.md) : ouvrez 
 **Nouveau contrat**. Le contrat commence avec aujourd'hui comme date du contrat et date de début, et un rythme
 mensuel le premier du mois. Après **Enregistrer**, le nouveau contrat s'ouvre.
 
+Ou commencez dans cette liste : cliquez en haut à droite sur **Nouveau contrat** et cherchez le client par nom, téléphone ou numéro.
+S'il n'y figure pas, vous le créez aussitôt. **Annuler** sur le contrat vous ramène à la liste, avec vos filtres.
+
 ## La fiche du contrat
 
 En haut figurent le numéro du contrat et le client ; si le contrat est en pause, c'est indiqué. En dessous, trois
@@ -116,7 +119,7 @@ Sous les champs figurent l'**Exemple** et les **Prochains passages** (voir [Le r
 
 | Champ | Explication |
 |---|---|
-| En pause | Suspend le contrat : aucun ordre de travail ne s'ajoute tant que la case est cochée. |
+| En pause | Suspend le contrat : aucun ordre de travail ne s'ajoute tant que la case est cochée. Si des ordres sont déjà prêts, CleanOps demande à l'enregistrement ce qu'il faut en faire (voir [Si vous mettez le contrat en pause ou y mettez fin](#si-vous-mettez-le-contrat-en-pause-ou-y-mettez-fin)). |
 | Suivi le | La date à laquelle vous voulez revenir sur ce contrat. Vide : pas de suivi. |
 | Suivi | De quoi il s'agit, 500 caractères au maximum. Cette note est pour vous : elle ne figure ni sur un bon de travail ni dans un e-mail. |
 
@@ -192,6 +195,15 @@ Si vous modifiez le rythme d'un contrat qui a déjà des ordres de travail pour 
 après l'enregistrement s'il faut les recalculer : **Recalculer** ou **Laisser**. Seuls les ordres auxquels personne
 n'a touché entrent en ligne de compte. Un ordre exécuté, ou que quelqu'un a planifié ou modifié, reste toujours. Un
 ordre que le contrat a lui-même confié à son exécutant est bien recalculé, même s'il a reçu les pièces jointes du contrat.
+
+### Si vous mettez le contrat en pause ou y mettez fin
+
+S'il reste alors des ordres de travail prêts auxquels personne n'a touché, CleanOps demande après l'enregistrement ce qu'il faut en faire :
+
+- avec **En pause** : **Supprimer** ou **Laisser** ;
+- avec une autre **Fin** : **Adapter** ou **Laisser**. Adapter supprime les ordres qui tombent après ce jour.
+
+Les ordres exécutés, et ceux que quelqu'un a planifiés ou modifiés, restent toujours.
 
 ### L'onglet Ordres de travail
 

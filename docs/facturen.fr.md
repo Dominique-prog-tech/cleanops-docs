@@ -94,8 +94,8 @@ ligne porte une TVA de 6 %, la phrase d'attestation s'ajoute d'elle-même sous l
 ![Une facture de la démo : les données en haut, les Lignes dans une grille qui défile séparément et la Ventilation de la TVA en dessous](images/factuur-fiche-fr.png "Une facture")
 
 En haut figurent le client, les dates, le délai de paiement, la communication, la référence du client et les montants. En
-dessous, le **Texte d'en-tête** s'il y en a un, les **Lignes**, la **Ventilation de la TVA** et à côté les **Paiements** reçus (voir [Paiements](betalingen.fr.md)) : chaque
-grille défile séparément.
+dessous, le **Texte d'en-tête** s'il y en a un, les **Lignes**, la **Ventilation de la TVA** et à côté les **Paiements** reçus (voir [Paiements](betalingen.fr.md)) : vous voyez
+jusqu'à douze lignes à la fois ; au-delà, la grille défile séparément. Si tout ne tient pas sur votre écran, la fiche défile.
 En bas figure le **Texte de pied de page**, par exemple la phrase d'attestation à 6 %. En haut à droite se trouve l'onglet **Journal**, avec les
 **Pièces jointes**, les **E-mails** et l'**Historique**. Une ligne provenant d'un ordre de travail en porte le numéro ; une ligne libre n'en a pas.
 
@@ -108,8 +108,8 @@ Si le document est encore ouvert, **Saisir un paiement…** y saisit directement
 ### Imprimer
 
 **Aperçu** affiche la facture en PDF, dans la langue de la facture. **Télécharger** l'enregistre ; l'icône
-d'imprimante de la visionneuse l'imprime. Si la facture a déjà été envoyée, CleanOps vous demande d'abord si vous voulez quand
-même l'ouvrir.
+d'imprimante de la visionneuse l'imprime. Si la facture a déjà été envoyée, c'est indiqué au-dessus de l'aperçu, avec le mode
+d'envoi.
 
 ![L'Aperçu avant impression d'une facture avec l'en-tête, les lignes, la TVA, les totaux, la communication structurée et le QR de paiement](images/factuur-afdruk-fr.png "Impression")
 
@@ -246,7 +246,8 @@ l'e-mail. Tous les e-mails qui ne sont pas arrivés sont rassemblés dans [Courr
 
 ### Envoyé par courrier
 
-Si vous avez imprimé la facture et l'avez envoyée par la poste, choisissez **Plus… → Envoyé par courrier**. Dans la liste, elle figure
+Si vous avez imprimé la facture et l'avez envoyée par la poste, choisissez **Plus… → Envoyé par courrier…**. CleanOps demande
+d'abord si elle est vraiment partie, car ce choix ne peut pas être annulé : confirmez avec **Oui, par courrier**. Dans la liste, elle figure
 alors comme envoyée, ce choix disparaît, et la facture ne peut plus être rouverte. Si elle est partie auparavant par Peppol, *Peppol* reste
 affiché.
 

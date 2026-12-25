@@ -36,8 +36,8 @@ was geen werkdag.
 
 !!! note "Kan het jaar niet geladen worden?"
     Dan staat er een melding boven de lijst, en ziet u enkel uw eigen sluitingsdagen. Probeer het even later
-    opnieuw. Zolang de feestdagen niet geladen kunnen worden, weigert CleanOps ook verlof te boeken: anders zou een
-    feestdag als verlofdag meetellen.
+    opnieuw. Zolang de feestdagen niet geladen kunnen worden, weigert CleanOps ook verlof te boeken, en een sluitingsdag te
+    bewaren op dagen waar al verlof staat: anders zou een feestdag als verlofdag meetellen.
 
 ### Sluitingsdagen
 
@@ -51,6 +51,9 @@ Sluitingsdagen beslist uw bedrijf zelf: een brugdag, de collectieve sluiting, he
 - **Wijzigen** — dubbelklik op de rij.
 - **Verwijderen** — open de rij en klik op **Verwijderen**. Na een bevestiging is de sluitingsdag definitief weg.
 
+Staat er op die dagen nog open werk, dan zegt een melding boven de lijst na het bewaren hoeveel werkorders het zijn. Met **Bekijken in
+de planning** opent u ze, zodat u ze kunt verplaatsen. CleanOps verplaatst zelf niets.
+
 ## Het journaal
 
 Rechts staat het **Journaal**. Het tabblad **Logboek** toont wie welke sluitingsdag wanneer aanmaakte, wijzigde of
@@ -61,3 +64,4 @@ verwijderde — ook sluitingsdagen die niet meer in de lijst staan. Elke regel n
 - **Verlof** — bij een verlofperiode op de [medewerkerfiche](../medewerkers.md) telt CleanOps enkel de werkdagen van
   de medewerker, zonder feestdagen en sluitingsdagen.
 - **Ploegen** — het ploegenbord kleurt de dag en toont de naam.
+- **Werkorders** — plant u een werkorder op zo'n dag, dan zegt CleanOps dat erbij. U kunt gewoon bewaren.

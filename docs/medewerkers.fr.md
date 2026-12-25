@@ -195,7 +195,7 @@ le nombre de jours et la description.
 | Du *, Au * | Le premier et le dernier jour. Au ne peut pas précéder Du. |
 | Type | **Congé**, **Maladie** ou **Autre**. |
 | Demi-journée | La période compte une demi-journée de moins. |
-| Description * | 50 caractères au maximum, par exemple *Congé d'été*. |
+| Description | 50 caractères au maximum, par exemple *Congé d'été*. Si vous la laissez vide, le type y figure. |
 | Remarques | Texte libre. |
 
 Sous les champs figure le nombre de **jours de congé** de la période. CleanOps les calcule lui-même : les jours où

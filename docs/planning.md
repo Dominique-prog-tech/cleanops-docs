@@ -63,6 +63,7 @@ Terwijl u invult, zegt CleanOps wat u moet weten:
 - de klant is **geblokkeerd**: u kunt gewoon verder;
 - de klant of het adres aanvaardt **geen nieuwe opdrachten**, de dag is **al voorbij**, of de medewerker heeft die dag
   **verlof**: bij **Bewaren** vraagt CleanOps eerst *Toch bewaren?*;
+- de dag is een **feestdag of sluitingsdag**: u kunt gewoon verder;
 - het adres is op sommige dagen **moeilijk of niet bereikbaar**;
 - op dit adres **lopen contracten**, met een link naar elk contract.
 
@@ -237,7 +238,7 @@ klant, de postcode en de gemeente eronder. Zo ziet u dat de collega die dag beze
 
 Stelde u de klant een dag voor, bijvoorbeeld in een mail, en wacht u nog op zijn antwoord? Zet de werkorder dan al op die dag en
 vink **Nog te bevestigen** aan, in het paneel **Nieuwe werkorder** of op de [werkorderfiche](werkorders.md#de-vinkjes). De plaats
-is dan vrijgehouden, en de kaart draagt het oranje label **nog te bevestigen**. In de planningslijst staat het naast de klant.
+is dan vrijgehouden, en de kaart draagt het oranje label **nog te bevestigen**. In de planningslijst staat het naast de klant; het staat ook op de afgedrukte planning en op de werkbon.
 
 Antwoordt de klant, open dan de fiche met het potlood ✎ en vink het uit. Het gaat niet vanzelf uit. Op uitgevoerd werk toont de
 planning het label niet.
@@ -299,7 +300,8 @@ sleept, en *Toch uit de planning halen?* als u ze terugzet naar **Nog in te plan
 vraagt niets.
 
 Sleept u een werkorder naar een medewerker op een dag dat hij afwezig is (verlof, ziekte), dan blijft de werkorder daar
-staan en waarschuwt CleanOps erbij.
+staan en waarschuwt CleanOps erbij. Dat doet het ook als een collega van de werkorder die dag afwezig is, en bij een vrij blok of een
+losbeurt die u op zo'n dag zet.
 
 ### Vrije blokken en verlof
 
@@ -381,7 +383,7 @@ Dezelfde werkorders als een lijst, gegroepeerd per dag — standaard die van dez
 ![De planningslijst van de demo: de week per dag, met de signalen, de medewerker in zijn kleur en de knop Toewijzen](images/planning-lijst.png "Planningslijst")
 
 Per werkorder ziet u de signalen (*Dringend*, *Teruggaan*, *Vaste datum — niet verplaatsen*, *Mag vroeger uitgevoerd worden*, *Groot werk*,
-*Klant geblokkeerd*), de medewerker in zijn kleur, het nummer (met ⇅ als de werkorder met de hand geplaatst is), de datum
+*Nog te bevestigen*, *Klant geblokkeerd*), de medewerker in zijn kleur met eronder de codes van de [collega's](werkorders.md#collegas) die meegaan (*met JLA*), het nummer (met ⇅ als de werkorder met de hand geplaatst is), de datum
 die de klant vroeg (**Gevraagd**), **Wanneer** (het tijdsdeel en het afgesproken uur), de klant, de werf, de omschrijving en
 de typering. Met de kolomkiezer (het pictogram naast **Exporteren**) zet u er **Besteld**, **Straat + nr**, **Postcode**,
 **Gemeente**, **Status** en **RWZI** bij; op een kolom klikken sorteert erop, bijvoorbeeld op gemeente.
@@ -406,9 +408,9 @@ andere rij kiest.
   **Dag** terug op de hele periode. De tegel
   *op de planning vandaag* op het [dashboard](dashboard.md) opent de lijst op de dag van vandaag.
 - **Medewerker** — **Alle**, **Alle toegewezen** (met een datum én een medewerker), **Niet toegewezen**, of één
-  medewerker: dan ziet u enkel zijn werk.
+  medewerker: dan ziet u enkel zijn werk, ook het werk waar hij als collega meegaat.
 - **Zoeken** — de cursor staat meteen in het zoekveld. Er wordt gezocht in het nummer, de klant, de straat, het
-  huisnummer, de postcode, de gemeente, de telefoon, de medewerker, het voertuig, de werkzaamheden, de omschrijving, het
+  huisnummer, de postcode, de gemeente, de telefoon, de medewerker, de collega's, het voertuig, de werkzaamheden, de omschrijving, het
   contract en de interne opmerking, en ook in de dag (bijvoorbeeld *06/10*), de werf, de typering, de status en de
   andere kolommen — ook als die kolom niet getoond wordt. Hoofdletters, accenten en spaties tellen niet; elk woord moet
   ergens voorkomen. De tellers en **Afdrukken** volgen de zoekterm.
@@ -447,6 +449,9 @@ pagina aan; een pagina telt 200 werkorders, zodat ook een drukke week er in éé
 | Verplaatsen… | Kies een geplande dag; alle aangevinkte werkorders gaan naar die dag, bij dezelfde medewerker. |
 | Wisselen | Het werk van twee medewerkers wordt omgewisseld. Dit kan enkel als de selectie werk van precies twee medewerkers bevat. CleanOps vraagt eerst een bevestiging. |
 | Status RWZI | Zet RWZI aan waar het uit stond en uit waar het aan stond. CleanOps meldt hoeveel er aan- en uitgezet zijn. |
+
+Is de medewerker of een collega die dag afwezig, of is het een feestdag of sluitingsdag, dan zegt CleanOps dat erbij. Het werk blijft
+staan waar u het zette.
 
 Bij **Toewijzen…** en **Verplaatsen…** vervalt de handmatige plaats in de dag: de werkorder komt op haar tijdsdeel. Bij
 **Wisselen** blijft de volgorde in de dag.
@@ -494,7 +499,7 @@ Uitgevoerd werk staat met ✓ in de route: het telt mee in de kilometers. Een we
   keuze kan enkel bij de status **Te doen**, en niet bij **Niet toegewezen**: een werkbon is werk dat nog moet gebeuren,
   voor een chauffeur.
 - **Excel met alle velden** — een Excel-bestand van wat de lijst toont, met alle velden van elke werkorder, ook die van
-  de verborgen kolommen: onder meer de dag, de naam van de medewerker, de tijden, de vinkjes, de telefoon, de geschatte
+  de verborgen kolommen: onder meer de dag, de naam van de medewerker, de collega's, de tijden, de vinkjes, de telefoon, de geschatte
   hoeveelheid, de instructies, het materiaal, de interne opmerkingen, het voertuig, het contract en de factuur.
 
 **Planning per datum en medewerker** maakt het overzicht *Planning per datum en werknemer*: wat de lijst nu toont, dus dezelfde periode, dag,
@@ -503,6 +508,8 @@ medewerker staan het tijdsdeel met de datum die de klant vroeg (*Gevraagd op*), 
 de telefoon van het adres (anders die van de klant, en die van de werkorder erbij als ze anders is — met
 *Terugbellen* zolang de klant nog teruggebeld moet worden), de omschrijving met de geschatte hoeveelheid, de instructies en het
 materiaal (met *Materiaal:* ervoor), en het voertuig — die kolom staat er enkel als minstens één werkorder op het blad een voertuig heeft.
+*Dringend*, *Nog te bevestigen* en de collega's die meegaan, staan er ook bij. Bij elke collega staat die dag een gekleurde regel *mee met*,
+met de naam van de medewerker, het nummer en de klant.
 Onder elke werkorder staan lege vakken **Starttijd**, **Eindtijd** en **Notities**, die de ploeg met de
 hand invult. Bij wie verlof heeft of ziek is, staat enkel **Afwezig**, nooit de reden: dit blad gaat mee met de ploegen. Het werk zonder datum staat achteraan onder *Nog in te plannen*. Een dag of een medewerker staat nooit alleen
 onderaan een blad: de kop gaat mee naar het volgende blad, bij zijn werkorders.

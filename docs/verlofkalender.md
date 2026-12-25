@@ -24,7 +24,8 @@ en *Dubbel geboekt*.
   [feestdagen](beheer/feestdagen.md). Die dag is grijs voor iedereen.
 - **Gearceerd** (*Geen werkdag van de medewerker*) is een dag waarop die ene medewerker volgens zijn werkregime niet werkt,
   bijvoorbeeld de vrije woensdag van iemand die vier dagen werkt.
-- **Een rode rand met een 2** (*Dubbel geboekt*) betekent dat er voor die dag twee verlofperiodes geboekt zijn. Open ze en zet het recht.
+- **Een rode rand met een 2** (*Dubbel geboekt*) betekent dat er voor die dag twee verlofperiodes geboekt zijn. Open ze en zet het recht:
+  een klik opent de eerste, nog een klik de volgende. Twee halve dagen op dezelfde dag zijn geen dubbele boeking: dat vakje is vol gekleurd.
 - **Afwezig**, onderaan, telt per dag hoeveel medewerkers afwezig zijn op een dag dat ze werken.
 - **Dagen**, rechts, telt per medewerker de werkdagen met afwezigheid in de getoonde maand. Dat getal komt uit de kalender;
   het verlofsaldo staat in [Verlofsaldi](verlofsaldi.md).
@@ -43,7 +44,7 @@ de omschrijving te zien.
 
 ![Het venster Verlof boeken voor Tom Verbeke na het slepen over vier werkdagen, met Van en Tot ingevuld en de verlofdagen geteld](images/verlofkalender-boeken.png "Verlof boeken")
 
-Het venster is hetzelfde als op de [medewerkerfiche](medewerkers.md#het-tabblad-verlof): kies de soort, vul een omschrijving
+Het venster is hetzelfde als op de [medewerkerfiche](medewerkers.md#het-tabblad-verlof): kies de soort, vul eventueel een omschrijving
 in en klik op **Bewaren**. CleanOps telt de verlofdagen volgens het werkregime en de feestdagen.
 
 ## De lijst

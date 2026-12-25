@@ -34,10 +34,19 @@ Dubbelklik op een aanvraag. Het venster toont de periode, de verlofdagen, de soo
 
 ![Het venster Verlofaanvraag van Tom Verbeke: de periode, de verlofdagen, aangevraagd op en de opmerking, met daaronder de omschrijving van het verlof en de reden bij weigeren, en de knoppen Goedkeuren, Weigeren en Annuleren](images/verlofaanvraag-venster.png "Verlofaanvraag")
 
+Kijk vóór u beslist naar twee dingen die het venster erbij zet:
+
+- **Saldo na goedkeuring**: hoeveel verlofdagen de medewerker dat jaar overhoudt. In het rood: hij komt tekort. U ziet het bij de soort
+  Verlof, met het recht op de verlofsaldi en als er voor dat jaar dagen toegekend zijn.
+- **Werk in die periode**: staat de medewerker op open werkorders of in een ploeg, dan zegt een melding hoeveel. **Werk bekijken** opent
+  de planningslijst van die dagen in een nieuw tabblad. Goedkeuren kan gewoon, maar het werk verhuist niet vanzelf.
+
+Dan beslist u:
+
 - **Goedkeuren** boekt het verlof, net zoals op het tabblad [Verlof](medewerkers.md#het-tabblad-verlof) van de medewerker.
   Het staat meteen in de [planning](planning.md), [Ploegen](ploegen.md), de [verlofkalender](verlofkalender.md) en
   [Verlofsaldi](verlofsaldi.md). Bij **Omschrijving van het verlof** staat de opmerking van de medewerker, of anders de soort;
-  pas ze gerust aan. CleanOps rekent de verlofdagen opnieuw, met de feestdagen en het werkregime van vandaag.
+  pas ze gerust aan of laat ze leeg. CleanOps rekent de verlofdagen opnieuw, met de feestdagen en het werkregime van vandaag.
 - **Weigeren** vraagt een **Reden**. Schrijf ze voor de medewerker: hij leest ze in de app.
 
 De aanvraag verdwijnt uit Te behandelen en het getal in het menu daalt. De medewerker ziet uw beslissing in de app; hij

@@ -90,8 +90,8 @@ Draagt een lijn 6 % btw, dan komt de attestzin vanzelf onder de slottekst.
 ![Een factuur van de demo: de gegevens bovenaan, de Lijnen in een raster dat apart scrolt en de Btw-opbouw eronder](images/factuur-fiche.png "Een factuur")
 
 Bovenaan staan de klant, de datums, de betalingstermijn, de mededeling, de klantreferentie en de bedragen. Daaronder de
-**koptekst** als die er is, de **lijnen**, de **btw-opbouw** en ernaast de **betalingen** die erop kwamen (zie [Betalingen](betalingen.md)): elk raster
-scrolt apart. Onderaan staat de **slottekst**,
+**koptekst** als die er is, de **lijnen**, de **btw-opbouw** en ernaast de **betalingen** die erop kwamen (zie [Betalingen](betalingen.md)): tot twaalf
+lijnen ziet u in één keer, bij meer lijnen scrolt het raster apart. Past niet alles op uw scherm, dan schuift de fiche mee. Onderaan staat de **slottekst**,
 bijvoorbeeld de 6 %-attestzin. Rechts bovenaan vindt u het tabblad **Journaal**, met daarin **Bijlagen**, **Mails** en **Logboek**. Bij een lijn uit een werkorder staat het
 werkordernummer; een vrije lijn heeft er geen.
 
@@ -103,7 +103,7 @@ Staat het document nog open, dan geeft **Betaling ingeven…** er meteen een bet
 ### Afdrukken
 
 **Afdrukvoorbeeld** toont de factuur als PDF, in de taal van de factuur. **Downloaden** bewaart ze; met het printerteken in de kijker
-drukt u ze af. Is de factuur al verstuurd, dan vraagt CleanOps eerst of u ze toch wilt openen.
+drukt u ze af. Is de factuur al verstuurd, dan staat dat boven het voorbeeld, met de manier waarop: *Al verstuurd (mail).*
 
 ![Het Afdrukvoorbeeld van een factuur met het briefhoofd, de lijnen, de btw, de totalen, de gestructureerde mededeling en de betaal-QR](images/factuur-afdruk.png "Afdruk")
 
@@ -231,7 +231,8 @@ Alle mails die niet aankwamen, staan bijeen in [Niet-afgeleverde mails](niet-afg
 
 ### Verstuurd per post
 
-Hebt u de factuur afgedrukt en met de post verstuurd, kies dan **Meer… → Verstuurd per post**. In de lijst staat ze dan als verstuurd,
+Hebt u de factuur afgedrukt en met de post verstuurd, kies dan **Meer… → Verstuurd per post…**. CleanOps vraagt
+eerst of ze echt vertrokken is, want deze keuze is niet terug te draaien: bevestig met **Ja, per post**. In de lijst staat ze dan als verstuurd,
 die keuze verdwijnt, en de factuur kan niet meer heropend worden. Vertrok ze eerder via Peppol, dan blijft er *Peppol* staan.
 
 ### Proef naar de boekhouding

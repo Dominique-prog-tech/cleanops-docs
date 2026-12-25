@@ -190,7 +190,7 @@ Met **Nieuw verlof** boekt u een periode; dubbelklik op een rij om ze te wijzige
 | Van *, Tot * | De eerste en de laatste dag. Tot mag niet vóór Van liggen. |
 | Soort | **Verlof**, **Ziekte** of **Ander**. |
 | Halve dag | De periode telt een halve dag minder. |
-| Omschrijving * | Hoogstens 50 tekens, bijvoorbeeld *Zomerverlof*. |
+| Omschrijving | Hoogstens 50 tekens, bijvoorbeeld *Zomerverlof*. Laat u ze leeg, dan komt de soort er te staan. |
 | Opmerkingen | Vrije tekst. |
 
 Onder de velden staat hoeveel **verlofdagen** de periode telt. CleanOps rekent ze zelf: de dagen waarop de

@@ -74,7 +74,7 @@ vous y créez aussi tout de suite un nouveau client.
 | Champ | Explication |
 |---|---|
 | Adresse d'exécution | L'adresse principale du client ou l'une de ses adresses d'exécution. Si le client a exactement une adresse d'exécution, elle est déjà choisie (aussi pour un ordre issu d'un devis). L'instruction de travail, le matériel et les remarques de l'adresse sont repris sur l'ordre. Si l'adresse n'existe pas encore, cliquez sur **Nouvelle adresse d'exécution** ; **Ouvrir l'adresse** vous permet de modifier l'adresse choisie. Après **Enregistrer**, vous revenez avec cette adresse choisie et tout ce que vous aviez déjà rempli. Si des contrats sont en cours à l'adresse choisie, un message les cite ; si le travail appartient à un contrat, liez-le après l'enregistrement avec **Lier…** sur la fiche. **Historique…** montre les ordres précédents à cette adresse ; **Insérer** place les instructions, le matériel et la remarque interne de l'ordre choisi après ce qui figure déjà. |
-| À exécuter | Le jour où le travail doit être fait. Si ce jour est déjà passé, CleanOps demande d'abord *Enregistrer quand même ?* lors de **Enregistrer** — enregistrer un travail après coup est permis. |
+| À exécuter | Le jour où le travail doit être fait. Si ce jour est déjà passé, CleanOps demande d'abord *Enregistrer quand même ?* lors de **Enregistrer** — enregistrer un travail après coup est permis. S'il s'agit d'un jour férié ou de fermeture, c'est indiqué en dessous. |
 | Chantier (nom) | Un nom reconnaissable pour le lieu, 100 caractères au maximum. Si vous choisissez une adresse d'exécution, CleanOps y inscrit la rue et le numéro ; vous pouvez modifier ce texte. |
 | Description * | Ce qu'il faut faire, 150 caractères au maximum. Si vous choisissez un tarif alors que le champ est vide ou porte encore le texte d'un tarif précédent, CleanOps y inscrit la description du tarif ; vous pouvez la modifier. Sur la facture figure le texte du tarif s'il y en a un, sinon cette description. |
 | Volume estimé (m³) | Combien d'eaux usées vous attendez, par exemple pour une grande fosse : le planificateur voit ainsi s'il reste de la place dans la citerne. Ce n'est pas obligatoire : remplissez-le seulement s'il s'écarte de l'habitude. Vous le voyez sur le [planning](planning.fr.md), sur le [bon de travail](werkbonnen.fr.md) et dans l'application mobile. **Il ne figure pas sur la facture** : ce que vous facturez se trouve sous **Quantité**, dans le bloc Facturation de la fiche. |
@@ -129,7 +129,7 @@ en bas (voir [Facturation](#facturation)).
 | Statut | Découle des dates ; vous ne le choisissez pas vous-même. Voir [le statut](#le-statut). |
 | Collaborateur, Collègues, Véhicule | Qui fait le travail, qui l'accompagne (voir [Collègues](#collegues)) et avec quel véhicule. Si le collaborateur est absent le jour planifié, un message figure sous son nom. Si vous choisissez un collaborateur avec un véhicule fixe, ce véhicule y figure si la case était vide ou portait encore le véhicule du collaborateur précédent ; un véhicule que vous avez choisi vous-même reste. Si vous avez choisi un [véhicule du jour](planning.fr.md#le-vehicule-du-jour) sur le tableau de planning, il remplace le véhicule fixe. Il en va de même sur le planning et pour les ordres de travail d'un contrat. |
 | À exécuter | Si vous déplacez cette date, **Planifié** suit — tant que l'ordre n'est pas exécuté. |
-| Planifié, Exécuté | Le jour où le travail est planifié et le jour où il a été fait. Si vous déplacez **Planifié** vers un jour déjà passé, CleanOps demande d'abord *Enregistrer quand même ?* lors de **Enregistrer**. |
+| Planifié, Exécuté | Le jour où le travail est planifié et le jour où il a été fait. Si vous déplacez **Planifié** vers un jour déjà passé, CleanOps demande d'abord *Enregistrer quand même ?* lors de **Enregistrer**. Si le travail tombe un jour férié ou de fermeture, c'est indiqué sous **Planifié** tant qu'il n'est pas exécuté. |
 | Partie de la journée | Premier travail, Matin, Après-midi, Journée entière ou Autre. Avec **Autre**, un accord d'heure apparaît : *avant*, *entre*, *après* ou *à* une heure. Seul *entre* a une seconde heure (**À**) ; *à* est une heure fixe, par exemple *À 10:00*. Avec **2 h** et **3 h**, vous faites de l'heure indiquée un créneau : *9:00* devient *entre 9:00 et 11:00*. La seconde heure doit suivre la première. Si vous choisissez ensuite une autre partie de la journée, l'heure convenue disparaît. La partie de la journée détermine l'[ordre dans le planning](planning.fr.md#lordre-dans-une-journee). |
 | Heure de début, Heure de fin | Quand le travail a réellement commencé et fini. Une heure de fin avant l'heure de début est refusée. |
 | Durée prévue (h) | Combien de temps le travail prend normalement, comme pour un nouvel ordre. L'affichage [Heures](planning.fr.md#heures) du tableau de planning l'utilise ; dans les autres affichages, vous la voyez quand vous pointez la carte. |
@@ -176,6 +176,7 @@ Voici ce qu'un collègue change dans le reste de CleanOps :
 |---|---|
 | Planning | Dans la ligne du collègue figure ce jour-là une carte **avec** suivie du nom du collaborateur. Voir [Les collègues sur le tableau](planning.fr.md#les-collegues-sur-le-tableau). |
 | Application | Le collègue voit l'ordre dans son [planning du jour](app/planning.fr.md) et y note ses propres heures. La proposition d'[heures](app/werkorder.fr.md#heures-et-tarif-de-demarrage) additionne le temps de tout le monde. |
+| Liste du planning et impression | Sous le collaborateur figure qui l'accompagne, et un filtre sur un collègue trouve aussi l'ordre. |
 | Bon de travail | Chaque collègue y figure avec une étiquette **+** et son nom. |
 | Congés | Si vous encodez un congé pour un collègue, CleanOps compte aussi les ordres où il est collègue. |
 | Liste des ordres | **Rechercher** sur le code d'un collaborateur trouve aussi les ordres où il était collègue. Le sélecteur de colonnes affiche la colonne **Collègues**. |
@@ -364,7 +365,7 @@ cours** apparaît à côté.
 ![L'onglet Temps (2) sur un ordre de travail : en haut Travail et Déplacement, en dessous un déplacement et un enregistrement À la main avec la description Oublié d'arrêter le chrono, et le bouton Ajouter du temps](images/werkorder-tijd-fr.png "L'onglet Temps")
 
 **Ajouter du temps** permet d'encoder du temps pour un collaborateur : le collaborateur, le type, la date, **De**, **À**
-et la pause. Double-cliquez sur un enregistrement pour le corriger. Dans cette fenêtre, **Arrêter le chrono** arrête
+et la pause. Le collaborateur et le jour de l'ordre sont déjà remplis ; adaptez-les si nécessaire. Double-cliquez sur un enregistrement pour le corriger. Dans cette fenêtre, **Arrêter le chrono** arrête
 un chrono que le collaborateur a oublié d'arrêter, et **Supprimer** retire l'enregistrement.
 
 CleanOps refuse du temps dans le futur, un enregistrement de plus de 16 heures, et du temps qui chevauche un autre temps

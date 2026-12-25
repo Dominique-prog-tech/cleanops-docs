@@ -51,6 +51,9 @@ Een nieuw contract maakt u op de fiche van de [klant](klanten.md): open het tabb
 **Nieuw contract**. Het contract begint met vandaag als contractdatum en begindatum, en maandelijks op de eerste
 als ritme. Na **Bewaren** opent het nieuwe contract.
 
+Of begin in deze lijst: klik rechtsboven op **Nieuw contract** en zoek de klant op naam, telefoon of nummer. Staat hij er niet bij,
+dan maakt u hem daar meteen aan. **Annuleren** op het contract brengt u terug naar de lijst, met uw filters.
+
 ## De contractfiche
 
 Bovenaan staan het contractnummer en de klant; staat het contract on hold, dan staat dat erbij. Daaronder drie
@@ -116,7 +119,7 @@ Onder de velden staan het **Voorbeeld** en de **Volgende beurten** (zie [Het rit
 
 | Veld | Toelichting |
 |---|---|
-| On hold | Pauzeert het contract: er komen geen werkorders bij tot u het vinkje weghaalt. |
+| On hold | Pauzeert het contract: er komen geen werkorders bij tot u het vinkje weghaalt. Staan er al werkorders klaar, dan vraagt CleanOps bij het bewaren wat ermee moet (zie [Als u het contract on hold zet of laat eindigen](#als-u-het-contract-on-hold-zet-of-laat-eindigen)). |
 | Opvolgen op | De datum waarop u op dit contract wilt terugkomen. Leeg: geen opvolging. |
 | Opvolging | Waarover het gaat, hoogstens 500 tekens. Deze notitie is voor uzelf: ze komt niet op een werkbon en niet in een mail. |
 
@@ -192,6 +195,15 @@ bewaren of die opnieuw berekend moeten worden: **Opnieuw berekenen** of **Laten 
 niemand aanraakte, komen daarvoor in aanmerking. Een werkorder die uitgevoerd is, of die iemand inplande of aanpaste,
 blijft altijd staan. Een werkorder die het contract zelf aan zijn uitvoerder gaf, wordt wel opnieuw berekend, ook als ze de bijlagen van het
 contract meekreeg.
+
+### Als u het contract on hold zet of laat eindigen
+
+Staan er dan nog werkorders klaar die niemand aanraakte, dan vraagt CleanOps na het bewaren wat ermee moet:
+
+- bij **On hold**: **Schrappen** of **Laten staan**;
+- bij een andere **Einde**: **Aanpassen** of **Laten staan**. Aanpassen schrapt de werkorders die na die dag vallen.
+
+Uitgevoerde werkorders, en wat iemand inplande of aanpaste, blijven altijd staan.
 
 ### Het tabblad Werkorders
 

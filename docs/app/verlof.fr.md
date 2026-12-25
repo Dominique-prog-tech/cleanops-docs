@@ -55,7 +55,7 @@ Votre entreprise ne tient alors pas les congés dans CleanOps : la fonction Cong
 [Gestion de la plateforme › Fonctions](../beheer/functies.fr.md).
 
 **L'application refuse la demande : un congé ou une demande existe déjà pour cette période.**
-Pour les mêmes jours, il ne peut y avoir qu'un congé ou qu'une demande en attente. Choisissez d'autres jours, ou retirez
+Pour les mêmes jours, il ne peut y avoir qu'un congé ou qu'une demande en attente. Deux demi-journées le même jour sont possibles. Choisissez d'autres jours, ou retirez
 d'abord la demande en attente.
 
 **Le nombre de jours change après l'approbation.**

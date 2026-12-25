@@ -66,6 +66,7 @@ Pendant que vous remplissez, CleanOps indique ce que vous devez savoir :
 - le client est **bloqué** : vous pouvez continuer normalement ;
 - le client ou l'adresse n'accepte **pas de nouvelles missions**, le jour est **déjà passé**, ou le collaborateur est **en congé**
   ce jour-là : à l'enregistrement, CleanOps demande d'abord *Enregistrer quand même ?* ;
+- le jour est un **jour férié ou de fermeture** : vous pouvez continuer normalement ;
 - l'adresse est **difficilement ou pas accessible** certains jours ;
 - des **contrats sont en cours** à cette adresse, avec un lien vers chaque contrat.
 
@@ -242,7 +243,7 @@ avec le client, le code postal et la commune en dessous. Vous voyez ainsi que le
 Vous avez proposé un jour au client, par exemple dans un e-mail, et vous attendez encore sa réponse ? Placez déjà l'ordre sur ce jour
 et cochez **À confirmer**, dans le panneau **Nouvel ordre de travail** ou sur la
 [fiche de l'ordre](werkorders.fr.md#les-cases-a-cocher). La place est alors réservée, et la carte porte l'étiquette orange
-**à confirmer**. Dans la liste du planning, elle figure à côté du client.
+**à confirmer**. Dans la liste du planning, elle figure à côté du client ; elle figure aussi sur le planning imprimé et sur le bon de travail.
 
 Quand le client répond, ouvrez la fiche avec le crayon ✎ et décochez la case. Elle ne se décoche pas d'elle-même. Sur du travail
 exécuté, le planning n'affiche pas l'étiquette.
@@ -306,7 +307,8 @@ jour, et *Le retirer quand même du planning ?* si vous le remettez dans **Encor
 jour ne demande rien.
 
 Si vous glissez un ordre de travail vers un collaborateur un jour où il est absent (congé, maladie), l'ordre reste à cette
-place et CleanOps vous avertit.
+place et CleanOps vous avertit. Il le fait aussi si un collègue de l'ordre est absent ce jour-là, et pour un bloc libre ou un
+déchargement que vous placez un tel jour.
 
 ### Blocs libres et congés
 
@@ -391,7 +393,7 @@ trouve sous **Encore à planifier**. **Nouvel ordre de travail** en haut à droi
 ![La liste du planning de la démo : la semaine par jour, avec les signaux, le collaborateur dans sa couleur et le bouton Attribuer](images/planning-lijst-fr.png "Liste du planning")
 
 Pour chaque ordre, vous voyez les signaux (*Urgent*, *Retour nécessaire*, *Date fixe — ne pas déplacer*, *Peut être exécuté plus tôt*,
-*Gros travaux*, *Client bloqué*), le collaborateur dans sa couleur, le numéro (avec ⇅ si l'ordre est placé à la main), la
+*Gros travaux*, *À confirmer*, *Client bloqué*), le collaborateur dans sa couleur avec en dessous les codes des [collègues](werkorders.fr.md#collegues) qui l'accompagnent (*avec JLA*), le numéro (avec ⇅ si l'ordre est placé à la main), la
 date demandée par le client (**Demandé**), **Quand** (la partie de journée et l'heure convenue), le client, le chantier, la
 description et le type de travail. Avec le sélecteur de colonnes (l'icône à côté d'**Exporter**), vous ajoutez **Commandé**,
 **Rue + n°**, **Code postal**, **Localité**, **Statut** et **Station d'épuration** ; un clic sur une colonne trie sur celle-ci, par exemple sur la
@@ -416,9 +418,9 @@ ouvert quand vous choisissez une autre ligne.
   alors le nombre d'ordres planifiés ce jour-là, et **Imprimer** n'imprime que ce jour. Si vous choisissez une autre
   période, **Jour** revient sur toute la période. La tuile *au planning aujourd'hui* du [tableau de bord](dashboard.md) ouvre la liste sur le jour même.
 - **Collaborateur** — **Tous**, **Tous les attribués** (avec une date et un collaborateur), **Non attribués**, ou un
-  seul collaborateur : vous ne voyez alors que son travail.
+  seul collaborateur : vous ne voyez alors que son travail, y compris celui où il va comme collègue.
 - **Rechercher** — le curseur est tout de suite dans le champ de recherche. La recherche porte sur le numéro, le client,
-  la rue, le numéro de maison, le code postal, la localité, le téléphone, le collaborateur, le véhicule, les travaux, la
+  la rue, le numéro de maison, le code postal, la localité, le téléphone, le collaborateur, les collègues, le véhicule, les travaux, la
   description, le contrat et la remarque interne, ainsi que sur le jour (par exemple *06/10*), le chantier, le type de
   travail, le statut et les autres colonnes — même si la colonne n'est pas affichée. Majuscules, accents et espaces ne
   comptent pas ; chaque mot doit figurer quelque part. Les compteurs et **Imprimer** suivent la recherche.
@@ -457,6 +459,9 @@ l'en-tête coche tout ce qui figure sur la page ; une page compte 200 ordres, de
 | Déplacer… | Choisissez un jour planifié ; tous les ordres cochés vont à ce jour, chez le même collaborateur. |
 | Échanger | Le travail de deux collaborateurs est échangé. Ce n'est possible que si la sélection contient le travail d'exactement deux collaborateurs. CleanOps demande d'abord une confirmation. |
 | Statut station d'épuration | Active la station d'épuration (RWZI) là où elle était désactivée et la désactive là où elle était active. CleanOps indique combien ont été activés et désactivés. |
+
+Si le collaborateur ou un collègue est absent ce jour-là, ou s'il s'agit d'un jour férié ou de fermeture, CleanOps le signale. Le travail
+reste là où vous l'avez mis.
 
 Avec **Attribuer** et **Déplacer**, la place manuelle dans la journée disparaît : l'ordre vient à sa partie de
 journée. Avec **Échanger**, l'ordre dans la journée reste.
@@ -506,7 +511,7 @@ pas.
   sur l'écran Bons de travail. Ce choix n'est possible qu'avec le statut **À faire**, et pas avec **Non attribués** : un bon
   de travail est du travail encore à faire, pour un chauffeur.
 - **Excel avec tous les champs** — un fichier Excel de ce que la liste montre, avec tous les champs de chaque ordre, aussi
-  ceux des colonnes masquées : entre autres le jour, le nom du collaborateur, les heures, les cases à cocher, le téléphone,
+  ceux des colonnes masquées : entre autres le jour, le nom du collaborateur, les collègues, les heures, les cases à cocher, le téléphone,
   le volume estimé, les instructions, le matériel, les remarques internes, le véhicule, le contrat et la facture.
 
 **Planning par date et collaborateur** crée l'aperçu *Planning par date et par collaborateur* : ce que la liste montre maintenant, donc la même
@@ -516,7 +521,8 @@ si vous en avez choisi. Par jour et par collaborateur figurent la partie de jour
 client et le chantier, l'adresse, le téléphone de l'adresse (sinon celui du client, et celui de l'ordre en plus s'il est différent — avec
 *Rappeler* tant que le client doit encore être rappelé), la description avec le volume estimé,
 les instructions et le matériel (précédé de *Matériel :*), et le véhicule — cette colonne n'apparaît que si au moins un
-ordre de la feuille a un véhicule. Sous chaque ordre figurent des cases vides **Heure de début**,
+ordre de la feuille a un véhicule. *Urgent*, *À confirmer* et les collègues qui accompagnent y figurent aussi. Chez chaque collègue, une
+ligne colorée *avec* indique ce jour-là le nom du collaborateur, le numéro et le client. Sous chaque ordre figurent des cases vides **Heure de début**,
 **Heure de fin** et **Notes**, que l'équipe remplit à la main. Pour qui est en congé ou malade, seul **Absent** est imprimé, jamais la raison : cette
 feuille part avec les équipes. Le travail sans date se trouve à la fin sous *À planifier*.
 Un jour ou un collaborateur ne reste jamais seul en bas d'une page : l'en-tête passe à la page suivante, avec ses ordres.
