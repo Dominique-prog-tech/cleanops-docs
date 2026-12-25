@@ -27,6 +27,16 @@ de gauche, avec la même icône. Survolez une icône pour voir son nom.
 Vous ne voyez que les raccourcis vers les écrans que vous pouvez ouvrir. Sur un téléphone, ils n'apparaissent pas ; utilisez
 alors le menu.
 
+## Un message indique qu'un problème est survenu
+
+Si la connexion hésite un instant, votre écran reste en place avec ce que vous avez tapé, et un message apparaît en bas à
+droite. Il reste affiché jusqu'à ce que vous le fermiez.
+
+| Ce que dit le message | Ce que vous faites |
+|---|---|
+| Les données n'ont pas pu être chargées. | La liste correspond peut-être encore à votre choix précédent. Choisissez à nouveau, par exemple la semaine ou le filtre. |
+| Cette action n'a peut-être pas abouti. | Vérifiez d'abord si elle est déjà faite, et réessayez seulement ensuite. |
+
 ## L'aide dans l'application
 
 En haut à droite de CleanOps se trouve un bouton **?**. Il ouvre un panneau avec une explication sur l'écran

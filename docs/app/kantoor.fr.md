@@ -29,6 +29,9 @@ que le client est au téléphone. Créer une facture ou approuver une demande de
 Vous vous connectez dans l'application avec **votre adresse e-mail et le même mot de passe** que dans CleanOps sur
 l'ordinateur.
 
+Si votre administrateur vous a donné un mot de passe temporaire, connectez-vous d'abord une fois à CleanOps sur l'ordinateur et
+choisissez-en un vous-même. Vous pouvez ensuite vous connecter dans l'application.
+
 L'accès à l'application n'est pas ouvert d'office à chaque utilisateur : une connexion sur un téléphone est une porte plus
 grande qu'une connexion au bureau. **Qui peut modifier les collaborateurs active l'accès par personne** sous
 [Administration › Accès à l'app](../medewerkers.fr.md#acces-a-lapp-pour-le-bureau). S'il est retiré, l'application

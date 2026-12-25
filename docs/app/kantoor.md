@@ -28,6 +28,9 @@ factuur maken of een verlofaanvraag goedkeuren doet u in CleanOps op de computer
 
 U meldt zich in de app aan met **uw e-mailadres en hetzelfde wachtwoord** als in CleanOps op de computer.
 
+Kreeg u een tijdelijk wachtwoord van uw beheerder, meld u dan eerst één keer aan in CleanOps op de computer en kies er zelf een.
+Pas daarna kunt u zich aanmelden in de app.
+
 Toegang tot de app staat niet vanzelf open voor iedere gebruiker: een login op een telefoon is een grotere deur dan een
 login op kantoor. **Wie medewerkers mag bewerken, zet de toegang per persoon aan** onder
 [Platformbeheer › App-toegang](../medewerkers.md#app-toegang-voor-kantoor). Wordt ze ingetrokken, dan meldt de app die
