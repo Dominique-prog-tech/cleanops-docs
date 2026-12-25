@@ -35,7 +35,7 @@ Le nombre à côté de **Devis** dans le menu compte les devis envoyés que vous
 
 ## Un nouveau devis
 
-Cliquez sur **Nouveau devis**, cherchez le client par nom ou numéro de client et cliquez sur **choisir**. Sous chaque nom figure l'adresse, pour distinguer les clients qui portent le même nom. Le même bouton
+Cliquez sur **Nouveau devis**, cherchez le client par nom ou numéro de client et cliquez dessus. Sous chaque nom figure l'adresse, pour distinguer les clients qui portent le même nom. Le même bouton
 figure sur la [fiche client](klanten.fr.md#les-boutons-en-bas).
 
 Si le client est **bloqué**, ou n'accepte **plus de nouvelles affaires**, c'est indiqué en haut du nouveau devis. Dans le second
@@ -67,7 +67,7 @@ Le devis est réparti en trois blocs : **Devis**, **Remarques et impression** et
 |---|---|
 | Remarques (client) | Figurent sur le devis pour le client. **Insérer un texte…** en dessous ajoute à la fin un texte des [textes de facture](beheer/factuurteksten.fr.md), dans la langue du client ; vous l'adaptez ensuite librement. La mention TVA 6 % n'y figure pas : elle va sur la facture. |
 | Remarques internes | Pour vous seul ; elles ne figurent pas sur le devis. |
-| Sur l'impression | Si les **Colonnes** (quantité, unité, prix unitaire) et les **Totaux** figurent sur le devis. Sans colonnes, le client ne voit que les descriptions et les montants par ligne. |
+| Sur l'impression | Si les **Colonnes** (quantité, unité, prix unitaire) et les **Totaux** figurent sur le devis. Sans colonnes, le client ne voit que les descriptions et les montants par ligne. Sans totaux, **Montants hors TVA.** figure sous les lignes, pour que le client sache que la TVA s'y ajoute. |
 
 ### Les lignes
 
@@ -95,7 +95,8 @@ Un devis en brouillon s'enregistre avec **Enregistrer**. S'il est déjà envoyé
 que vous voulez :
 
 - **Enregistrer / nouvelle version** : le client garde la version qu'il a reçue, et vos modifications deviennent une
-  nouvelle version avec le même numéro.
+  nouvelle version avec le même numéro. Celle-ci commence en **Brouillon**, car elle n'est pas encore partie ; si vous avez choisi
+  vous-même un autre **Statut** à l'écran, c'est celui-là qui compte.
 - **Écraser la version** : les modifications remplacent la version actuelle.
 
 S'il manque quelque chose, comme un code TVA sur une ligne, CleanOps l'indique.
@@ -111,6 +112,13 @@ ancienne, **Activer** en refait la version actuelle.
 encore enregistrées ne sont pas reprises ; utilisez pour cela **Enregistrer / nouvelle version**. Si de telles
 modifications figurent à l'écran, CleanOps demande d'abord si vous voulez les abandonner — comme pour **Dupliquer**,
 réactiver une version antérieure et créer un ordre de travail à partir du devis.
+
+Un devis a toujours exactement une version actuelle. Si vous supprimez la version actuelle, seule celle-ci disparaît et la précédente
+redevient l'actuelle ; la fenêtre indique laquelle. Si vous la restaurez depuis la [corbeille](beheer/prullenbak.fr.md), elle
+redevient l'actuelle, sauf s'il existe entre-temps une version plus récente.
+
+Si vous créez un ordre de travail à partir d'une version plus ancienne, CleanOps demande d'abord si c'est bien celle-là. Si vous
+confirmez, l'ordre reprend le texte et les montants de cette version, et celle-ci redevient l'actuelle.
 
 ## Les autres boutons
 

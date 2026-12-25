@@ -29,7 +29,7 @@ kijkt 90 dagen terug.
 Een e-factuur telt mee tot ze opgelost is. U hoeft niets af te vinken: ze valt vanzelf uit de teller zodra u
 
 - ze opnieuw via Peppol verstuurt (op de factuurfiche),
-- ze per mail verstuurt, of
+- ze per mail verstuurt na de mislukte verzending (kwam die mail terug, dan telt ze opnieuw mee), of
 - er een creditnota op maakt.
 
 Staat de teller aan, dan opent het scherm meteen op de laatste 90 dagen met de status **Op te lossen**: precies de e-facturen die de

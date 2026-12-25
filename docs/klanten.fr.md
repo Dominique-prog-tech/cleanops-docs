@@ -25,7 +25,7 @@ mention sur sa fiche.
   doit figurer quelque part chez le client. *janssens gent* trouve donc les clients qui s'appellent Janssens et
   habitent à Gand. La recherche porte sur le numéro, le nom de recherche, le nom (les deux lignes), la rue, le
   code postal, la commune, le numéro de TVA, l'adresse e-mail et les numéros de téléphone. Un numéro de téléphone
-  se trouve avec ou sans espaces. Si vous tapez un numéro de compte complet (*701100*), vous trouvez aussi les
+  se trouve avec ou sans espaces, et aussi avec *+32* devant. La rue peut s'écrire avec le numéro : *Kerkstraat 12*. Si vous tapez un numéro de compte complet (*701100*), vous trouvez aussi les
   clients qui ont ce compte de vente.
 - **Trier** — cliquez sur un titre de colonne ; un second clic inverse l'ordre.
 - **Exporter** — le bouton en haut à droite vous donne la liste, telle qu'elle est filtrée, sous forme de fichier.
@@ -66,7 +66,7 @@ La fiche est répartie en cinq blocs : **Identification**, **Adresse**, **Contac
 
 | Champ | Explication |
 |---|---|
-| Nom *, Nom (2e ligne) | Le nom tel qu'il figure sur les documents : 100 caractères au plus pour le nom, 30 pour la deuxième ligne. |
+| Nom *, Nom (2e ligne) | Le nom tel qu'il figure sur les documents : 100 caractères au plus pour le nom, 30 pour la deuxième ligne. Celle-ci figure sous le nom sur la facture, le rappel, le devis, le bon de livraison, l'attestation et le rapport caméra. |
 | Numéro de TVA | Un numéro belge est vérifié sur son chiffre de contrôle. Un autre numéro étranger doit commencer par son code pays (p. ex. DE123456789) ; ce que CleanOps ne reconnaît pas comme numéro de TVA est refusé. Un numéro néerlandais est vérifié sur sa forme : NL, neuf chiffres, B et deux chiffres (p. ex. NL123456789B01). Pour une adresse aux Pays-Bas, CleanOps le signale aussi si NL manque. **Rechercher** n'apparaît que pour une adresse en Belgique : la BCE ne connaît que les entreprises belges. **Rechercher** montre d'abord ce que sait la BCE — nom, type, création, situation juridique, forme juridique et adresse, et en rouge **arrêtée** si l'entreprise n'est plus active. **Reprendre** place le nom et l'adresse (avec l'ajout et la boîte au numéro) sur la fiche ; ce que la BCE ne connaît pas reste tel quel. Vous enregistrez ensuite vous-même. Si rien ne revient, CleanOps dit pourquoi : la BCE ne connaît pas le numéro (vérifiez-le), ou la recherche est momentanément indisponible (réessayez plus tard). ⚠️ La BCE donne le siège social, pas toujours l'adresse de facturation. |
 | Nom de recherche | Le nom en majuscules. CleanOps le forme lui-même à partir du nom ; il détermine l'ordre dans la liste. |
 | Langue * | La langue des documents pour ce client. |
@@ -148,7 +148,7 @@ l'historique de chaque contrat et de chaque ordre de travail qui a reçu une aut
 
 Si une adresse appartient à un autre client — le bâtiment a été vendu, ou elle figure chez le mauvais client —,
 cochez-la et cliquez sur **Déplacer vers un client…**. Cherchez le nouveau client par son nom ou son numéro et cliquez
-sur **choisir**. La fenêtre indique alors ce qui part et ce qui reste :
+sur le client. La fenêtre indique alors ce qui part et ce qui reste :
 
 - Les **contrats en cours** (aussi ceux en attente) et les **ordres de travail encore à exécuter** partent chez le
   nouveau client. Ces ordres reçoivent la langue du nouveau client ; un numéro de téléphone repris du client actuel

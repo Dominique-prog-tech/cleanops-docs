@@ -32,7 +32,7 @@ Une facture électronique est comptée jusqu'à ce qu'elle soit réglée. Vous n
 dès que vous
 
 - la renvoyez via Peppol (sur la fiche de la facture),
-- l'envoyez par e-mail, ou
+- l'envoyez par e-mail après l'envoi échoué (si cet e-mail revient, elle est comptée à nouveau), ou
 - établissez une note de crédit.
 
 Lorsque le compteur est affiché, l'écran s'ouvre directement sur les 90 derniers jours avec le statut **À régler** : exactement les

@@ -30,7 +30,7 @@ kolom **Nog in te plannen** en de uitleg bovenaan, zodat de week leesbaar blijft
 
 ![Het planbord met rechts het paneel Nieuwe werkorder: Soort klant, Naam, Telefoon of gsm, E-mail, Straat, Tarief, Omschrijving, Instructies werknemer en Mee te nemen materiaal](images/planning-paneel.png "Nieuwe werkorder")
 
-1. **De klant** — typ een naam, een telefoonnummer of een klantnummer en klik op **kies**. Een nummer vindt u in elke
+1. **De klant** — typ een naam, een telefoonnummer of een klantnummer en klik op de klant. Een nummer vindt u in elke
    schrijfwijze: *0478 12 34 56* en *+32 478 12 34 56* vinden dezelfde klant. Bestaat de klant nog niet, klik dan op
    **Nieuwe klant:** gevolgd door wat u typte (zie [Een nieuwe klant](#een-nieuwe-klant)).
 2. **Waar** — het adres staat al gekozen: het enige uitvoeringsadres van de klant, anders zijn hoofdadres. Kies een ander, of
@@ -466,6 +466,10 @@ adressen), opent de dagroute van die medewerker op die dag: van het adres op de
   totaal.
 - **Optimale route** zet dezelfde adressen in de kortste volgorde. Het totaal van de planning staat ernaast, zodat u
   ziet wat het scheelt.
+- **Tijdsdelen en afgesproken uren** staan bij de stop, en de optimale route houdt er rekening mee: werk van de voormiddag
+  komt vóór werk van de namiddag, en een klant met een afgesproken uur schuift niet achteraan. Rijdt de ploeg daardoor om,
+  dan staat erbij hoeveel kilometer en minuten de route zonder die afspraken zou zijn. Zo ziet u of het de moeite is om een
+  klant te bellen.
 - **Openen in Google Maps** toont de route op de kaart, in de volgorde die u ziet. Google Maps neemt hoogstens 9
   tussenstops in één route; heeft de dag er meer, dan krijgt u de route in delen die op elkaar aansluiten.
 - **Volgorde overnemen** (met de optimale route in beeld) zet de werkorders van die dag in die volgorde in de planning,

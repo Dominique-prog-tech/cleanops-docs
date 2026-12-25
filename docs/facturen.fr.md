@@ -63,7 +63,7 @@ quelques minutes plus tard pour voir ce qui est parti.
 Avec **Nouvelle facture**, vous établissez une facture pour quelque chose qui n'a pas d'ordre de travail, par exemple un
 déplacement ou une livraison de matériel.
 
-1. En haut de la liste, cliquez sur **Nouvelle facture**, cherchez le client par nom ou par numéro et cliquez sur **choisir**.
+1. En haut de la liste, cliquez sur **Nouvelle facture**, cherchez le client par nom ou par numéro et cliquez dessus.
    Sous chaque nom figure l'adresse.
 2. L'écran est réparti en deux blocs : **Facture** et **Lignes**. Dans le bloc **Facture**, indiquez la **Date de facture** (aujourd'hui par défaut) et, si besoin, la **Référence du client**, le **Texte d'en-tête** et le
    **Texte de pied de page**. **Insérer un texte de facture** ajoute un texte des [textes de facture](beheer/factuurteksten.fr.md)

@@ -24,7 +24,8 @@ fiche.
 - **Zoeken** — de cursor staat meteen in het zoekveld. U mag meerdere woorden typen; elk woord moet ergens bij
   de klant voorkomen. *janssens gent* vindt dus de klanten die Janssens heten en in Gent wonen. Er wordt gezocht
   in het nummer, de zoeknaam, de naam (beide regels), de straat, de postcode, de gemeente, het btw-nummer, het
-  e-mailadres en de telefoonnummers. Een telefoonnummer vindt u met of zonder spaties. Typt u een volledig
+  e-mailadres en de telefoonnummers. Een telefoonnummer vindt u met of zonder spaties, en ook met *+32* ervoor. De straat mag
+  samen met het huisnummer: *Kerkstraat 12*. Typt u een volledig
   rekeningnummer (*701100*), dan vindt u ook de klanten met die verkooprekening.
 - **Sorteren** — klik op een kolomtitel; nog eens klikken keert de volgorde om.
 - **Exporteren** — via de knop rechtsboven krijgt u de lijst zoals ze nu gefilterd is als bestand.
@@ -62,7 +63,7 @@ De fiche staat in vijf blokken: **Identificatie**, **Adres**, **Contact**, **Fac
 
 | Veld | Toelichting |
 |---|---|
-| Naam *, Naam (2e regel) | De naam zoals hij op documenten komt: de naam hoogstens 100 tekens, de tweede regel hoogstens 30. |
+| Naam *, Naam (2e regel) | De naam zoals hij op documenten komt: de naam hoogstens 100 tekens, de tweede regel hoogstens 30. De tweede regel staat onder de naam op de factuur, het rappel, de offerte, de leveringsbon, het attest en het cameraverslag. |
 | Btw-nummer | Een Belgisch nummer wordt op zijn controlecijfer getoetst. Een ander buitenlands nummer moet met zijn landcode beginnen (bv. DE123456789); wat CleanOps niet als btw-nummer herkent, wordt geweigerd. Een Nederlands nummer wordt op zijn vorm nagekeken: NL, negen cijfers, B en twee cijfers (bv. NL123456789B01). Bij een adres in Nederland zegt CleanOps het ook als NL ontbreekt. **Ophalen** staat er enkel bij een Belgisch adres: de KBO kent enkel Belgische ondernemingen. Met **Ophalen** toont CleanOps eerst wat de KBO weet — naam, type, oprichting, juridische situatie, rechtsvorm en adres, en in het rood **stopgezet** als de onderneming niet meer actief is. Met **Overnemen** komen naam en adres (met toevoeging en bus bij het huisnummer) op de fiche; wat de KBO niet kent, blijft staan. Bewaren doet u daarna zelf. Komt er niets terug, dan zegt CleanOps waarom: de KBO kent het nummer niet (controleer het), of de opzoeking is even niet bereikbaar (probeer later opnieuw). ⚠️ De KBO geeft de maatschappelijke zetel, niet altijd het adres waar u factureert. |
 | Zoeknaam | De naam in hoofdletters. CleanOps maakt ze zelf uit de naam; ze bepaalt de volgorde in de lijst. |
 | Taal * | De taal van de documenten voor deze klant. |
@@ -142,7 +143,7 @@ andere adressen gaan naar het adres dat blijft.
 #### Adressen naar een andere klant verplaatsen
 
 Hoort een adres bij een andere klant — het pand werd verkocht, of het staat bij de verkeerde klant —, vink het aan en
-klik **Verplaatsen naar klant…**. Zoek de nieuwe klant op naam of nummer en klik **kies**. Het venster zegt dan wat er
+klik **Verplaatsen naar klant…**. Zoek de nieuwe klant op naam of nummer en klik op de klant. Het venster zegt dan wat er
 meegaat en wat blijft:
 
 - De **lopende contracten** (ook die on hold) en de **werkorders die nog moeten gebeuren** gaan mee naar de nieuwe

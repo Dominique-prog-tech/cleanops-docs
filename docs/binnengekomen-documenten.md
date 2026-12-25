@@ -30,7 +30,8 @@ het label *Creditnota* bij het nummer en een minteken in het totaal. Het oudste 
 - **Verwerken** — opent een voorgevulde aankoopfactuur (zie hieronder).
 - **Exporteren** — de lijst als bestand.
 
-Een document blijft in de lijst tot u het verwerkt.
+Een document blijft in de lijst tot u het verwerkt. Zolang er iets klaarstaat, toont het menu naast **Peppol ontvangen** hoeveel
+documenten het zijn.
 
 ## Een document verwerken
 

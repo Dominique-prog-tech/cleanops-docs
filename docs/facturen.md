@@ -60,7 +60,7 @@ later opnieuw om te zien wat er vertrok.
 Met **Nieuwe factuur** maakt u een factuur voor iets dat geen werkorder heeft, bijvoorbeeld een verplaatsing of een
 materiaallevering.
 
-1. Klik bovenaan de lijst op **Nieuwe factuur**, zoek de klant op naam of nummer en klik op **kies**. Onder elke naam
+1. Klik bovenaan de lijst op **Nieuwe factuur**, zoek de klant op naam of nummer en klik op de klant. Onder elke naam
    staat het adres.
 2. Het scherm staat in twee blokken: **Factuur** en **Lijnen**. Vul in het blok **Factuur** de **Factuurdatum** in (standaard vandaag), en eventueel de **Klantreferentie**, de **Koptekst** en de **Slottekst**. Met
    **Factuurtekst invoegen** zet u een tekst uit de [factuurteksten](beheer/factuurteksten.md) achteraan in het veld, in de taal

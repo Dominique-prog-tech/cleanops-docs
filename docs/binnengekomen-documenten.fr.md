@@ -30,7 +30,8 @@ l'étiquette *Note de crédit* à côté du numéro et un signe moins dans le to
 - **Traiter** — ouvre une facture d'achat préremplie (voir ci-dessous).
 - **Exporter** — la liste sous forme de fichier.
 
-Un document reste dans la liste jusqu'à ce que vous le traitiez.
+Un document reste dans la liste jusqu'à ce que vous le traitiez. Tant qu'il y en a, le menu indique leur nombre à côté de
+**Peppol reçus**.
 
 ## Traiter un document
 

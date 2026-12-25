@@ -32,7 +32,7 @@ au maximum, la colonne **Encore à planifier** et l'explication du haut disparai
 
 ![Le tableau de planning avec à droite le panneau Nouvel ordre de travail : Type de client, Nom, Téléphone ou GSM, E-mail, Rue, Tarif, Description, Instructions au collaborateur et Matériel à emporter](images/planning-paneel-fr.png "Nouvel ordre de travail")
 
-1. **Le client** — tapez un nom, un numéro de téléphone ou un numéro de client et cliquez sur **choisir**. Un numéro se trouve
+1. **Le client** — tapez un nom, un numéro de téléphone ou un numéro de client et cliquez sur le client. Un numéro se trouve
    quelle que soit sa notation : *0478 12 34 56* et *+32 478 12 34 56* trouvent le même client. Si le client n'existe pas encore,
    cliquez sur **Nouveau client :** suivi de ce que vous avez tapé (voir [Un nouveau client](#un-nouveau-client)).
 2. **Où** — l'adresse est déjà choisie : la seule adresse d'exécution du client, sinon son adresse principale. Choisissez-en une
@@ -477,6 +477,10 @@ planning (à partir de deux adresses), ouvre l'itinéraire de ce collaborateur c
   de route, et le total.
 - **Itinéraire optimal** met les mêmes adresses dans l'ordre le plus court. Le total du planning figure à côté, pour
   voir la différence.
+- **Les parties de la journée et les heures convenues** figurent près de l'arrêt, et l'itinéraire optimal en tient compte :
+  le travail du matin passe avant celui de l'après-midi, et un client avec une heure convenue ne se retrouve pas en fin de
+  tournée. Si l'équipe fait un détour à cause de cela, vous voyez combien de kilomètres et de minutes ferait l'itinéraire sans
+  ces accords. Vous savez ainsi s'il vaut la peine d'appeler un client.
 - **Ouvrir dans Google Maps** montre l'itinéraire sur la carte, dans l'ordre affiché. Google Maps accepte au plus 9
   arrêts par itinéraire ; si la journée en compte plus, vous recevez l'itinéraire en parties qui se suivent.
 - **Reprendre cet ordre** (avec l'itinéraire optimal affiché) met les ordres de travail de ce jour dans cet ordre dans

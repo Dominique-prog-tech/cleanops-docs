@@ -35,7 +35,8 @@ factuur van de werkorder gecrediteerd is.
 - **Tarief** — typ een deel van de omschrijving en kies het tarief: de lijst toont dan enkel de werkorders met dat
   tarief. Ook gearchiveerde tarieven staan erin, want oudere werkorders dragen ze nog. Het kruisje wist uw keuze.
 - **Planning** — **Nog in te plannen** toont het open werk zonder geplande datum, **Datum zonder medewerker** het open werk met een
-  datum waaraan nog niemand hangt. Hier komt u ook terecht vanaf de twee kaarten op het [dashboard](dashboard.md).
+  datum waaraan nog niemand hangt, en **Dag voorbij, niet uitgevoerd** het open werk waarvan de geplande dag voorbij is. Hier
+  komt u ook terecht vanaf de kaarten op het [dashboard](dashboard.md).
 - **Aangemaakt** — kies **Uit de app** voor enkel de werkorders die een medewerker in de [app](app/werkorder-aanmaken.md)
   aanmaakte, bijvoorbeeld om er het tarief op te zetten.
 - **Klant** — **Meer… → Werkorders** op de [klantfiche](klanten.md#de-knoppen-onderaan) opent deze lijst met enkel de
@@ -44,7 +45,10 @@ factuur van de werkorder gecrediteerd is.
 - **Zoeken** — de cursor staat meteen in het zoekveld. Er wordt gezocht in het nummer, de klant (op naam of klantnummer), de werf, het adres,
   het telefoonnummer, de medewerker en zijn [collega's](#collegas) (op hun code), het voertuig, de omschrijving, de instructies, de interne opmerking, het
   factuurnummer en het contractnummer. Accenten en spaties maken niet uit: *Liege* vindt ook *Liège*, *0475123456*
-  vindt ook *0475 12 34 56*, en *dewaele* vindt ook de klant *De Waele*.
+  vindt ook *0475 12 34 56*, en *dewaele* vindt ook de klant *De Waele*. Een nummer met *+32*
+  ervoor en een straat met huisnummer (*Kerkstraat 12*) werken ook. Vindt u niets, dan zegt CleanOps waar er gezocht is: de lijst
+  staat meestal op **Openstaand**, en daar zit een gefactureerde werkorder van vorige maand niet bij. Met **Zoek in alle
+  werkorders** zoekt u met één klik overal.
 - **Sorteren** — klik op een kolomtitel; nog eens klikken keert de volgorde om.
 - **Exporteren** — via de knop rechtsboven krijgt u de lijst zoals ze nu gefilterd is als bestand. Is de selectie te
   groot voor één bestand, dan zegt CleanOps hoeveel regels erin staan; verfijn dan uw filter.
@@ -54,8 +58,10 @@ factuur van de werkorder gecrediteerd is.
 ## Een nieuwe werkorder
 
 Een nieuwe werkorder maakt u op de fiche van de [klant](klanten.md): klik onderaan op **Nieuwe werkorder**. Of begin
-in deze lijst: klik rechtsboven op **Nieuwe werkorder**, zoek de klant op naam, telefoon of nummer en klik op **kies**. **Annuleren**
-brengt u dan terug naar de lijst, met uw filters. Hebt u de klant aan de lijn, dan gaat het sneller
+in deze lijst: klik rechtsboven op **Nieuwe werkorder**, zoek de klant op naam, telefoon of nummer en klik op de klant. **Annuleren**
+brengt u dan terug naar de lijst, met uw filters. Wie met uw tekst begint, staat bovenaan. Zijn er meer klanten dan de lijst toont,
+dan zegt CleanOps hoeveel: typ de gemeente of de straat erbij. Blijft er één over, dan kiest **Enter** hem. Staat hij er niet bij,
+klik dan op **Staat hij er niet bij? Nieuwe klant:**; na het bewaren gaat u verder met zijn werkorder. Hebt u de klant aan de lijn, dan gaat het sneller
 [vanuit de planning](planning.md#een-klant-aan-de-lijn-nieuwe-werkorder): daar maakt u ook meteen een nieuwe klant aan.
 
 ![Het scherm Nieuwe werkorder voor Tuincentrum De Linde, met de blokken Waar en wanneer, Werk en Toewijzing en facturatie](images/werkorder-nieuw.png "Nieuwe werkorder")

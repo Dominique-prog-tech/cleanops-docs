@@ -34,7 +34,7 @@ Het getal naast **Offertes** in het menu telt de verstuurde offertes die u vanda
 
 ## Een nieuwe offerte
 
-Klik op **Nieuwe offerte**, zoek de klant op naam of klantnummer en klik op **kies**. Onder elke naam staat het
+Klik op **Nieuwe offerte**, zoek de klant op naam of klantnummer en klik op de klant. Onder elke naam staat het
 adres, zodat u klanten met dezelfde naam uit elkaar houdt. Op de
 [klantfiche](klanten.md#de-knoppen-onderaan) staat dezelfde knop.
 
@@ -66,7 +66,7 @@ De offerte staat in drie blokken: **Offerte**, **Opmerkingen en afdruk** en **Li
 |---|---|
 | Opmerkingen (klant) | Komen op de offerte voor de klant. Met **Tekst invoegen…** eronder zet u een tekst uit [Factuurteksten](beheer/factuurteksten.md) achteraan, in de taal van de klant; daarna past u hem vrij aan. De vermelding bij 6 % btw staat er niet tussen: die hoort op de factuur. |
 | Interne opmerkingen | Enkel voor uzelf; ze komen niet op de offerte. |
-| Op de afdruk | Of de **Kolommen** (aantal, eenheid, eenheidsprijs) en de **Totalen** op de offerte komen. Zonder kolommen ziet de klant enkel de omschrijvingen en de bedragen per lijn. |
+| Op de afdruk | Of de **Kolommen** (aantal, eenheid, eenheidsprijs) en de **Totalen** op de offerte komen. Zonder kolommen ziet de klant enkel de omschrijvingen en de bedragen per lijn. Zonder totalen staat onder de lijnen **Bedragen zonder btw.**, zodat de klant weet dat er btw bijkomt. |
 
 ### De lijnen
 
@@ -93,7 +93,8 @@ Elke lijn is een onderdeel van het aanbod.
 Een offerte in concept bewaart u met **Bewaren**. Is ze al verstuurd, aanvaard of verloren, dan vraagt CleanOps wat u wilt:
 
 - **Bewaren / nieuwe versie**: de klant houdt de versie die hij kreeg, en uw wijzigingen worden een nieuwe versie met
-  hetzelfde nummer.
+  hetzelfde nummer. Die begint op **Concept**, want ze is nog niet vertrokken; koos u op het scherm zelf een andere
+  **Status**, dan geldt die.
 - **Versie overschrijven**: de wijzigingen vervangen de huidige versie.
 
 Ontbreekt er iets, zoals een btw-code op een lijn, dan zegt CleanOps wat.
@@ -109,6 +110,13 @@ Het tabblad **Versies** toont alle versies van de offerte, de nieuwste bovenaan.
 bewaard zijn, gaan daarbij niet mee; gebruik daarvoor **Bewaren / nieuwe versie**. Staan er zulke wijzigingen op het
 scherm, dan vraagt CleanOps eerst of u ze wilt achterlaten — net als bij **Dupliceren**, een oudere versie weer actief
 maken en een werkorder maken uit de offerte.
+
+Van een offerte is altijd precies één versie de actuele. Verwijdert u de actuele versie, dan gaat enkel die weg en wordt de vorige
+weer de actuele; het venster zegt welke. Zet u ze terug uit de [prullenbak](beheer/prullenbak.md), dan is zij het weer, tenzij er
+intussen een nieuwere versie is.
+
+Maakt u een werkorder uit een oudere versie, dan vraagt CleanOps eerst of u die bedoelt. Bevestigt u, dan neemt de werkorder de
+tekst en de bedragen van die versie over, en is die weer de actuele.
 
 ## De andere knoppen
 

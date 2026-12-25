@@ -38,7 +38,8 @@ de la note de crédit lorsque la facture de l'ordre a été créditée.
   travail avec ce tarif. Les tarifs archivés y figurent aussi, car des ordres plus anciens les portent encore. La croix
   efface votre choix.
 - **Planning** — **Encore à planifier** affiche le travail ouvert sans date planifiée, **Date sans collaborateur** le travail ouvert
-  avec une date mais sans personne. Vous arrivez aussi ici depuis les deux cartes du [tableau de bord](dashboard.fr.md).
+  avec une date mais sans personne, et **Jour passé, non exécuté** le travail ouvert dont le jour planifié est passé. Vous arrivez
+  aussi ici depuis les cartes du [tableau de bord](dashboard.fr.md).
 - **Créé** — choisissez **Depuis l'app** pour ne voir que les ordres de travail qu'un collaborateur a créés dans
   l'[application](app/werkorder-aanmaken.fr.md), par exemple pour y ajouter le tarif.
 - **Client** — **Plus… → Ordres de travail** sur la [fiche client](klanten.md#les-boutons-en-bas) ouvre cette liste
@@ -47,7 +48,10 @@ de la note de crédit lorsque la facture de l'ordre a été créditée.
 - **Rechercher** — le curseur est directement dans le champ de recherche. La recherche porte sur le numéro, le client (par nom ou numéro de client),
   le chantier, l'adresse, le téléphone, le collaborateur et ses [collègues](#collegues) (par leur code), le véhicule, la description, les instructions, la remarque
   interne, le numéro de facture et le numéro de contrat. Les accents et les espaces n'ont pas d'importance : *Liege* trouve
-  aussi *Liège*, *0475123456* trouve aussi *0475 12 34 56*, et *dewaele* trouve aussi le client *De Waele*.
+  aussi *Liège*, *0475123456* trouve aussi *0475 12 34 56*, et *dewaele* trouve aussi le client *De Waele*. Un
+  numéro précédé de *+32* et une rue avec son numéro (*Kerkstraat 12*) fonctionnent aussi. Si rien n'est trouvé, CleanOps dit où il
+  a cherché : la liste est en général sur **Ouverts**, et un ordre facturé le mois dernier n'y figure pas. **Chercher dans tous les
+  ordres de travail** cherche partout en un clic.
 - **Trier** — cliquez sur un titre de colonne ; un second clic inverse l'ordre.
 - **Exporter** — le bouton en haut à droite vous donne la liste, telle qu'elle est filtrée, sous forme de fichier. Si la
   sélection est trop grande pour un seul fichier, CleanOps indique combien de lignes il contient ; affinez alors votre
@@ -59,8 +63,10 @@ de la note de crédit lorsque la facture de l'ordre a été créditée.
 
 Un nouvel ordre de travail se crée depuis la fiche du [client](klanten.fr.md) : cliquez en bas sur
 **Nouvel ordre de travail**. Ou commencez dans cette liste : cliquez en haut à droite sur
-**Nouvel ordre de travail**, cherchez le client par nom, téléphone ou numéro et cliquez sur **choisir**. **Annuler** vous ramène alors à la
-liste, avec vos filtres. Si le client est au téléphone, c'est plus rapide [depuis le planning](planning.fr.md#un-client-au-telephone-nouvel-ordre-de-travail) :
+**Nouvel ordre de travail**, cherchez le client par nom, téléphone ou numéro et cliquez dessus. **Annuler** vous ramène alors à la
+liste, avec vos filtres. Les clients dont le nom commence par votre texte figurent en haut. S'il y en a plus que la liste n'en
+montre, CleanOps indique combien : ajoutez la commune ou la rue. S'il n'en reste qu'un, **Enter** le choisit. S'il n'y figure pas,
+cliquez sur **Pas dans la liste ? Nouveau client :** ; après l'enregistrement, vous continuez avec son ordre de travail. Si le client est au téléphone, c'est plus rapide [depuis le planning](planning.fr.md#un-client-au-telephone-nouvel-ordre-de-travail) :
 vous y créez aussi tout de suite un nouveau client.
 
 ![L'écran Nouvel ordre de travail pour Résidence Les Tilleuls, avec les blocs Où et quand, Travail et Affectation et facturation](images/werkorder-nieuw-fr.png "Nouvel ordre de travail")
