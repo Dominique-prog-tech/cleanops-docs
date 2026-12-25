@@ -119,7 +119,8 @@ Klik bij de klant op **Factureren…**. Het venster toont zijn te factureren wer
 
 Klik op **Factuur boeken** en bevestig. De factuur krijgt het volgende nummer. Zolang ze niet verstuurd of betaald is, kunt u ze nog
 [heropenen](facturen.md#heropenen); daarna zet u ze enkel nog recht met een creditnota. De
-factuur opent meteen met het afdrukvoorbeeld (zie [Facturen](facturen.md#afdrukken)). Is er geen enkele werkorder aangevinkt, dan
+factuur opent meteen met het afdrukvoorbeeld (zie [Facturen](facturen.md#afdrukken)). Met **← Facturatie** bovenaan de factuur gaat u
+verder met de volgende klant: de datum, de betaalwijze en uw zoekterm staan er nog. Is er geen enkele werkorder aangevinkt, dan
 zegt het venster dat bovenaan en wordt er niets geboekt.
 
 Veranderde een aangevinkte werkorder sinds u het venster opende, bijvoorbeeld omdat een collega het bedrag aanpaste, dan boekt

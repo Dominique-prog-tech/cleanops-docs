@@ -104,7 +104,7 @@ het [formulier voor kantoor](kantoor-werkorders.md#een-nieuwe-werkorder), waarme
 Een tik op een kaart opent de werkorder. Op een tablet staan de planning en de gekozen werkorder naast elkaar; op een
 telefoon opent de werkorder in een eigen scherm.
 
-Bovenaan de werkorder staan de klant, het adres met **Route**, **Bellen** voor het telefoonnummer, en wat er moet
+Bovenaan de werkorder staan de klant, het adres met **Route**, **Bellen** voor het telefoonnummer (het vaste nummer en de gsm, als ze allebei ingevuld zijn), en wat er moet
 gebeuren: **Opdracht**, **Instructie**, **Materiaal** en **Opmerking**, als ze ingevuld zijn. Wat de medewerker op de
 werkorder doet, leest u in [De werkorder](werkorder.md).
 

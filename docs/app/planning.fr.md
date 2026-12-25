@@ -106,7 +106,7 @@ le [formulaire du bureau](kantoor-werkorders.fr.md#un-nouvel-ordre-de-travail), 
 Un appui sur une carte ouvre l'ordre de travail. Sur une tablette, le planning et l'ordre choisi sont côte à côte ;
 sur un téléphone, l'ordre s'ouvre dans un écran à part.
 
-En haut de l'ordre figurent le client, l'adresse avec **Itinéraire**, **Appeler** pour le numéro de téléphone, et ce
+En haut de l'ordre figurent le client, l'adresse avec **Itinéraire**, **Appeler** pour le numéro de téléphone (le fixe et le GSM, si les deux sont remplis), et ce
 qu'il faut faire : **Mission**, **Instruction**, **Matériel** et **Remarque**, s'ils sont remplis. Ce que le
 collaborateur fait sur l'ordre de travail est décrit dans [L'ordre de travail](werkorder.fr.md).
 

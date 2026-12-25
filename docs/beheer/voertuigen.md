@@ -141,7 +141,9 @@ verzekering, een factuur van een herstelling.
 ## Een voertuig archiveren of terughalen
 
 Op de fiche staat onderaan rechts **Archiveren**. Een gearchiveerd voertuig verdwijnt uit de keuzelijsten en uit
-de keuringsherinnering, maar het blijft bestaan: werkorders en werkbonnen dragen het kenteken nog.
+de keuringsherinnering, maar het blijft bestaan: werkorders en werkbonnen dragen het kenteken nog. Is het nog het vaste voertuig
+van een medewerker, of staat er nog werk te doen met dat kenteken, dan zegt CleanOps dat vóór u bevestigt. Kies dan op de
+[fiche van de medewerker](../medewerkers.md) een ander voertuig.
 
 Wilt u het terug? Zet bovenaan de lijst de eerste keuzelijst op **Ook gearchiveerd**, open het voertuig en klik
 op **Terughalen**.

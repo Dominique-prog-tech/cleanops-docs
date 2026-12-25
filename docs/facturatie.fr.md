@@ -125,7 +125,8 @@ Cliquez sur **Facturer…** à côté du client. La fenêtre affiche ses ordres 
 
 Cliquez sur **Comptabiliser la facture** et confirmez. La facture reçoit le numéro suivant. Tant qu'elle n'est ni envoyée ni
 payée, vous pouvez encore la [rouvrir](facturen.fr.md#rouvrir) ; ensuite, seule une note de crédit la corrige. La facture s'ouvre aussitôt avec l'aperçu avant impression (voir
-[Factures](facturen.fr.md#imprimer)). Si aucun ordre de travail n'est coché, la fenêtre l'indique en haut et rien n'est
+[Factures](facturen.fr.md#imprimer)). Avec **← Facturation** en haut de la facture, vous continuez avec le client suivant : la date, le mode de paiement et votre
+recherche sont encore là. Si aucun ordre de travail n'est coché, la fenêtre l'indique en haut et rien n'est
 comptabilisé.
 
 Si un ordre coché a changé depuis l'ouverture de la fenêtre, par exemple parce qu'un collègue a adapté le montant, CleanOps ne

@@ -140,7 +140,9 @@ l'immatriculation, l'assurance, une facture de réparation.
 ## Archiver ou rétablir un véhicule
 
 Sur la fiche figure en bas à droite **Archiver**. Un véhicule archivé disparaît des listes de choix et du rappel
-de contrôle, mais il continue d'exister : les ordres et les bons de travail portent encore la plaque.
+de contrôle, mais il continue d'exister : les ordres et les bons de travail portent encore la plaque. S'il est encore le véhicule
+fixe d'un collaborateur, ou s'il reste du travail à faire avec cette plaque, CleanOps l'indique avant que vous confirmiez.
+Choisissez alors un autre véhicule sur la [fiche du collaborateur](../medewerkers.fr.md).
 
 Vous le voulez de retour ? Mettez en haut de la liste la première liste déroulante sur **Aussi archivés**, ouvrez
 le véhicule et cliquez sur **Rétablir**.

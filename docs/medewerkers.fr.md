@@ -85,12 +85,12 @@ est permis.
 
 | Champ | Explication |
 |---|---|
-| Actif | Si la personne fait partie de l'effectif. Celui qui ne travaille plus est mis sur inactif ; la fiche et tout l'historique subsistent. |
+| Actif | Si la personne fait partie de l'effectif. Celui qui ne travaille plus est mis sur inactif ; la fiche et tout l'historique subsistent. S'il reste du travail à son nom, CleanOps indique combien lors de l'enregistrement. Ensuite, la fiche affiche un message avec un lien vers ces ordres de travail, pour les confier à quelqu'un d'autre. |
 | Retraité | Une mention distincte d'Actif, pour afficher les retraités séparément. |
 | Date d'entrée en service | Le premier jour de travail. Avant ce jour, le collaborateur n'est pas compté lors de la composition des équipes. |
 | Chauffeur, Convoyeur | Le rôle dans une [équipe](ploegen.fr.md). Une personne peut être les deux. Pour les [collègues](werkorders.fr.md#collegues) d'un ordre de travail, il ne joue aucun rôle : vous choisissez parmi tous les collaborateurs actifs. |
 | Exclure du comptage d'équipe | Le collaborateur n'est pas compté dans les totaux des [Équipes](ploegen.fr.md#lapercu) (Planifiés, Disponibles, Libre (régime)). Il peut quand même faire partie d'une équipe. |
-| Véhicule | Le véhicule fixe du collaborateur. Quand un ordre de travail reçoit ce collaborateur, son véhicule y figure automatiquement — voir [Ordres de travail](werkorders.fr.md). Sur le planning, la plaque figure sous son nom ; vous y choisissez aussi un [autre véhicule pour un jour ou une période](planning.fr.md#le-vehicule-du-jour). Un véhicule mis hors service n'arrive plus sur du nouveau travail. |
+| Véhicule | Le véhicule fixe du collaborateur. Quand un ordre de travail reçoit ce collaborateur, son véhicule y figure automatiquement — voir [Ordres de travail](werkorders.fr.md). Sur le planning, la plaque figure sous son nom ; vous y choisissez aussi un [autre véhicule pour un jour ou une période](planning.fr.md#le-vehicule-du-jour). Si vous choisissez un autre véhicule fixe, CleanOps demande après l'enregistrement si ses ordres de travail à venir reçoivent aussi le nouveau véhicule. Un véhicule que vous avez choisi vous-même sur un ordre reste en place. Un véhicule archivé n'arrive plus sur du nouveau travail ; la fiche indique *(archivé)*. |
 | Priorité | Détermine l'ordre : plus elle est élevée, plus la personne figure haut, dans cette liste et partout où vous choisissez un collaborateur. Vos chauffeurs habituels se retrouvent ainsi en tête. |
 | Pas dans les listes de choix | Pour un emplacement comme *En attente* : une ligne du planning qui n'est pas une personne. |
 | Régime de travail | Les jours où la personne travaille, avec à côté le pourcentage d'une semaine à temps plein. Les congés ne comptent que ces jours-là. |

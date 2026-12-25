@@ -19,7 +19,7 @@ les clients d'aujourd'hui et de demain (voir [Sans réseau](aan-de-slag.fr.md#sa
 
 ![La fiche de Tuincentrum De Linde dans l'application : le numéro de client, le téléphone et l'e-mail, l'adresse principale et les adresses d'exécution avec accessibilité, instruction de travail, matériel, remarque et les ordres de travail à cette adresse](../images/app-klantkaart-fr.png "La fiche client"){ width="560" }
 
-En haut figurent le numéro de client, le téléphone et l'adresse e-mail ; un appui appelle ou envoie un e-mail. Si le
+En haut figurent le numéro de client, le téléphone, le GSM et l'adresse e-mail ; un appui appelle ou envoie un e-mail. Si le
 client est bloqué ou n'accepte plus de nouveaux ordres, une carte l'indique, comme le bureau le voit.
 
 En dessous suit une carte par adresse : d'abord l'**adresse principale**, puis chaque **adresse d'exécution**. Sur

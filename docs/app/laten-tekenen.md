@@ -42,6 +42,9 @@ De medewerker vult de **Naam van wie tekent** in. Wil de klant iets kwijt, dan t
 De klant tekent met de vinger in het witte vlak; met **Wissen** begint hij opnieuw. Tot slot tikt de medewerker op
 **Ondertekenen**.
 
+Vanaf app-versie 1.4.24 brengt de terugknop van het toestel hem hier terug naar **Nakijken**; de handtekening blijft staan. Sluit hij
+daarna het scherm terwijl er al iets ingevuld is, dan vraagt de app eerst of dat mag.
+
 ![Het tekenscherm met de Naam van wie tekent Marc Verhaeghe, Opmerking toevoegen, het witte vlak met een handtekening, en de knoppen Wissen en Ondertekenen](../images/app-tekenen.png "Tekenen"){ width="560" }
 
 Daarmee is de werkorder **afgerond**: ze krijgt de status **Te factureren** en staat klaar voor de

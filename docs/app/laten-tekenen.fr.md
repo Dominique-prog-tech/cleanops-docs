@@ -45,6 +45,9 @@ Le collaborateur indique le **Nom du signataire**. Si le client veut ajouter que
 remarque**. Le client signe avec le doigt dans le cadre blanc ; **Effacer** permet de recommencer. Enfin, le
 collaborateur appuie sur **Signer**.
 
+À partir de la version 1.4.24 de l'application, le bouton retour de l'appareil le ramène ici à l'étape **Vérifier** ; la signature
+reste. S'il ferme ensuite l'écran alors que quelque chose est déjà rempli, l'application pose d'abord la question.
+
 ![L'écran de signature avec le Nom du signataire Claire Dumont, Ajouter une remarque, le cadre blanc avec une signature, et les boutons Effacer et Signer](../images/app-tekenen-fr.png "Signer"){ width="560" }
 
 L'ordre de travail est alors **terminé** : il passe au statut **À facturer** et est prêt pour la

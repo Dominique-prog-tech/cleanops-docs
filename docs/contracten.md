@@ -87,7 +87,7 @@ krijgt het tarief 0 €, zonder eigen btw-code die van het contract.
 - Elke **nieuwe** werkorder van dit contract krijgt deze lijnen als
   [bijkomende lijnen](werkorders.md#bijkomende-lijnen). Werkorders die er al zijn, veranderen niet.
 - Met een afgesproken prijs krijgt de lijn op de werkorder aantal × prijs. Zonder prijs vult u de prijs op de werkorder in. De eenheid
-  vult u altijd op de werkorder in.
+  komt van het tarief van de lijn; een lijn zonder tarief krijgt er geen.
 - Zolang de werkorders nog uit de vorige toepassing komen, kunnen er geen bijkomende lijnen bij.
 
 **Opmerkingen**
@@ -100,7 +100,7 @@ krijgt het tarief 0 €, zonder eigen btw-code die van het contract.
 
 | Veld | Toelichting |
 |---|---|
-| Uitvoeringsadres | Het adres van de klant of een van zijn uitvoeringsadressen. Met **Nieuw uitvoeringsadres** maakt u er een aan; daarna keert u terug naar het contract. |
+| Uitvoeringsadres | Het adres van de klant of een van zijn uitvoeringsadressen. De werkinstructie, het materiaal, de opmerking en het telefoonnummer van dat adres komen op elke nieuwe werkorder, net als bij een werkorder die u zelf maakt. Met **Nieuw uitvoeringsadres** maakt u er een aan; daarna keert u terug naar het contract. |
 
 **Ritme en planning**
 
