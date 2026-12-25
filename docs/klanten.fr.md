@@ -107,6 +107,10 @@ adresse e-mail, un numéro de téléphone ou un numéro de TVA incorrect est ref
 modifiez. Une ancienne valeur à laquelle vous ne touchez pas n'empêche pas d'enregistrer ; corrigez-la quand vous
 disposez des bonnes données. **Annuler** vous ramène à la liste sans sauvegarder.
 
+Si vous modifiez l'adresse du client et que l'ancienne figure encore sur une adresse d'exécution ou sur des ordres de travail ouverts, CleanOps
+demande après l'enregistrement s'ils doivent suivre : **Adapter** ou **Laisser**. Choisissez **Laisser** si l'équipe travaille encore à
+l'ancienne adresse, par exemple parce que seul le bureau du client a déménagé. Les ordres exécutés, signés ou facturés restent toujours.
+
 ### L'onglet Adresses
 
 Les adresses d'exécution : les lieux où le travail est effectué. Un client possédant plusieurs bâtiments a une

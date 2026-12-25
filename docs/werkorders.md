@@ -361,6 +361,9 @@ Het tabblad **Notities** bundelt wat er over deze werkorder genoteerd werd: door
 de medewerker. Met **Zoeken in de notities…** vindt u er een terug. Het tabblad toont hoeveel notities er zijn, bijvoorbeeld
 **Notities (2)**, en ze staan ook bij de [facturatie](#facturatie).
 
+De ploeg leest deze notities in de app, ook wat u op het kantoor schrijft. Is het enkel voor kantoor bedoeld, zet het dan in
+**Interne opmerking** op de fiche: dat veld ziet de ploeg niet.
+
 Met **+ Notitie** voegt u er zelf een toe: een **Onderwerp** (verplicht), **Wanneer** en de **Tekst**. Ga met de muis
 over een notitie voor **Bewerken** en **Verwijderen**. Een verwijderde notitie verdwijnt uit de lijst, maar blijft
 bewaard in de historiek.

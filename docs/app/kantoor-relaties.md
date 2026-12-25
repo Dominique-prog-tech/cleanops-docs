@@ -45,6 +45,7 @@ de app niets.
 
 - **Een nieuwe klant:** tik onderaan de lijst op **Nieuwe klant**. Na **Bewaren** opent zijn fiche.
 - **Een klant wijzigen:** tik op de fiche rechtsboven op het potlood. Na **Bewaren** komt u terug op de fiche.
+  Wijzigde u het adres en staat het oude nog op een uitvoeringsadres of op open werkorders, dan zegt de app hoeveel. Pas ze aan op de computer.
 
 Het formulier heeft drie delen:
 

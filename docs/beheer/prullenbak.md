@@ -43,6 +43,11 @@ records staan altijd onderaan.
 Zoek in het zoekveld bovenaan, of filter per kolom. Met **Exporteren** bewaart u de lijst als Excel-, CSV- of
 PDF-bestand. Is er niets verwijderd, dan staat er **De prullenbak is leeg.**
 
+## Een fiche die in de prullenbak ligt
+
+Opent u een werkorder, contract, offerte of klant die verwijderd is, bijvoorbeeld via een oude link, dan zegt de fiche dat ze in de prullenbak staat.
+Met **Naar de prullenbak** gaat u erheen. Verwijderde een collega het record terwijl u het open had, dan bewaart CleanOps niet en zegt het waarom.
+
 ## Een record herstellen
 
 Klik achteraan de rij op **Herstellen**. Het record staat meteen terug op zijn plaats en verdwijnt uit de prullenbak.

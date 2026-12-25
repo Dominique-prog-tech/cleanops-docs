@@ -103,6 +103,10 @@ telefoonnummer of btw-nummer dat niet klopt, wordt geweigerd zodra u het ingeeft
 niet aan raakt, houdt het bewaren niet tegen; verbeter ze wel wanneer u de juiste gegevens hebt. **Annuleren** brengt
 u terug naar de lijst zonder te bewaren.
 
+Wijzigt u het adres van de klant, en staat het oude nog op een uitvoeringsadres of op open werkorders, dan vraagt CleanOps na het bewaren of
+die mee moeten: **Aanpassen** of **Laten staan**. Kies **Laten staan** als de ploeg nog op het oude adres werkt, bijvoorbeeld omdat enkel
+het kantoor van de klant verhuisde. Uitgevoerde, getekende en gefactureerde werkorders blijven altijd staan.
+
 ### Het tabblad Adressen
 
 De uitvoeringsadressen: de plaatsen waar het werk gebeurt. Een klant met meerdere panden heeft één adres op zijn

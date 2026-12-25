@@ -55,7 +55,8 @@ Chaque ligne a à gauche une barre de couleur, dans les mêmes couleurs que le t
 - **rouge**, avec *Non exécuté* : un ordre de travail d'un jour passé qui n'est pas encore exécuté ;
 - *Retour* en orange (à partir de la version 1.4.0) : l'équipe doit repasser pour ce bon de travail ;
 - la **couleur du collaborateur** : du travail planifié ;
-- les congés, les blocs et les déchargements figurent comme sur le tableau ; un déchargement fait est en vert ;
+- les congés, les blocs et les déchargements figurent comme sur le tableau ; un déchargement fait est en vert. Seul celui qui a le droit
+  **Voir les collaborateurs** voit pourquoi quelqu'un est absent ; sinon, il est écrit *Absent* ;
 - une ligne grise **avec** suivie d'un nom : ce jour-là, le collaborateur accompagne comme [collègue](../werkorders.fr.md#collegues)
   le travail de ce nom. Elle ne se glisse pas ; l'ordre de travail lui-même figure dans la ligne du collaborateur.
 

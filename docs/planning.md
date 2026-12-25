@@ -282,6 +282,10 @@ Het tijdsdeel kiest u op de [werkorderfiche](werkorders.md#planning-en-uitvoerin
   **↓ Achteraan**. Laat de kaart daar los, of klik erop: de werkorder komt na de laatste werkorder van die dag.
 - **Zonder muis** — klik een kaart: bovenaan staat *Werkorder … gekozen*. Klik dan een andere kaart of een lege plaats
   in een dag. Met **Annuleren** kiest u niets.
+- **Een zet terugdraaien** — na elke zet zegt een regel bovenaan waar de werkorder nu staat. Met **Ongedaan maken** gaat ze terug
+  naar haar vorige dag, medewerker en plaats. De regel verdwijnt bij uw volgende zet. Verplaatste een collega de werkorder
+  intussen, dan verandert er niets en zegt CleanOps dat. De knop is er niet als de nieuwe medewerker al als collega op de werkorder stond.
+  Bij een blok of een losbeurt staat deze regel er niet: sleep ze zelf terug.
 - **Werk zonder datum inplannen** — sleep de kaart van links naar een dag.
 - **Terug naar Nog in te plannen** — sleep een kaart van het bord naar de kolom **Nog in te plannen** links. Zolang u een
   werkorder van het bord sleept of gekozen hebt, staat daar bovenaan een vak om ze los te laten of aan te klikken. De werkorder
@@ -315,8 +319,9 @@ in de garage, een dag op het depot.
 
 Een blok staat ook op de afgedrukte planning.
 
-**Verlof** uit de verlofmodule verschijnt vanzelf als rood blok bovenaan het vak, met de soort, "halve dag" op de eerste
-dag van een halve dag, en de omschrijving. U wijzigt het niet op het planbord maar op de fiche van de medewerker (zie
+**Verlof** uit de verlofmodule verschijnt vanzelf als rood blok bovenaan het vak, met "halve dag" op de eerste
+dag van een halve dag. De soort en de omschrijving ziet enkel wie het recht **Medewerkers bekijken** heeft; voor de anderen staat
+er **Afwezig**. U wijzigt het niet op het planbord maar op de fiche van de medewerker (zie
 [Medewerkers](medewerkers.md)).
 
 ### Het voertuig van de dag
@@ -446,6 +451,9 @@ pagina aan; een pagina telt 200 werkorders, zodat ook een drukke week er in éé
 Bij **Toewijzen…** en **Verplaatsen…** vervalt de handmatige plaats in de dag: de werkorder komt op haar tijdsdeel. Bij
 **Wisselen** blijft de volgorde in de dag.
 
+Rondde de ploeg een aangevinkte werkorder intussen af, dan blijft die staan zoals ze is, en noemt CleanOps haar nummer. Bij
+**Wisselen** wijzigt er dan niets: vernieuw de lijst en probeer opnieuw.
+
 Kiest u een andere periode, een ander filter of een andere zoekterm, dan vervalt de selectie. Zo raakt een knop nooit werk dat u niet meer ziet.
 
 ### De dagroute
@@ -492,7 +500,7 @@ de telefoon van het adres (anders die van de klant, en die van de werkorder erbi
 *Terugbellen* zolang de klant nog teruggebeld moet worden), de omschrijving met de geschatte hoeveelheid, de instructies en het
 materiaal (met *Materiaal:* ervoor), en het voertuig — die kolom staat er enkel als minstens één werkorder op het blad een voertuig heeft.
 Onder elke werkorder staan lege vakken **Starttijd**, **Eindtijd** en **Notities**, die de ploeg met de
-hand invult. Het werk zonder datum staat achteraan onder *Nog in te plannen*. Een dag of een medewerker staat nooit alleen
+hand invult. Bij wie verlof heeft of ziek is, staat enkel **Afwezig**, nooit de reden: dit blad gaat mee met de ploegen. Het werk zonder datum staat achteraan onder *Nog in te plannen*. Een dag of een medewerker staat nooit alleen
 onderaan een blad: de kop gaat mee naar het volgende blad, bij zijn werkorders.
 
 Het overzicht opent in een **Afdrukvoorbeeld**. Met **Downloaden** bewaart u het als PDF; met het printerteken in de

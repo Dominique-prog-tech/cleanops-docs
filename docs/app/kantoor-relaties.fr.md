@@ -45,6 +45,8 @@ réseau, l'application n'enregistre rien.
 
 - **Un nouveau client :** touchez **Nouveau client** en bas de la liste. Après **Enregistrer**, sa fiche s'ouvre.
 - **Modifier un client :** sur la fiche, touchez le crayon en haut à droite. Après **Enregistrer**, vous revenez sur la fiche.
+  Si vous avez modifié l'adresse et que l'ancienne figure encore sur une adresse d'exécution ou des ordres de travail ouverts, l'application indique combien.
+  Adaptez-les sur l'ordinateur.
 
 Le formulaire comporte trois parties :
 

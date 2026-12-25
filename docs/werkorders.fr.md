@@ -373,6 +373,9 @@ l'[application mobile](app/werkorder.fr.md#notes), ou au bureau. Une note de l'a
 collaborateur. **Rechercher dans les notes…** vous permet d'en retrouver une. L'onglet indique combien de notes il y a, par
 exemple **Notes (2)**, et elles figurent aussi dans la [facturation](#facturation).
 
+L'équipe lit ces notes dans l'application, y compris ce que vous écrivez au bureau. Si c'est uniquement pour le bureau, notez-le dans
+**Remarque interne** sur la fiche : l'équipe ne voit pas ce champ.
+
 Avec **+ Note**, vous en ajoutez une vous-même : un **Objet** (obligatoire), **Quand** et le **Texte**. Passez la souris
 sur une note pour **Modifier** et **Supprimer**. Une note supprimée disparaît de la liste, mais reste conservée dans
 l'historique.

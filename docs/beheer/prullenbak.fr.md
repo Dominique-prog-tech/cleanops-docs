@@ -43,6 +43,11 @@ quand. Ces enregistrements figurent toujours en bas.
 Cherchez dans le champ de recherche en haut, ou filtrez par colonne. Avec **Exporter**, vous enregistrez la liste en
 fichier Excel, CSV ou PDF. Si rien n'a été supprimé, la mention **La corbeille est vide.** s'affiche.
 
+## Une fiche qui se trouve dans la corbeille
+
+Si vous ouvrez un ordre de travail, un contrat, un devis ou un client supprimé, par exemple via un ancien lien, la fiche indique qu'il se trouve dans la
+corbeille. **Vers la corbeille** vous y mène. Si un collègue a supprimé l'enregistrement pendant que vous l'aviez ouvert, CleanOps n'enregistre pas et en indique la raison.
+
 ## Restaurer un enregistrement
 
 Cliquez en fin de ligne sur **Restaurer**. L'enregistrement est immédiatement remis à sa place et disparaît de la

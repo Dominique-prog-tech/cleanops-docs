@@ -180,12 +180,18 @@ exécutés, signés ni facturés. Si quelqu'un a adapté le prix d'un ordre, cel
 ajouté ou modifié une ligne, ses lignes restent telles quelles. Si vous choisissez **Laisser**, seuls les ordres que
 CleanOps crée à partir de maintenant reçoivent le nouveau prix.
 
+### Si vous modifiez l'adresse
+
+Si vous choisissez une autre adresse d'exécution sur un contrat, CleanOps demande après l'enregistrement si les ordres de travail à venir
+doivent suivre : **Adapter** ou **Laisser**. Cela ne vaut que pour les ordres pas encore exécutés, signés ni facturés qui portent encore
+l'ancienne adresse. Si quelqu'un a choisi une autre adresse pour un ordre, celui-ci la garde.
+
 ### Si vous modifiez le rythme
 
 Si vous modifiez le rythme d'un contrat qui a déjà des ordres de travail pour les prochains temps, CleanOps demande
 après l'enregistrement s'il faut les recalculer : **Recalculer** ou **Laisser**. Seuls les ordres auxquels personne
 n'a touché entrent en ligne de compte. Un ordre exécuté, ou que quelqu'un a planifié ou modifié, reste toujours. Un
-ordre que le contrat a lui-même confié à son exécutant est bien recalculé.
+ordre que le contrat a lui-même confié à son exécutant est bien recalculé, même s'il a reçu les pièces jointes du contrat.
 
 ### L'onglet Ordres de travail
 
@@ -261,7 +267,8 @@ supprimer : **Supprimer** ou **Laisser**.
 
 **Le prochain passage ne tombe pas le jour attendu.**
 Le rythme part du dernier passage, pas de la date de début. Si un passage tombe un week-end ou un jour férié, il
-glisse au jour ouvrable suivant ; en « tous les … jours », les passages suivants glissent aussi. Le cadre sur la fiche montre quel passage compte comme dernier.
+glisse au jour ouvrable suivant ; en « tous les … jours », les passages suivants glissent aussi. Avec un rythme
+mensuel en fin de mois, ce jour ouvrable peut tomber dans le mois suivant ; le passage d'après revient dans son propre mois. Le cadre sur la fiche montre quel passage compte comme dernier.
 
 **Je veux suspendre temporairement un contrat.**
 Cochez **En pause**. Pour l'arrêter définitivement, indiquez une **Fin**.

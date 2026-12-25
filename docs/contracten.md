@@ -179,12 +179,19 @@ getekend of gefactureerd zijn. Paste iemand de prijs van een werkorder aan, dan 
 een lijn aan toe of wijzigde hij een lijn, dan blijven haar lijnen zoals ze zijn. Kiest u **Laten staan**, dan krijgen
 enkel de werkorders die CleanOps vanaf nu maakt de nieuwe prijs.
 
+### Als u het adres wijzigt
+
+Kiest u een ander uitvoeringsadres op een contract, dan vraagt CleanOps na het bewaren of de komende werkorders mee moeten:
+**Aanpassen** of **Laten staan**. Dat geldt enkel voor werkorders die nog niet uitgevoerd, getekend of gefactureerd zijn en die nog het
+oude adres dragen. Koos iemand voor een werkorder een ander adres, dan houdt die dat adres.
+
 ### Als u het ritme wijzigt
 
 Wijzigt u het ritme van een contract dat al werkorders voor de komende tijd heeft, dan vraagt CleanOps na het
 bewaren of die opnieuw berekend moeten worden: **Opnieuw berekenen** of **Laten staan**. Enkel de werkorders die
 niemand aanraakte, komen daarvoor in aanmerking. Een werkorder die uitgevoerd is, of die iemand inplande of aanpaste,
-blijft altijd staan. Een werkorder die het contract zelf aan zijn uitvoerder gaf, wordt wel opnieuw berekend.
+blijft altijd staan. Een werkorder die het contract zelf aan zijn uitvoerder gaf, wordt wel opnieuw berekend, ook als ze de bijlagen van het
+contract meekreeg.
 
 ### Het tabblad Werkorders
 
@@ -257,7 +264,8 @@ werkorders voor de komende tijd die niemand aanraakte, dan vraagt CleanOps of di
 
 **De volgende beurt valt niet op de dag die ik verwacht.**
 Het ritme loopt vanaf de laatste beurt, niet vanaf de startdatum. Valt een beurt in het weekend of op een feestdag,
-dan schuift ze naar de volgende werkdag; bij "om de … dagen" schuiven de volgende beurten mee. Het kader op de fiche toont welke beurt als laatste telt.
+dan schuift ze naar de volgende werkdag; bij "om de … dagen" schuiven de volgende beurten mee. Bij een maandelijks ritme
+op het einde van de maand kan die werkdag in de volgende maand vallen; de beurt daarna valt weer in haar eigen maand. Het kader op de fiche toont welke beurt als laatste telt.
 
 **Ik wil een contract tijdelijk stopzetten.**
 Vink **On hold** aan. Wilt u het voorgoed stoppen, vul dan een **Einde** in.

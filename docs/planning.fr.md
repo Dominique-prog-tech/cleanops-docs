@@ -288,6 +288,10 @@ Vous choisissez la partie de journée sur la [fiche de l'ordre de travail](werko
   sous le travail de chaque jour. Lâchez-y la carte, ou cliquez dessus : l'ordre vient après le dernier ordre de ce jour.
 - **Sans souris** — cliquez une carte : en haut apparaît *Ordre … choisi*. Cliquez ensuite une autre carte ou un
   endroit vide d'un jour. **Annuler** ne choisit rien.
+- **Revenir sur un déplacement** — après chaque déplacement, une ligne en haut indique où se trouve maintenant l'ordre. **Annuler le
+  déplacement** le remet à son jour, chez son collaborateur et à sa place d'avant. La ligne disparaît à votre prochain
+  déplacement. Si un collègue a déplacé l'ordre entre-temps, rien ne change et CleanOps l'indique. Le bouton n'apparaît pas si
+  le nouveau collaborateur figurait déjà comme collègue sur l'ordre. Pour un bloc ou un déchargement, cette ligne n'existe pas : glissez-le vous-même.
 - **Planifier du travail sans date** — glissez la carte de la gauche vers un jour.
 - **Retour à Encore à planifier** — glissez une carte du tableau vers la colonne **Encore à planifier** à gauche. Tant que
   vous glissez ou avez choisi un ordre du tableau, une zone apparaît en haut de cette colonne pour le lâcher ou le cliquer.
@@ -323,8 +327,9 @@ le véhicule au garage, une journée au dépôt.
 
 Un bloc figure aussi sur le planning imprimé.
 
-Les **congés** du module congés apparaissent d’eux-mêmes comme un bloc rouge en haut de la case, avec le type,
-« demi-journée » le premier jour d’une demi-journée, et la description. Vous ne les modifiez pas sur le tableau de
+Les **congés** du module congés apparaissent d’eux-mêmes comme un bloc rouge en haut de la case, avec
+« demi-journée » le premier jour d’une demi-journée. Seul celui qui a le droit **Voir les collaborateurs** voit le type et la
+description ; pour les autres, il est écrit **Absent**. Vous ne les modifiez pas sur le tableau de
 planning mais sur la fiche du collaborateur (voir [Collaborateurs](medewerkers.md)).
 
 ### Le véhicule du jour
@@ -456,6 +461,9 @@ l'en-tête coche tout ce qui figure sur la page ; une page compte 200 ordres, de
 Avec **Attribuer** et **Déplacer**, la place manuelle dans la journée disparaît : l'ordre vient à sa partie de
 journée. Avec **Échanger**, l'ordre dans la journée reste.
 
+Si l'équipe a terminé entre-temps un ordre coché, il reste tel quel et CleanOps cite son numéro. Avec **Échanger**, rien ne change
+alors : actualisez la liste et réessayez.
+
 Si vous choisissez une autre période, un autre filtre ou une autre recherche, la sélection disparaît. Ainsi, un bouton ne touche jamais du travail
 que vous ne voyez plus.
 
@@ -505,7 +513,8 @@ client et le chantier, l'adresse, le téléphone de l'adresse (sinon celui du cl
 *Rappeler* tant que le client doit encore être rappelé), la description avec le volume estimé,
 les instructions et le matériel (précédé de *Matériel :*), et le véhicule — cette colonne n'apparaît que si au moins un
 ordre de la feuille a un véhicule. Sous chaque ordre figurent des cases vides **Heure de début**,
-**Heure de fin** et **Notes**, que l'équipe remplit à la main. Le travail sans date se trouve à la fin sous *À planifier*.
+**Heure de fin** et **Notes**, que l'équipe remplit à la main. Pour qui est en congé ou malade, seul **Absent** est imprimé, jamais la raison : cette
+feuille part avec les équipes. Le travail sans date se trouve à la fin sous *À planifier*.
 Un jour ou un collaborateur ne reste jamais seul en bas d'une page : l'en-tête passe à la page suivante, avec ses ordres.
 
 L'aperçu s'ouvre dans une fenêtre **Aperçu avant impression**. **Télécharger** l'enregistre en PDF ; avec l'icône
