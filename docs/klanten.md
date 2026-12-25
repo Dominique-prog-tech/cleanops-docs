@@ -78,7 +78,7 @@ De fiche staat in vijf blokken: **Identificatie**, **Adres**, **Contact**, **Fac
 | Veld | Toelichting |
 |---|---|
 | Contactpersoon | De contactpersoon bij de klant. |
-| Telefoon, Gsm, Fax, E-mail | Een telefoonnummer, gsm-nummer of e-mailadres moet geldig zijn; de fax niet. |
+| Telefoon, Gsm, Fax, E-mail | Een telefoonnummer, gsm-nummer of e-mailadres dat u invult of wijzigt, moet geldig zijn; de fax niet. |
 
 **Facturatie en rappels**
 
@@ -275,9 +275,9 @@ blijven op de [planning](planning.md) staan. Verzet of verwijder ze daar als het
 
 ## Veelgestelde vragen
 
-**Ik kan een klant niet bewaren: "Ongeldig e-mailadres" (of telefoonnummer).**
-Het veld bevat een waarde die niet klopt, bijvoorbeeld een spatie midden in een e-mailadres, of een punt of het teken **>** achteraan.
-Ook een adres dat al langer op de fiche staat, moet kloppen voor u de fiche kunt bewaren. Verbeter het veld en sla opnieuw op.
+**Ik kan een klant niet bewaren: "Ongeldig e-mailadres" of "Telefoon: dit is geen geldig Belgisch of Nederlands nummer".**
+U hebt dat veld net ingevuld of gewijzigd, en het bevat een waarde die niet klopt, bijvoorbeeld een spatie midden in een e-mailadres, of een punt of het teken **>** achteraan.
+Verbeter het veld en bewaar opnieuw. Een oude waarde waar u niet aan raakt, houdt het bewaren niet tegen.
 
 **Ik vind een klant niet terug.**
 Zoek op een deel van de naam, de straat, de postcode of het telefoonnummer. Staat de klant er echt niet meer,

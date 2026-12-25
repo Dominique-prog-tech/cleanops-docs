@@ -63,7 +63,7 @@ Après le code postal, Commune propose les localités de ce code ; vous pouvez a
 **Itinéraire** ouvrent l'adresse dans Google Maps, dans un nouvel onglet.
 
 **Contact** — personne de contact, e-mail, deux numéros de téléphone et fax. Une adresse e-mail ou un numéro de
-téléphone rempli doit être valide ; le laisser vide est permis.
+téléphone que vous saisissez ou modifiez doit être valide ; le laisser vide est permis.
 
 **Paiement**
 

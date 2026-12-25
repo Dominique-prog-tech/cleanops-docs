@@ -78,7 +78,7 @@ La fiche se compose de quatre blocs.
 code postal, Commune propose les localités de ce code (9800 : Deinze, Astene, Vinkt…) ; vous pouvez aussi taper
 vous-même.
 
-**Contact** — téléphone, GSM et e-mail. Un numéro ou une adresse e-mail saisi doit être valide ; les laisser vides
+**Contact** — téléphone, GSM et e-mail. Un numéro ou une adresse e-mail que vous saisissez ou modifiez doit être valide ; les laisser vides
 est permis.
 
 **Affectation et régime de travail**

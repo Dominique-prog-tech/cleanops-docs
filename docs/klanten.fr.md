@@ -82,7 +82,7 @@ La fiche est répartie en cinq blocs : **Identification**, **Adresse**, **Contac
 | Champ | Explication |
 |---|---|
 | Personne de contact | La personne de contact chez le client. |
-| Téléphone, GSM, Fax, E-mail | Un numéro de téléphone, de GSM ou une adresse e-mail doit être valide ; le fax non. |
+| Téléphone, GSM, Fax, E-mail | Un numéro de téléphone, de GSM ou une adresse e-mail que vous saisissez ou modifiez doit être valide ; le fax non. |
 
 **Facturation et rappels**
 
@@ -286,9 +286,9 @@ doit plus être fait.
 
 ## Questions fréquentes
 
-**Je ne peux pas enregistrer un client : « Adresse e-mail invalide » (ou numéro de téléphone).**
-Le champ contient une valeur incorrecte, par exemple une espace au milieu d'une adresse e-mail, ou un point ou le signe **>** à la fin.
-Même une adresse qui figure déjà depuis longtemps sur la fiche doit être correcte pour pouvoir enregistrer. Corrigez le champ et enregistrez à nouveau.
+**Je ne peux pas enregistrer un client : « Adresse e-mail invalide » ou « Téléphone : ce n'est pas un numéro belge ou néerlandais valide ».**
+Vous venez de remplir ou de modifier ce champ, et il contient une valeur incorrecte, par exemple une espace au milieu d'une adresse e-mail, ou un point ou le signe **>** à la fin.
+Corrigez le champ et enregistrez à nouveau. Une ancienne valeur à laquelle vous ne touchez pas n'empêche pas d'enregistrer.
 
 **Je ne retrouve pas un client.**
 Cherchez sur une partie du nom, la rue, le code postal ou le numéro de téléphone. Si le client n'y est vraiment

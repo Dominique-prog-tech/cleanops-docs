@@ -75,7 +75,7 @@ De fiche bestaat uit vier blokken.
 **Adres** — straat, nummer, postcode, gemeente en land; postcode en gemeente zijn verplicht. Na de postcode biedt
 Gemeente de plaatsen van die postcode aan (9800: Deinze, Astene, Vinkt…); u mag ook zelf typen.
 
-**Contact** — telefoon, gsm en e-mail. Een ingevuld nummer of e-mailadres moet geldig zijn; leeg laten mag.
+**Contact** — telefoon, gsm en e-mail. Een nummer of e-mailadres dat u invult of wijzigt, moet geldig zijn; leeg laten mag.
 
 **Inzet en werkregime**
 

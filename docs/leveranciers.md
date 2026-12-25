@@ -62,8 +62,8 @@ Bovenaan staan de naam en het nummer, daaronder de tabbladen **Fiche**, **Aankoo
 biedt Gemeente de plaatsen van die postcode aan; u mag ook zelf typen. Daaronder openen **Kaart** en **Route** het adres in
 Google Maps, in een nieuw tabblad.
 
-**Contact** — contactpersoon, e-mail, twee telefoonnummers en fax. Een ingevuld e-mailadres of telefoonnummer
-moet geldig zijn; leeg laten mag.
+**Contact** — contactpersoon, e-mail, twee telefoonnummers en fax. Een e-mailadres of telefoonnummer
+dat u invult of wijzigt, moet geldig zijn; leeg laten mag.
 
 **Betaling**
 
