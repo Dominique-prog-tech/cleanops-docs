@@ -103,7 +103,7 @@ krijgt het tarief 0 €, zonder eigen btw-code die van het contract.
 
 | Veld | Toelichting |
 |---|---|
-| Uitvoeringsadres | Het adres van de klant of een van zijn uitvoeringsadressen. De werkinstructie, het materiaal, de opmerking en het telefoonnummer van dat adres komen op elke nieuwe werkorder, net als bij een werkorder die u zelf maakt. Met **Nieuw uitvoeringsadres** maakt u er een aan; daarna keert u terug naar het contract. |
+| Uitvoeringsadres | Het adres van de klant of een van zijn uitvoeringsadressen. De werkinstructie, het materiaal en de opmerking van dat adres en het telefoonnummer van de klant komen op elke nieuwe werkorder, net als bij een werkorder die u zelf maakt. Met **Nieuw uitvoeringsadres** maakt u er een aan; daarna keert u terug naar het contract. |
 
 **Ritme en planning**
 

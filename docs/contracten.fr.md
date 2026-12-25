@@ -103,7 +103,7 @@ vient de la ligne. Sans prix convenu, le tarif reçoit 0 €, sans code TVA prop
 
 | Champ | Explication |
 |---|---|
-| Adresse d'exécution | L'adresse du client ou l'une de ses adresses d'exécution. L'instruction de travail, le matériel, la remarque et le numéro de téléphone de cette adresse arrivent sur chaque nouvel ordre de travail, comme pour un ordre que vous créez vous-même. **Nouvelle adresse d'exécution** en crée une ; vous revenez ensuite au contrat. |
+| Adresse d'exécution | L'adresse du client ou l'une de ses adresses d'exécution. L'instruction de travail, le matériel et la remarque de cette adresse et le numéro de téléphone du client arrivent sur chaque nouvel ordre de travail, comme pour un ordre que vous créez vous-même. **Nouvelle adresse d'exécution** en crée une ; vous revenez ensuite au contrat. |
 
 **Rythme et planification**
 
