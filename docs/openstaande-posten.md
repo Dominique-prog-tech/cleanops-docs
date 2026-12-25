@@ -28,6 +28,7 @@ Kies bovenaan, in de eerste keuzelijst, een selectie:
 | Uitgesloten | De posten die u uitsloot van rappels. |
 | Klant zonder rappels | De posten van klanten bij wie het vinkje **Ontvangt rappels** uit staat op de [klantfiche](klanten.md). |
 | Alle openstaande | Alles wat openstaat, ook de creditnota's en de gecrediteerde facturen (label *gecrediteerd*). Het totaal is het saldo van alle klanten samen. |
+| Tegen elkaar af te punten | De facturen die samen met een creditnota van dezelfde klant nul geven. Zie [Facturen en creditnota's afpunten](#facturen-en-creditnotas-afpunten). |
 
 Vervallen, Volgende rappel en Klant zonder rappels tonen enkel klanten die **netto iets schuldig** zijn. Heeft een klant een
 openstaande creditnota die groter is dan zijn openstaande facturen, dan staat hij daar niet — een rappel zou hem aanmanen
@@ -87,6 +88,17 @@ Klik op **Versturen**. De mail vertrekt echt naar de klant. Zodra ze vertrokken 
 aantal rappels gaat één omhoog, met de datum van vandaag, en de rappel komt in de rappelhistoriek van de klant. In het logboek staat
 naar welk adres hij gemaild werd. Een mail die niet vertrekt, boekt niets in.
 
+### Als CleanOps eerst iets vraagt
+
+Is er iets bijzonders aan de rappel, dan vraagt CleanOps **Toch een rappel?** en zegt het waarom:
+
+- de factuur is nog niet vervallen;
+- de vorige rappel is korter geleden dan de wachttijd op de [bedrijfsfiche](beheer/bedrijfsfiche.md);
+- de factuur staat nog op niet verstuurd;
+- de klant heeft een openstaande creditnota.
+
+Klik op **Toch een rappel** als het klopt, of op **Annuleren**. Dezelfde vraag komt bij **Rappel afdrukken…**.
+
 ## Een rappel afdrukken
 
 Vink de post aan en klik op **Rappel afdrukken…**. Het afdrukvoorbeeld toont de rappelbrief, met de factuur erachter op een nieuw
@@ -110,6 +122,22 @@ Klik op **Annuleren** als u enkel wilde kijken.
 Geen rappel voor een creditnota, een gecrediteerde post, een post die uitgesloten is, een klant bij wie **Ontvangt rappels** uit staat, of een klant die
 netto niets schuldig is (badge *niets schuldig* in **Alle openstaande**). De knoppen staan
 dan uit, en zeggen waarom.
+
+## Facturen en creditnota's afpunten { #facturen-en-creditnotas-afpunten }
+
+Een factuur en haar creditnota heffen elkaar op. Crediteert u een open factuur in CleanOps, dan gebeurt dat vanzelf (zie
+[Crediteren](facturen.md#crediteren)). Oudere creditnota's, bijvoorbeeld uit uw vorige toepassing, punt u hier in één keer af.
+
+1. Kies bovenaan de selectie **Tegen elkaar af te punten**. U ziet de facturen waarvoor CleanOps een creditnota van dezelfde klant
+   vond met precies hetzelfde openstaande bedrag.
+2. Vink de facturen aan die u wilt afpunten. Zonder selectie gaat het over allemaal.
+3. Klik op **… facturen afpunten…** en bevestig met **Afpunten**.
+
+De facturen en hun creditnota's verdwijnen uit de openstaande posten. Er beweegt geen geld. Elke afpunting staat als een aparte
+boeking in [Betalingen](betalingen.md); daar draait u ze terug als het niet klopt. U hebt het recht *Betalingen ingeven* nodig.
+
+Heeft een klant meerdere facturen van hetzelfde bedrag en zegt de creditnota niet over welke het gaat, dan staan ze niet in deze
+selectie. Kies ze dan zelf in [Betalingen](betalingen.md).
 
 ## Rappelgegevens
 

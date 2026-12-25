@@ -256,7 +256,11 @@ Sous les lignes figure le **Total hors TVA** de tout l'ordre. Ce montant figure 
 [Facturation](facturatie.fr.md) et sur le bon de travail. Vous enregistrez les lignes avec **Enregistrer**, avec le reste de la
 fiche. Sur la facture, chaque ligne devient une ligne de facture à part, sous la première, avec son propre code TVA.
 
-Les lignes supplémentaires sont figées dès que l'ordre est facturé ou que le client a signé le bon de livraison. Si vos ordres
+Une quantité ou un prix compte au plus **deux chiffres après la virgule**. Si vous en saisissez davantage, par exemple 0,125, CleanOps
+n'enregistre pas et indique la ligne concernée. Cela vaut aussi pour les contrats, les tarifs, les devis et les attestations.
+
+Les lignes supplémentaires sont figées dès que l'ordre est facturé ou que le client a signé le bon de livraison. Si le client a signé
+un bon sans prix, vous complétez encore le prix, le montant et le code TVA d'une ligne. Si vos ordres
 viennent encore de votre application précédente, vous ne pouvez pas y ajouter de lignes supplémentaires.
 
 S'il manque un montant ou un code TVA, aussi sur une ligne supplémentaire, la fiche affiche **Pas encore facturable** avec ce qui
@@ -305,13 +309,17 @@ signataire, le moment, le collaborateur qui a présenté le bon et la remarque d
 | Bon signé (PDF) | Ouvre le bon de livraison signé dans un nouvel onglet. Le PDF figure aussi parmi les pièces jointes de l'ordre de travail. |
 | Créer le bon signé | N'apparaît que si le PDF n'a pas pu être créé lors de la signature. CleanOps le crée alors. |
 | Envoyer par e-mail… | Envoie le bon signé au client, avec le texte des [Textes d'e-mail](beheer/mailteksten.fr.md). L'adresse principale du client est proposée, sinon celle de la facturation. L'e-mail figure ensuite sous **Journal** › **E-mails**. |
-| Retirer la signature | Retire la signature, après confirmation. Le PDF signé reste parmi les pièces jointes : la preuve de ce qui a été signé à ce moment. |
+| Retirer la signature | Retire la signature, après confirmation. Le PDF signé reste parmi les pièces jointes, comme preuve de ce qui a été signé à ce moment. Sa description indique alors *signature retirée le*, avec la date et l'heure. |
+
+Si vous cliquez sur **Bon de livraison** pour un ordre signé, vous voyez qui a signé et quand, avec un bouton vers le PDF signé. Vous
+lisez ainsi toujours ce que le client a signé, même si la fiche client ou la fiche entreprise a changé entre-temps.
 
 **Ce que le client a signé est figé.** Tant que la signature est là, vous ne pouvez pas modifier les données du bon de
 livraison : le client et l'adresse d'exécution, l'exécutant, la date d'exécution et les heures, la description, le
 travail demandé, le matériel, le montant du terrain, le mode de paiement et les cases **Attestation requise** et
 **Gros travaux**. Le déplacer sur le [planning](planning.fr.md) ou le supprimer n'est pas possible non plus. La
-**facturation** reste ouverte : vous complétez normalement le tarif, le montant et le code TVA.
+**facturation** reste ouverte : vous complétez normalement le tarif, le montant et le code TVA, et aussi le prix, le montant et le
+code TVA des lignes supplémentaires.
 
 **Si le client a signé un bon avec les prix** (voir
 [Prix sur le bon de livraison](beheer/bedrijfsfiche.fr.md#prix-sur-le-bon-de-livraison)), le tarif, la quantité, l'unité, le prix, le

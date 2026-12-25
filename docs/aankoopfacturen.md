@@ -101,7 +101,7 @@ Na **Bewaren** krijgt het document zijn nummer en opent het opnieuw, met de tabb
 | Boekingsdatum * | de datum waarop u het document boekt; ze bepaalt het boekjaar en dus het nummer |
 | Datum leverancier * | de datum op het document van de leverancier, niet in de toekomst |
 | Nummer leverancier * | het nummer op het document van de leverancier |
-| Vervaldag | leeg laten: ze volgt dan uit de betaaltermijn van de leverancier (een creditnota vervalt op haar datum) |
+| Vervaldag | leeg laten: ze volgt dan uit de betaaltermijn van de leverancier (een creditnota vervalt op haar datum). Verandert u daarna de datum van de leverancier, dan schuift een berekende vervaldag mee; een vervaldag die u zelf invulde, blijft staan, met de berekende datum eronder |
 | Mededeling | de mededeling van de leverancier: een Belgische gestructureerde mededeling (+++123/4567/89002+++) of een RF-referentie, waarvan het controlegetal nagekeken wordt, of een andere referentie van hoogstens 35 tekens, zoals het betalingskenmerk van een Nederlandse leverancier. Twaalf cijfers zonder +++ gelden als Belgische mededeling, behalve bij een leverancier met een ander land dan België. Het [betalingsvoorstel](betalingsvoorstel.md) zet ze in het SEPA-bestand |
 | Omschrijving | wat er gekocht werd, kort |
 | Voertuig | voor een kost van een voertuig, uit de lijst van de [voertuigen](beheer/voertuigen.md) |
@@ -115,6 +115,9 @@ in de eerste regel.
 !!! note "Hetzelfde document twee keer?"
     CleanOps weigert een document met hetzelfde nummer en dezelfde datum van dezelfde leverancier. Zo boekt u een
     factuur niet per ongeluk twee keer.
+
+    Staat hetzelfde nummer met hetzelfde bedrag er al met een andere datum, hoogstens 90 dagen verschil, dan **vraagt**
+    CleanOps het bij het bewaren. Klik op **Toch bewaren** als het echt twee facturen zijn.
 
 ## Een factuur uit Peppol
 
@@ -150,6 +153,15 @@ volgende aankoopdocument, zodat er geen gat in de reeks valt.
     Is er al iets betaald op een document, dan staat het bovenaan de fiche en kunt u het niet meer wijzigen of
     verwijderen. Was die betaling een vergissing, draai ze dan terug in [Betalingen](betalingen.md): daarna kunt u het
     document weer aanpassen.
+
+!!! note "Betaald gemarkeerd = vast"
+    Staat het document op **betaald** in het [betalingsvoorstel](betalingsvoorstel.md) of in de
+    [openstaande posten leveranciers](openstaande-posten-leveranciers.md), dan ligt het ook vast, en de fiche zegt waarom. Klopt
+    het niet, zet het dan eerst op **Niet betaald** in de openstaande posten leveranciers.
+
+!!! note "Zat het document al in een SEPA-bestand?"
+    Wijzigt u het bedrag of verwijdert u het document, dan noemt CleanOps eerst de dag van dat bestand. Is het bestand al opgeladen
+    bij uw bank, dan is de betaling al vertrokken.
 
 !!! note "In boekhouding = vast"
     Is een document al naar uw boekhoudkantoor gestuurd, dan staat er bovenaan de fiche *in boekhouding* en kunt u het

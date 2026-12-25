@@ -97,7 +97,8 @@ tient plus se termine par *...*.
 
 ### Ensuite : marquer comme payés
 
-Après le téléchargement, la fenêtre demande si les virements ont été chargés et signés dans votre banque.
+Dès que le fichier est créé, la fenêtre demande si les virements ont été chargés et signés dans votre banque. S'il n'y a pas de
+fichier après dix secondes, la fenêtre le dit : fermez-la, rouvrez-la et réessayez.
 
 ![La fenêtre après le téléchargement, avec les boutons Marquer comme payés et Pas encore](images/betalingsvoorstel-betaald-fr.png "Marquer comme payés")
 

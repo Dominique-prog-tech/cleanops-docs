@@ -211,6 +211,9 @@ Staat er in het oranje **Antwoorden komen niet bij u aan.**, dan heeft de mail g
 Een factuur die al verstuurd is, kunt u opnieuw mailen; CleanOps vraagt eerst of u dat wilt. In het **Afdrukvoorbeeld** stuurt
 **Doorsturen per mail** dezelfde factuur door via hetzelfde venster.
 
+Werd de factuur gewijzigd of verstuurd terwijl het mailvenster openstond, bijvoorbeeld door een collega, dan vertrekt de mail niet
+en zegt het venster waarom. Sluit het en open het opnieuw.
+
 !!! tip "De blauwe knop"
     Is de factuur nog niet verstuurd en staat de klant op Peppol of heeft hij **Facturen per e-mail** aangevinkt, dan is
     **Versturen…** de blauwe knop.
@@ -229,7 +232,7 @@ Alle mails die niet aankwamen, staan bijeen in [Niet-afgeleverde mails](niet-afg
 ### Verstuurd per post
 
 Hebt u de factuur afgedrukt en met de post verstuurd, kies dan **Meer… → Verstuurd per post**. In de lijst staat ze dan als verstuurd,
-die keuze verdwijnt, en de factuur kan niet meer heropend worden.
+die keuze verdwijnt, en de factuur kan niet meer heropend worden. Vertrok ze eerder via Peppol, dan blijft er *Peppol* staan.
 
 ### Proef naar de boekhouding
 
@@ -271,7 +274,8 @@ opent, met de factuur erin, in drie blokken: **Factuur**, **Werkorders** en **Vr
 
 Klik op **Wijzigingen boeken**. CleanOps vraagt of de klant de factuur nog niet ontvangen heeft. Het nummer, de datum, de vervaldag
 en de gestructureerde mededeling blijven; de lijnen, de btw, de attestzin en het bedrag in [Openstaande posten](openstaande-posten.md)
-volgen de nieuwe inhoud.
+volgen de nieuwe inhoud. De naam, het adres en het btw-nummer van de klant neemt CleanOps opnieuw over van de
+[klantfiche](klanten.md). Verschillen ze van wat er op de factuur stond, dan zegt de vraag wat er wijzigt.
 
 De prijs van een werkorderlijn wijzigt u op de werkorder zelf: haal ze van de factuur, zet de werkorder recht (het nummer is een
 link naar de werkorder) en voeg ze opnieuw toe.
@@ -297,6 +301,11 @@ Kies **Meer… → Crediteren**. Het venster zegt wat er gebeurt. Vink **Werkord
 wilt factureren, bijvoorbeeld na een fout op de factuur: de werkorders staan dan weer in [Facturatie](facturatie.md). Klik op
 **Crediteren**. De creditnota krijgt het volgende nummer uit de reeks van de creditnota's en opent meteen, met het
 afdrukvoorbeeld open — net als na het boeken in Facturatie.
+
+Staat de factuur nog open, dan punt CleanOps ze meteen af tegen de creditnota, op het dagboek *Afpunten* (AFP). Geen van beide staat
+dan nog in [Openstaande posten](openstaande-posten.md). Het venster zegt vooraf om welk bedrag het gaat. Was er al een deel
+betaald, dan blijft dat deel op de creditnota staan als tegoed van de klant. Lukt het afpunten niet, bijvoorbeeld omdat het
+dagboek AFP ontbreekt, dan zegt een melding waarom; de creditnota is wel gemaakt.
 
 Is de factuur al betaald, dan zegt het venster dat. De creditnota blijft dan openstaan als een terugbetaling aan de klant. Werd het
 werk ter plaatse betaald en factureert u het opnieuw, dan boekt CleanOps geen tweede betaling in de kas: het verrekent de nieuwe

@@ -160,6 +160,8 @@ Een paar dingen om te weten:
 
 - De mail draagt de **bewaarde** offerte, net als het afdrukvoorbeeld. Hebt u iets gewijzigd dat nog niet bewaard is, dan opent
   het mailvenster niet en vraagt CleanOps eerst te bewaren.
+- Werd de offerte gewijzigd of verstuurd terwijl het mailvenster openstond, dan vertrekt de mail niet en zegt het venster waarom.
+  Sluit het en open het opnieuw.
 - Mailen kan enkel op de **actuele versie**. Een oudere versie heeft geen knop **Mailen…**.
 - Toont de offerte haar totalen niet op de afdruk, dan noemt de mail het totaal ook niet.
 - Ook in het **Afdrukvoorbeeld** staat een knop om de offerte door te sturen per mail.

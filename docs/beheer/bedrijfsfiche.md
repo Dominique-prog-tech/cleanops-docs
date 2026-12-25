@@ -188,7 +188,8 @@ Onder **Prijzen op de leveringsbon** kiest u of de klant tekent met of zonder pr
 | **Altijd** | de prijzen, op elke leveringsbon. |
 
 Met prijzen toont de bon elke lijn met haar aantal, prijs, btw en bedrag, en eronder het totaal zonder btw, de btw per
-percentage en het **totaal met btw**. Dat is hetzelfde totaal als op de factuur. In de app kijkt de klant dezelfde lijnen na
+percentage en het **totaal met btw**. Dat is hetzelfde totaal als op een factuur voor enkel deze werkorder. Staan er
+meer werkorders op de factuur, dan kan het door de afronding van de btw een cent verschillen. In de app kijkt de klant dezelfde lijnen na
 vóór het tekenen (zie [Laten tekenen](../app/laten-tekenen.md#1-nakijken)).
 
 - **Ontbreekt er een prijs of een btw-code, dan toont de bon geen enkele prijs.** Anders tekent de klant voor een totaal dat te

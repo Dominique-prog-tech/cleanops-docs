@@ -226,6 +226,9 @@ Si la fenêtre indique en orange **Les réponses ne vous parviennent pas.**, l'e
 Une facture déjà envoyée peut être renvoyée ; CleanOps vous demande d'abord si vous le souhaitez. Dans l'**Aperçu avant
 impression**, **Envoyer par courriel** envoie la même facture via la même fenêtre.
 
+Si la facture a été modifiée ou envoyée pendant que la fenêtre d'e-mail était ouverte, par exemple par un collègue, l'e-mail ne part
+pas et la fenêtre dit pourquoi. Fermez-la et rouvrez-la.
+
 !!! tip "Le bouton bleu"
     Si la facture n'a pas encore été envoyée et que le client est sur Peppol ou a coché **Factures par e-mail**, **Envoyer…** est
     le bouton bleu.
@@ -244,7 +247,8 @@ l'e-mail. Tous les e-mails qui ne sont pas arrivés sont rassemblés dans [Courr
 ### Envoyé par courrier
 
 Si vous avez imprimé la facture et l'avez envoyée par la poste, choisissez **Plus… → Envoyé par courrier**. Dans la liste, elle figure
-alors comme envoyée, ce choix disparaît, et la facture ne peut plus être rouverte.
+alors comme envoyée, ce choix disparaît, et la facture ne peut plus être rouverte. Si elle est partie auparavant par Peppol, *Peppol* reste
+affiché.
 
 ### Essai vers la comptabilité
 
@@ -287,7 +291,9 @@ facture s'ouvre, avec la facture, en trois blocs : **Facture**, **Ordres de trav
 
 Cliquez sur **Comptabiliser les modifications**. CleanOps vous demande si le client n'a pas encore reçu la facture. Le numéro, la
 date, l'échéance et la communication structurée ne changent pas ; les lignes, la TVA, la phrase d'attestation et le montant dans
-les [Postes ouverts](openstaande-posten.fr.md) suivent le nouveau contenu.
+les [Postes ouverts](openstaande-posten.fr.md) suivent le nouveau contenu. CleanOps reprend à nouveau le nom, l'adresse et le numéro
+de TVA du client de la [fiche client](klanten.fr.md). S'ils diffèrent de ce qui figurait sur la facture, la question indique ce qui
+change.
 
 Le prix d'une ligne d'ordre de travail se modifie sur l'ordre lui-même : retirez-le de la facture, corrigez l'ordre (le numéro est
 un lien vers l'ordre) et ajoutez-le à nouveau.
@@ -314,6 +320,11 @@ facturer »** si vous voulez refacturer le même travail, par exemple après une
 figurent alors à nouveau dans [Facturation](facturatie.fr.md). Cliquez sur **Créditer**. La note de crédit reçoit le numéro
 suivant de la série des notes de crédit et s'ouvre aussitôt, avec l'aperçu avant impression ouvert — comme après la
 comptabilisation dans Facturation.
+
+Si la facture est encore ouverte, CleanOps la lettre aussitôt avec la note de crédit, sur le journal *Lettrage* (AFP). Aucune des
+deux ne figure plus dans les [Postes ouverts](openstaande-posten.fr.md). La fenêtre indique d'avance le montant concerné. Si une
+partie était déjà payée, cette partie reste sur la note de crédit en faveur du client. Si le lettrage échoue, par exemple parce que
+le journal AFP manque, un message dit pourquoi ; la note de crédit est bien créée.
 
 Si la facture est déjà payée, la fenêtre le signale. La note de crédit reste alors ouverte comme un remboursement au client. Si le
 travail a été payé sur place et que vous le refacturez, CleanOps n'enregistre pas de deuxième paiement en caisse : il compense la

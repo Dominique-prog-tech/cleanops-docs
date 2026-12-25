@@ -117,9 +117,14 @@ Klik bij de klant op **Factureren…**. Het venster toont zijn te factureren wer
 - Per werkorder ziet u ook de **btw-code**, het **aantal** en de **eenheidsprijs** (leeg als ze 0 zijn). Let op 6 %: dan hoort er
   een attest bij.
 
-Klik op **Factuur boeken** en bevestig. De factuur krijgt het volgende nummer; rechtzetten kan daarna enkel met een creditnota. De
+Klik op **Factuur boeken** en bevestig. De factuur krijgt het volgende nummer. Zolang ze niet verstuurd of betaald is, kunt u ze nog
+[heropenen](facturen.md#heropenen); daarna zet u ze enkel nog recht met een creditnota. De
 factuur opent meteen met het afdrukvoorbeeld (zie [Facturen](facturen.md#afdrukken)). Is er geen enkele werkorder aangevinkt, dan
 zegt het venster dat bovenaan en wordt er niets geboekt.
+
+Veranderde een aangevinkte werkorder sinds u het venster opende, bijvoorbeeld omdat een collega het bedrag aanpaste, dan boekt
+CleanOps **niets**. Bovenaan staat welke werkorder het is en wat er veranderde, en de lijst toont de nieuwe gegevens. Uw vinkjes
+blijven staan. Kijk uw keuze na en boek opnieuw.
 
 ### Wat er bij het boeken gebeurt
 

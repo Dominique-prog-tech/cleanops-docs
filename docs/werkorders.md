@@ -246,7 +246,11 @@ Onder de lijnen staat het **Totaal zonder btw** van de hele werkorder. Dat bedra
 [Facturatie](facturatie.md) en op de werkbon. U bewaart de lijnen met **Bewaren**, samen met de rest van de fiche. Op de factuur
 wordt elke lijn een eigen factuurlijn, onder de eerste, met haar eigen btw-code.
 
-De bijkomende lijnen liggen vast zodra de werkorder gefactureerd is of de klant de leveringsbon tekende. Komen uw werkorders nog
+Een aantal of een prijs heeft hoogstens **twee cijfers na de komma**. Vult u er meer in, bijvoorbeeld 0,125, dan bewaart CleanOps
+niet en zegt het bij welke lijn. Dat geldt ook voor contracten, tarieven, offertes en attesten.
+
+De bijkomende lijnen liggen vast zodra de werkorder gefactureerd is of de klant de leveringsbon tekende. Tekende de klant een bon
+zonder prijzen, dan vult u de prijs, het bedrag en de btw-code van een lijn nog wel in. Komen uw werkorders nog
 uit uw vorige toepassing, dan kunnen er geen bijkomende lijnen bij.
 
 Ontbreekt er een bedrag of een btw-code, ook op een bijkomende lijn, dan staat er **Nog niet te factureren** met wat er
@@ -295,13 +299,16 @@ tekende, het moment, de medewerker die de bon voorlegde en de opmerking van de k
 | Getekende bon (pdf) | Opent de getekende leveringsbon in een nieuw tabblad. De pdf staat ook bij de bijlagen van de werkorder. |
 | Getekende bon maken | Staat er enkel als de pdf bij het tekenen niet gemaakt kon worden. CleanOps maakt hem dan alsnog. |
 | Mailen… | Mailt de getekende bon naar de klant, met de tekst uit [Mailteksten](beheer/mailteksten.md). Het hoofdadres van de klant staat voorgesteld, anders het adres voor de facturatie. De mail staat daarna onder **Journaal** › **Mails**. |
-| Handtekening intrekken | Haalt de handtekening weg, na een bevestiging. De getekende pdf blijft bij de bijlagen: het bewijs van wat er toen getekend werd. |
+| Handtekening intrekken | Haalt de handtekening weg, na een bevestiging. De getekende pdf blijft bij de bijlagen, als bewijs van wat er toen getekend werd. In de omschrijving staat dan *ingetrokken op*, met de datum en het uur. |
+
+Klikt u bij een getekende werkorder op **Leveringsbon**, dan ziet u wie tekende en wanneer, met een knop naar de getekende pdf. Zo
+leest u altijd wat de klant tekende, ook als er intussen iets veranderde op de klantfiche of de bedrijfsfiche.
 
 **Wat de klant tekende, ligt vast.** Zolang de handtekening er staat, kunt u de gegevens op de leveringsbon niet
 wijzigen: de klant en het uitvoeringsadres, de uitvoerder, de uitvoeringsdatum en de uren, de omschrijving, de
 opdracht, het materiaal, het bedrag uit het veld, de betaalwijze en de vinkjes **Attest vereist** en **Groot werk**.
 Ook verslepen op de [planning](planning.md) en verwijderen kan niet. De **facturatie** blijft wel open: het tarief, het
-bedrag en de btw-code vult u gewoon verder in.
+bedrag en de btw-code vult u gewoon verder in, en ook de prijs, het bedrag en de btw-code van de bijkomende lijnen.
 
 **Tekende de klant met prijzen op de bon** (zie [Prijzen op de leveringsbon](beheer/bedrijfsfiche.md#prijzen-op-de-leveringsbon)),
 dan liggen ook het tarief, het aantal, de eenheid, de prijs, het bedrag en de btw-code vast. Enkel de factuuropmerking en de

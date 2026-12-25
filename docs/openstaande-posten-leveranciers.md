@@ -59,6 +59,8 @@ Betaalde u een document al, bijvoorbeeld met het SEPA-bestand van het [betalings
 de betaling nog niet op een uittreksel? Vink het aan en klik op **Betaald** (onder de werkbalk). Het document blijft in deze
 lijst staan tot u de betaling boekt, maar komt niet meer in een betalingsvoorstel. **Niet betaald** zet dat terug.
 
+Boekt u de betaling, dan verdwijnt de markering. Betaalde u maar een deel, dan kan de rest dus weer in een volgend voorstel.
+
 ## Veelgestelde vragen
 
 **Ik zie de knop Betaling ingeven niet.**

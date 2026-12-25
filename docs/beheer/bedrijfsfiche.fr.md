@@ -196,7 +196,8 @@ Sous **Prix sur le bon de livraison**, vous choisissez si le client signe avec o
 | **Toujours** | les prix, sur chaque bon de livraison. |
 
 Avec les prix, le bon montre chaque ligne avec sa quantité, son prix, sa TVA et son montant, puis le total hors TVA, la TVA par
-taux et le **total TVA comprise**. C'est le même total que sur la facture. Dans l'app, le client vérifie les mêmes lignes avant de
+taux et le **total TVA comprise**. C'est le même total que sur une facture pour ce seul ordre. Si la facture porte plusieurs
+ordres, il peut y avoir un centime de différence à cause de l'arrondi de la TVA. Dans l'app, le client vérifie les mêmes lignes avant de
 signer (voir [Faire signer](../app/laten-tekenen.fr.md#1-verifier)).
 
 - **S'il manque un prix ou un code TVA, le bon ne montre aucun prix.** Sinon, le client signerait pour un total trop bas. Un prix de

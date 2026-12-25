@@ -28,6 +28,7 @@ En haut, dans la première liste, choisissez une sélection :
 | Exclus | Les postes que vous avez exclus des rappels. |
 | Client sans rappels | Les postes des clients dont la case **Reçoit des rappels** est décochée sur la [fiche client](klanten.fr.md). |
 | Tous les postes ouverts | Tout ce qui est ouvert, y compris les notes de crédit et les factures créditées (label *crédité*). Le total est le solde de tous les clients ensemble. |
+| À lettrer | Les factures qui, avec une note de crédit du même client, donnent zéro. Voir [Lettrer des factures et des notes de crédit](#lettrer-des-factures-et-des-notes-de-credit). |
 
 Échus, Prochain rappel et Client sans rappels ne montrent que les clients qui **doivent encore quelque chose** au total. Si
 un client a une note de crédit ouverte plus élevée que ses factures ouvertes, il n'y figure pas — un rappel lui réclamerait
@@ -90,6 +91,17 @@ Cliquez sur **Envoyer**. L'e-mail part réellement chez le client. Dès qu'il es
 le nombre de rappels augmente d'un, avec la date du jour, et le rappel entre dans l'historique des rappels du client. L'historique
 indique à quelle adresse il a été envoyé. Un e-mail qui ne part pas n'enregistre rien.
 
+### Si CleanOps pose d'abord une question
+
+Si le rappel a quelque chose de particulier, CleanOps demande **Envoyer quand même un rappel ?** et dit pourquoi :
+
+- la facture n'est pas encore échue ;
+- le rappel précédent est plus récent que le délai de la [fiche entreprise](beheer/bedrijfsfiche.fr.md) ;
+- la facture est encore marquée comme non envoyée ;
+- le client a une note de crédit ouverte.
+
+Cliquez sur **Rappel quand même** si c'est voulu, ou sur **Annuler**. La même question apparaît avec **Imprimer un rappel…**.
+
 ## Imprimer un rappel
 
 Cochez le poste et cliquez sur **Imprimer un rappel…**. L'aperçu avant impression affiche la lettre de rappel, avec la facture
@@ -113,6 +125,24 @@ l'historique des rappels. Cliquez sur **Annuler** si vous vouliez seulement rega
 Pas de rappel pour une note de crédit, un poste crédité, un poste exclu, un client dont la case **Reçoit des rappels** est décochée, ou un client
 qui ne doit rien au total (badge *ne doit rien* dans **Tous les postes ouverts**). Les boutons
 sont alors désactivés et indiquent pourquoi.
+
+## Lettrer des factures et des notes de crédit { #lettrer-des-factures-et-des-notes-de-credit }
+
+Une facture et sa note de crédit s'annulent. Si vous créditez une facture ouverte dans CleanOps, cela se fait tout seul (voir
+[Créditer](facturen.fr.md#crediter)). Les notes de crédit plus anciennes, par exemple de votre application précédente, se lettrent
+ici en une fois.
+
+1. Choisissez en haut la sélection **À lettrer**. Vous voyez les factures pour lesquelles CleanOps a trouvé une note de crédit du
+   même client avec exactement le même montant ouvert.
+2. Cochez les factures à lettrer. Sans sélection, toutes sont concernées.
+3. Cliquez sur **Lettrer … factures…** et confirmez avec **Lettrer**.
+
+Les factures et leurs notes de crédit disparaissent des postes ouverts. Aucun argent n'est déplacé. Chaque lettrage figure comme une
+écriture séparée dans [Paiements](betalingen.fr.md) ; vous l'y annulez s'il n'est pas correct. Il faut le droit *Saisir des
+paiements*.
+
+Si un client a plusieurs factures du même montant et que la note de crédit ne dit pas laquelle elle concerne, elles ne figurent pas
+dans cette sélection. Choisissez-les alors vous-même dans [Paiements](betalingen.fr.md).
 
 ## Données de rappel
 

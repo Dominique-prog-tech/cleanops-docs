@@ -51,10 +51,10 @@ la mention ne se déplace jamais sans que vous le voyiez.
 ## La langue
 
 Une facture utilise la **langue du client**. Si le texte à 6 % n'existe qu'en néerlandais et que votre client
-est francophone, **aucune** mention ne figurera sur cette facture.
+est francophone, CleanOps ne comptabilise **pas** cette facture et indique la langue manquante.
 
 !!! tip "C'est volontaire, et c'est un point à vérifier"
-    Une mention légale néerlandaise sur une facture francophone est pire que pas de mention : votre client ne
+    Une mention légale néerlandaise sur une facture francophone n'aide pas : votre client ne
     peut pas la lire, et elle donne l'impression que l'obligation est remplie.
 
     Si vous envoyez des factures francophones avec de la TVA à 6 %, créez une deuxième ligne avec le même

@@ -123,10 +123,14 @@ Cliquez sur **Facturer…** à côté du client. La fenêtre affiche ses ordres 
 - Pour chaque ordre, vous voyez aussi le **code TVA**, la **quantité** et le **prix unitaire** (vides s'ils valent 0). Attention
   au 6 % : une attestation est alors requise.
 
-Cliquez sur **Comptabiliser la facture** et confirmez. La facture reçoit le numéro suivant ; elle ne peut ensuite être corrigée
-que par une note de crédit. La facture s'ouvre aussitôt avec l'aperçu avant impression (voir
+Cliquez sur **Comptabiliser la facture** et confirmez. La facture reçoit le numéro suivant. Tant qu'elle n'est ni envoyée ni
+payée, vous pouvez encore la [rouvrir](facturen.fr.md#rouvrir) ; ensuite, seule une note de crédit la corrige. La facture s'ouvre aussitôt avec l'aperçu avant impression (voir
 [Factures](facturen.fr.md#imprimer)). Si aucun ordre de travail n'est coché, la fenêtre l'indique en haut et rien n'est
 comptabilisé.
+
+Si un ordre coché a changé depuis l'ouverture de la fenêtre, par exemple parce qu'un collègue a adapté le montant, CleanOps ne
+comptabilise **rien**. En haut figurent l'ordre concerné et ce qui a changé, et la liste montre les nouvelles données. Vos coches
+restent en place. Vérifiez votre choix et recommencez.
 
 ### Ce qui se passe à la comptabilisation
 

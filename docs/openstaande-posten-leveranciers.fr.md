@@ -61,6 +61,9 @@ le paiement ne figure pas encore sur un extrait ? Cochez-le et cliquez sur **Pay
 reste dans cette liste jusqu'à ce que vous enregistriez le paiement, mais n'entre plus dans une proposition de paiement.
 **Non payé** annule ce marquage.
 
+Quand vous enregistrez le paiement, le marquage disparaît. Si vous n'avez payé qu'une partie, le reste peut donc de nouveau entrer
+dans une proposition suivante.
+
 ## Questions fréquentes
 
 **Je ne vois pas le bouton Saisir un paiement.**

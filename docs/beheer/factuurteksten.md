@@ -51,10 +51,10 @@ vandaag draagt. Zo verspringt de vermelding nooit zonder dat u het ziet.
 ## De taal
 
 Een factuur gebruikt de **taal van de klant**. Staat de 6 %-tekst enkel in het Nederlands en is uw klant
-Franstalig, dan komt er **geen** vermelding op die factuur.
+Franstalig, dan boekt CleanOps die factuur **niet** en zegt het welke taal ontbreekt.
 
 !!! tip "Dat is opzettelijk, en het is iets om na te kijken"
-    Een Nederlandse wettelijke vermelding op een Franstalige factuur is erger dan geen: uw klant kan ze niet
+    Een Nederlandse wettelijke vermelding op een Franstalige factuur helpt niet: uw klant kan ze niet
     lezen, en ze wekt de indruk dat de verplichting vervuld is.
 
     Verstuurt u Franstalige facturen met 6 % btw, maak dan een tweede rij met dezelfde tekst in het Frans en

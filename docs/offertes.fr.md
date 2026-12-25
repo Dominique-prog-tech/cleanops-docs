@@ -163,6 +163,8 @@ Quelques points à savoir :
 
 - L'e-mail porte le devis **enregistré**, comme l'aperçu avant impression. Si vous avez modifié quelque chose qui n'est pas
   encore enregistré, la fenêtre d'e-mail ne s'ouvre pas et CleanOps vous demande d'abord d'enregistrer.
+- Si le devis a été modifié ou envoyé pendant que la fenêtre d'e-mail était ouverte, l'e-mail ne part pas et la fenêtre dit
+  pourquoi. Fermez-la et rouvrez-la.
 - L'envoi n'est possible que pour la **version actuelle**. Une version plus ancienne n'a pas de bouton
   **Envoyer par e-mail…**.
 - Si le devis n'imprime pas ses totaux, l'e-mail ne mentionne pas non plus le total.

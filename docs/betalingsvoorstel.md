@@ -96,7 +96,8 @@ mee: zo kan de leverancier uw betaling automatisch afpunten. Anders staan de num
 
 ### Daarna: als betaald markeren
 
-Na het downloaden vraagt het venster of de overschrijvingen in uw bank opgeladen en ondertekend zijn.
+Zodra het bestand gemaakt is, vraagt het venster of de overschrijvingen in uw bank opgeladen en ondertekend zijn. Is er na tien
+seconden geen bestand, dan zegt het venster dat: sluit het, open het opnieuw en probeer nog eens.
 
 ![Het venster na het downloaden, met de knoppen Markeer als betaald en Nog niet](images/betalingsvoorstel-betaald.png "Als betaald markeren")
 

@@ -102,7 +102,7 @@ déjà remplis. Après **Enregistrer**, le document reçoit son numéro et s'ouv
 | Date de comptabilisation * | la date à laquelle vous comptabilisez le document ; elle détermine l'exercice et donc le numéro |
 | Date fournisseur * | la date sur le document du fournisseur, pas dans le futur |
 | N° fournisseur * | le numéro sur le document du fournisseur |
-| Échéance | à laisser vide : elle suit alors le délai de paiement du fournisseur (une note de crédit échoit à sa date) |
+| Échéance | à laisser vide : elle suit alors le délai de paiement du fournisseur (une note de crédit échoit à sa date). Si vous modifiez ensuite la date du fournisseur, une échéance calculée suit ; une échéance que vous avez saisie reste, avec la date calculée en dessous |
 | Communication | la communication du fournisseur : une communication structurée belge (+++123/4567/89002+++) ou une référence RF, dont le chiffre de contrôle est vérifié, ou une autre référence de 35 caractères maximum, comme le code de paiement d'un fournisseur néerlandais. Douze chiffres sans +++ valent comme communication structurée belge, sauf pour un fournisseur d'un autre pays que la Belgique. La [proposition de paiement](betalingsvoorstel.md) la reprend dans le fichier SEPA |
 | Description | ce qui a été acheté, en bref |
 | Véhicule | pour un coût de véhicule, dans la liste des [véhicules](beheer/voertuigen.md) |
@@ -116,6 +116,9 @@ dans la première ligne.
 !!! note "Le même document deux fois ?"
     CleanOps refuse un document portant le même numéro et la même date du même fournisseur. Vous ne comptabilisez
     ainsi pas une facture deux fois par erreur.
+
+    Si le même numéro avec le même montant existe déjà à une autre date, à 90 jours près, CleanOps vous pose la **question**
+    lors de l'enregistrement. Cliquez sur **Enregistrer** s'il s'agit vraiment de deux factures.
 
 ## Une facture par Peppol
 
@@ -151,6 +154,15 @@ d'achat suivant, afin qu'il n'y ait pas de trou dans la série.
     Si un montant est déjà payé sur un document, cela figure en haut de la fiche et vous ne pouvez plus le modifier
     ni le supprimer. Si ce paiement était une erreur, annulez-le dans [Paiements](betalingen.md) : vous pouvez ensuite
     adapter à nouveau le document.
+
+!!! note "Marqué payé = fixe"
+    Si le document est marqué **payé** dans la [proposition de paiement](betalingsvoorstel.md) ou dans les
+    [postes ouverts fournisseurs](openstaande-posten-leveranciers.md), il est fixe aussi, et la fiche dit pourquoi. Si ce n'est pas
+    correct, remettez-le d'abord sur **Non payé** dans les postes ouverts fournisseurs.
+
+!!! note "Le document figurait déjà dans un fichier SEPA ?"
+    Si vous modifiez le montant ou supprimez le document, CleanOps cite d'abord la date de ce fichier. Si le fichier a déjà été
+    chargé dans votre banque, le paiement est déjà parti.
 
 !!! note "En comptabilité = fixe"
     Si un document a déjà été envoyé à votre bureau comptable, la fiche indique *en comptabilité* en haut et vous ne pouvez
