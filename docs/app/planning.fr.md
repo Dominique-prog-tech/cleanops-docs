@@ -11,7 +11,7 @@ est [collègue](../werkorders.fr.md#collegues), dans l'ordre de la journée.
 
 ## Par ordre de travail
 
-Chaque carte montre la partie de la journée, le client, le numéro de l'ordre de travail avec le collaborateur, ce qu'il
+Chaque carte montre la partie de la journée avec l'heure convenue s'il y en a une (par exemple *Entre 9:00 et 11:00*), le client, le numéro de l'ordre de travail avec le collaborateur, ce qu'il
 faut faire et l'adresse. **Itinéraire** ouvre le trajet dans l'application de cartes de l'appareil, ou dans celle que le
 collaborateur a choisie sous [Profil](aan-de-slag.fr.md#le-profil).
 
@@ -84,7 +84,7 @@ L'**Itinéraire du jour dans Google Maps** passe par l'entreprise, à la place d
 À côté des ordres de travail, le planning montre aussi ce que le bureau a placé sur le [tableau de planning](../planning.md)
 sans ordre de travail :
 
-- un **bloc libre**, comme une formation ou un rendez-vous au garage, avec la partie de journée ou **Toute la journée** ;
+- un **bloc libre**, comme une formation ou un rendez-vous au garage, avec la partie de journée, la durée prévue ou **Toute la journée** ;
 - le **congé** du collaborateur lui-même, en haut dans une carte rouge avec **Absence** : le type, « demi-journée » le
   premier jour d'une demi-journée, et la description, comme sur le tableau de planning.
 

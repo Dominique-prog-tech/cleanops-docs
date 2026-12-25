@@ -81,6 +81,7 @@ medewerker. Zonder medewerker staat de werkorder die dag op de rij *(niet toegew
 
 Vanaf versie 1.3.3 staan de dringende werkorders bovenaan, met het rode label **dringend**, en staat het afgesproken uur erbij als er een is.
 Vanaf versie 1.4.0 draagt een werkorder waar de ploeg nog eens terug moet, het oranje label **Teruggaan**.
+Vanaf versie 1.4.23 staan ook het tijdsdeel en de medewerker die ze al had erbij, en zijn ze bij **Inplannen** al ingevuld.
 
 Plande iemand anders de werkorder intussen, dan zegt de app dat en blijft de planning van die persoon staan.
 

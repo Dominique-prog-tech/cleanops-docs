@@ -60,6 +60,13 @@ Met **Afmelden** meldt hij zich af. Dat geldt enkel voor dat toestel.
 
 ![Het Profiel in de app: Tom Verbeke met zijn e-mailadres, de keuzes voor Weergave en Taal, en de knop Afmelden](../images/app-profiel.png "Profiel"){ width="560" }
 
+## Altijd de laatste stand
+
+Vanaf versie 1.4.23 haalt de app alles opnieuw op wanneer de medewerker ze na twee minuten of langer weer opent. Tot het antwoord er is, blijft de
+vorige stand in beeld. Wat hij aan het invullen was, blijft staan. Tussendoor ververst hij zelf door het scherm naar beneden te trekken.
+
+Lukt het verversen niet, dan staat er bijvoorbeeld *Bijgewerkt om 10:15. Verversen lukte niet.*
+
 ## Zonder bereik
 
 De app bewaart de planning van **vandaag en morgen** op het toestel, met elke werkorder van die dagen, de klantkaart van

@@ -86,6 +86,7 @@ congé ce jour-là, l'application le demande d'abord.
 
 À partir de la version 1.3.3, les ordres urgents figurent en haut, avec l'étiquette rouge **urgent**, et l'heure convenue est indiquée s'il y en a une.
 À partir de la version 1.4.0, un ordre pour lequel l'équipe doit repasser porte l'étiquette orange **Retour**.
+À partir de la version 1.4.23, la partie de la journée et le collaborateur déjà prévus figurent aussi, et ils sont déjà remplis sous **Planifier**.
 
 Si quelqu'un d'autre a entre-temps planifié l'ordre, l'application le dit et le planning de cette personne reste en place.
 

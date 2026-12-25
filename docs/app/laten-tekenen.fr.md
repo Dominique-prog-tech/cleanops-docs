@@ -79,6 +79,10 @@ Si le client est absent, le collaborateur appuie sur **Terminer sans signature**
 aussi au statut **À facturer**. Si votre entreprise facture des heures ou un tarif de démarrage, **Vérifier les heures**
 vient ici aussi d'abord.
 
+L'ordre de travail reçoit comme date d'exécution le dernier jour où du temps de **travail** a été enregistré. S'il était planifié lundi et que
+l'équipe n'y a travaillé que mercredi, mercredi figure sur le bon et sur la facture. Sans temps enregistré, c'est le jour planifié qui vaut.
+Il en va de même pour la signature.
+
 Une fois l'ordre terminé, le collaborateur ne peut plus le modifier dans l'application, ni y ajouter ou supprimer des
 notes ou des photos ; corriger son propre temps reste possible. **Faire signer reste possible** tant que l'ordre n'est
 pas facturé : si le client passe plus tard, le collaborateur appuie encore sur **Faire signer le client**.

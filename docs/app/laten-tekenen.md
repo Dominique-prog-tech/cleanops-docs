@@ -75,6 +75,10 @@ Is de klant er niet, dan tikt de medewerker op **Afronden zonder handtekening** 
 ook dan de status **Te factureren**. Rekent uw bedrijf uren of een starttarief aan, dan komt ook hier eerst
 **Uren nakijken**.
 
+De werkorder krijgt als uitvoeringsdatum de laatste dag waarop er tijd voor **Werken** geregistreerd is. Stond ze maandag gepland en werkte de
+ploeg er pas woensdag, dan staat er woensdag op de bon en op de factuur. Is er geen tijd geregistreerd, dan geldt de geplande dag. Zo ook bij
+het laten tekenen.
+
 Na het afronden kan de medewerker de werkorder in de app niet meer wijzigen, en ook geen notities of foto's meer
 toevoegen of verwijderen; zijn eigen tijd rechtzetten kan nog wel. **Laten tekenen kan nog**, zolang de werkorder niet
 gefactureerd is: komt de klant later toch, dan tikt de medewerker alsnog op **Laat de klant aftekenen**.

@@ -21,9 +21,19 @@ Onder **Mijn teller** registreert de medewerker zijn tijd op deze werkorder:
 
 ![Mijn teller op werkorder 900137 van Tuincentrum De Linde: de teller op 0:44 met Pauze en Stop, en daaronder Tijd met de regel van Tom Verbeke](../images/app-teller.png "De teller"){ width="560" }
 
+Naast de tijd staat vanaf versie 1.4.23 ook sinds wanneer de teller loopt.
+
 Er loopt hoogstens één teller tegelijk. Start de medewerker een teller op een andere werkorder, dan stopt de vorige.
 Vergat hij te starten of te stoppen, dan geeft hij met **Tijd toevoegen** of **Tijd rechtzetten** de tijd met de hand
 in. Op kantoor ziet u alles op het tabblad [Tijd](../werkorders.md#tijd) van de werkorder.
+
+### Een vergeten teller
+
+Vanaf versie 1.4.23. Loopt een teller sinds een vorige dag en al minstens 10 uur, dan staat er **Teller vergeten te stoppen?** De
+medewerker tikt op **Uur invullen** en kiest tot hoe laat hij werkte. De teller stopt dan op dat uur, en niet op het moment van de tik.
+Werkt hij echt nog, dan kiest hij **Ik werk nog**.
+
+De app vraagt het ook wanneer hij stopt, wisselt van soort, pauzeert of de uren nakijkt. Zo komen er geen uren van de nacht op de werkorder.
 
 ## Tekst voor op de factuur
 
@@ -81,7 +91,7 @@ notitie, op het tabblad Notities; een foto verwijdert u onder Journaal › Bijla
 
 Op een werkorder met **Met attest** staat de kaart **Attesten**. Met **Attest toevoegen** vult de medewerker de
 ophaling in: de **datum** (standaard vandaag), het **product** (zoeken op naam of EURAL-code), de **hoeveelheid** en de
-**eenheid**. **Herkomst** en **werfopmerking** zijn niet verplicht.
+**eenheid**. De hoeveelheid typt hij zonder punt bij duizend: *1250* of *2,5*. Bij *1.250* vraagt de app het opnieuw. **Herkomst** en **werfopmerking** zijn niet verplicht.
 
 **Verwerking** en **verwerkingsbedrijf** mag hij kiezen als hij ze kent; anders vult het kantoor ze aan op het
 [attest](../attesten.md). Het kantoor mailt het attest naar de klant, zoals vandaag.
@@ -181,7 +191,12 @@ op de werkorder, en daarna volgt het tekenen of het afronden. Met het kruisje ga
   In het veld staat dan het voorstel van nu, met de tijd die er intussen bijkwam. Een aantal dat hij vorige keer zelf aanpaste,
   staat eronder als **Vorige keer** (vanaf versie 1.4.11 van de app; een oudere versie zet dat aantal opnieuw in het veld).
 - Zonder bereik kan de app het voorstel niet tonen. Rondt hij dan af, dan rekent CleanOps de uren en het starttarief zodra het de
-  werkorder ontvangt, zonder aanpassing. Tot dan staat dat op de kaart.
+  werkorder ontvangt, zonder aanpassing. Tot dan staat dat op de kaart. Vanaf versie 1.4.23 telt een teller die nog loopt tot het moment
+  waarop hij afrondde, en niet tot er weer bereik is.
+- Paste hij de uren eerder zelf aan en is er nu geen bereik, dan vraagt de app vanaf versie 1.4.23 wat er moet gebeuren: **Zo laten** of
+  **Opnieuw rekenen**. Opnieuw rekenen past als er sindsdien tijd bijkwam.
+- Heeft iemand op deze werkorder een registratie van meer dan 16 uur, dan staat dat vanaf versie 1.4.23 in het oranje bovenaan. Dat is
+  bijna altijd een vergeten teller: zet die tijd eerst recht.
 - Staat er op de bedrijfsfiche geen tarief voor de uren en geen starttarief, dan komt dit scherm niet.
 
 ## De betaling ter plaatse
@@ -197,6 +212,12 @@ luik verschijnt. Staat er al een bedrag, dan blijft het luik altijd staan.
 
 Staat er materiaal, uren of een starttarief uit de app op de werkorder, dan staat het bedrag al ingevuld met het totaal
 inclusief btw. Komt er een lijn bij, dan volgt het bedrag. Typt de medewerker zelf een ander bedrag, dan blijft dat staan.
+
+Vanaf versie 1.4.23 volgt het bedrag ook de uren die hij pas op het einde bevestigt. Bij **Afronden zonder handtekening** toont de app
+daarna het **Totaal met de uren** en het bedrag dat meegaat. Klopt dat niet, dan tikt hij op **Annuleren** en past hij het aan.
+
+Vulde een collega de betaling intussen in, dan overschrijft de app ze niet meer. Ze zegt wat er nu staat en wat hij zelf had, en vraagt om
+na te kijken wat klopt.
 
 ![Betaling ter plaatse met een bedrag van 145,20 en de betaalwijze Payconiq, de knop Betaling bewaren, en daaronder Laat de klant aftekenen en Afronden zonder handtekening](../images/app-betaling.png "Betaling ter plaatse"){ width="560" }
 
@@ -231,6 +252,8 @@ uw rekeningnummer en de mededeling staan er al in; onder de code staan ze ook vo
   hier geen rol.
 - Er is geen knop "betaald": of de betaling binnen is, ziet kantoor op de rekening. De medewerker hoeft niets aan te duiden.
 - De knop staat er ook na het afronden, want de klant betaalt vaak op het einde.
+- Wachten er nog uren of materiaal op verzending, dan toont de app de QR pas als die verstuurd zijn (vanaf versie 1.4.23). Eerst
+  bevestigt de medewerker de uren, dan komt de QR: zo klopt het bedrag.
 - De QR vraagt bereik: CleanOps onthoudt welke QR de klant te zien kreeg, zodat de factuur dezelfde mededeling krijgt.
 
 Ontbreekt er iets, dan zegt de app wat: bijvoorbeeld *Er is nog geen bedrag om te betalen*, of dat de naam of het IBAN op de

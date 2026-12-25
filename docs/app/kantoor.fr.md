@@ -87,7 +87,8 @@ Chaque liste affiche d'abord quelques lignes. Avec **Afficher … de plus**, ell
 que l'application affiche, elle indique combien il en reste sur le web. Toucher un ordre de travail, un devis ou une facture
 l'ouvre dans l'application, si votre rôle a le droit sur cette liste.
 
-Tirez l'écran vers le bas pour l'actualiser.
+En haut figure, à partir de la version 1.4.23, quand les chiffres ont été récupérés, par exemple *Mis à jour à 10:15*. C'est aussi le cas
+dans le [planning de la semaine](weekplanning.fr.md). Tirez l'écran vers le bas pour l'actualiser.
 
 ## Questions fréquentes
 

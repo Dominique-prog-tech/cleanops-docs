@@ -11,7 +11,7 @@ De app opent op de planning van vandaag: de werkorders van de medewerker en zijn
 
 ## Per werkorder
 
-Op elke kaart staan het tijdsdeel, de klant, het nummer van de werkorder met de medewerker, wat er moet gebeuren en het
+Op elke kaart staan het tijdsdeel met het afgesproken uur als dat er is (bijvoorbeeld *Tussen 9:00 en 11:00*), de klant, het nummer van de werkorder met de medewerker, wat er moet gebeuren en het
 adres. Met **Route** opent de weg in de kaartapp van het toestel, of in de app die de medewerker onder
 [Profiel](aan-de-slag.md#het-profiel) koos.
 
@@ -81,7 +81,7 @@ De **Dagroute in Google Maps** rijdt langs de verwerker, op de plaats van de los
 
 Naast de werkorders toont de planning ook wat het kantoor op het [planbord](../planning.md) zette zonder werkorder:
 
-- een **vrij blok**, zoals een opleiding of een afspraak in de garage, met het tijdsdeel of **Hele dag**;
+- een **vrij blok**, zoals een opleiding of een afspraak in de garage, met het tijdsdeel, de voorziene tijd of **Hele dag**;
 - het **verlof** van de medewerker zelf, bovenaan in een rode kaart met **Afwezig**: de soort, "halve dag" op de
   eerste dag van een halve dag, en de omschrijving, zoals op het planbord.
 

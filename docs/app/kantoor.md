@@ -82,7 +82,8 @@ Elke lijst toont eerst enkele regels. Met **Toon nog** klapt ze verder open; sta
 hoeveel er nog op het web staan. Een tik op een werkorder, een offerte of een factuur opent die in de app, als uw rol het
 recht heeft op die lijst.
 
-Trek het scherm naar beneden om het te verversen.
+Bovenaan staat vanaf versie 1.4.23 wanneer de cijfers opgehaald zijn, bijvoorbeeld *Bijgewerkt om 10:15*. Dat staat ook bij de
+[weekplanning](weekplanning.md). Trek het scherm naar beneden om het te verversen.
 
 ## Veelgestelde vragen
 

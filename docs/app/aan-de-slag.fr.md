@@ -62,6 +62,13 @@ Sous **Profil**, le collaborateur choisit :
 
 ![Le Profil dans l'application : Tom Verbeke avec son adresse e-mail, les choix pour Affichage et Langue, et le bouton Se déconnecter](../images/app-profiel-fr.png "Profil"){ width="560" }
 
+## Toujours la dernière situation
+
+À partir de la version 1.4.23, l'app récupère tout à nouveau quand le collaborateur la rouvre après deux minutes ou plus. La situation précédente
+reste affichée jusqu'à la réponse. Ce qu'il était en train de remplir reste en place. Entre-temps, il actualise lui-même en tirant l'écran vers le bas.
+
+Si l'actualisation échoue, il est indiqué par exemple *Mis à jour à 10:15. L'actualisation a échoué.*
+
 ## Sans réseau
 
 L'application conserve sur l'appareil le planning d'**aujourd'hui et de demain**, avec chaque ordre de travail de ces

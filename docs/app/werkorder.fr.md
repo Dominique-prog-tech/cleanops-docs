@@ -21,9 +21,20 @@ Sous **Mon chrono**, le collaborateur enregistre son temps sur cet ordre de trav
 
 ![Mon chrono sur l'ordre de travail 900144 de Résidence Les Tilleuls : le chrono à 0:38 avec Pause et Arrêter, et en dessous Temps avec la ligne de Tom Verbeke](../images/app-teller-fr.png "Le chrono"){ width="560" }
 
+À côté du temps figure aussi, à partir de la version 1.4.23, depuis quand le chrono tourne.
+
 Un seul chrono tourne à la fois. Si le collaborateur démarre un chrono sur un autre ordre de travail, le précédent
 s'arrête. S'il a oublié de démarrer ou d'arrêter, il encode le temps à la main avec **Ajouter du temps** ou **Corriger
 le temps**. Au bureau, vous voyez tout dans l'onglet [Temps](../werkorders.fr.md#temps) de l'ordre de travail.
+
+### Un chrono oublié
+
+À partir de la version 1.4.23. Si un chrono tourne depuis un jour précédent et depuis au moins 10 heures, **Chrono oublié ?** apparaît. Le
+collaborateur appuie sur **Indiquer l'heure** et choisit jusqu'à quelle heure il a travaillé. Le chrono s'arrête alors à cette heure, et non
+au moment où il appuie. S'il travaille vraiment encore, il choisit **Je travaille encore**.
+
+L'app le demande aussi quand il arrête, change de type, met en pause ou vérifie les heures. Ainsi, aucune heure de la nuit ne vient sur
+l'ordre de travail.
 
 ## Texte pour la facture
 
@@ -83,7 +94,7 @@ de travail supprime n'importe quelle note dans l'onglet Notes ; une photo se sup
 
 Sur un ordre de travail **Avec attestation**, la carte **Attestations** est affichée. Avec **Ajouter une
 attestation**, le collaborateur complète l'enlèvement : la **date** (aujourd'hui par défaut), le **produit** (recherche
-par nom ou code EURAL), la **quantité** et l'**unité**. L'**origine** et la **remarque chantier** sont facultatives.
+par nom ou code EURAL), la **quantité** et l'**unité**. Il tape la quantité sans point pour les milliers : *1250* ou *2,5*. Pour *1.250*, l'app la redemande. L'**origine** et la **remarque chantier** sont facultatives.
 
 Il peut choisir le **traitement** et l'**entreprise de traitement** s'il les connaît ; sinon, le bureau les complète
 sur l'[attestation](../attesten.fr.md). Le bureau envoie l'attestation au client par mail, comme aujourd'hui.
@@ -190,7 +201,12 @@ sur l'ordre de travail, puis viennent la signature ou la clôture. Avec la croix
   adaptée la dernière fois figure en dessous sous **La dernière fois** (à partir de la version 1.4.11 de l'app ; une version plus
   ancienne remet cette quantité dans le champ).
 - Sans réseau, l'app ne peut pas montrer la proposition. S'il termine alors, CleanOps calcule les heures et le tarif de
-  démarrage dès qu'il reçoit l'ordre de travail, sans adaptation. Jusque-là, la carte l'indique.
+  démarrage dès qu'il reçoit l'ordre de travail, sans adaptation. Jusque-là, la carte l'indique. À partir de la version 1.4.23, un chrono qui
+  tourne encore compte jusqu'au moment où il a terminé, et non jusqu'au retour du réseau.
+- S'il a adapté les heures lui-même auparavant et qu'il n'y a pas de réseau, l'app demande à partir de la version 1.4.23 ce qu'il faut faire :
+  **Laisser ainsi** ou **Recalculer**. Recalculer convient si du temps s'est ajouté depuis.
+- Si quelqu'un a sur cet ordre un enregistrement de plus de 16 heures, c'est indiqué en orange en haut à partir de la version 1.4.23. C'est
+  presque toujours un chrono oublié : corrigez d'abord ce temps.
 - Si la fiche d'entreprise n'a pas de tarif pour les heures ni de tarif de démarrage, cet écran ne vient pas.
 
 ## Le paiement sur place
@@ -206,6 +222,12 @@ travail un mode de paiement comme espèces ou Payconiq, et le volet apparaît. S
 
 Si l'ordre de travail porte du matériel, des heures ou un tarif de démarrage ajoutés dans l'app, le montant est déjà rempli
 avec le total TVAC. Si une ligne s'ajoute, le montant suit. Si le collaborateur tape lui-même un autre montant, celui-ci reste.
+
+À partir de la version 1.4.23, le montant suit aussi les heures qu'il ne confirme qu'à la fin. Avec **Terminer sans signature**, l'app montre
+ensuite le **Total avec les heures** et le montant transmis. Si ce n'est pas correct, il appuie sur **Annuler** et l'adapte.
+
+Si un collègue a rempli le paiement entre-temps, l'app ne l'écrase plus. Elle dit ce qui figure maintenant et ce qu'il avait lui-même, et
+demande de vérifier ce qui est correct.
 
 ![Le paiement sur place avec un montant de 98,50 et le mode de paiement Payconiq, le bouton Enregistrer le paiement, et en dessous Faire signer le client et Terminer sans signature](../images/app-betaling-fr.png "Paiement sur place"){ width="560" }
 
@@ -244,6 +266,8 @@ communication y sont déjà ; sous le code, ils figurent aussi en toutes lettres
 - Le montant est le total de l'ordre **TVA comprise**, tel que le bureau l'a saisi. Le champ **Montant (TVAC)** ne joue ici aucun rôle.
 - Il n'y a pas de bouton « payé » : le bureau voit sur le compte si le paiement est arrivé. Le collaborateur n'a rien à indiquer.
 - Le bouton reste aussi après avoir terminé l'ordre, car le client paie souvent à la fin.
+- Si des heures ou du matériel attendent encore l'envoi, l'app n'affiche le code QR qu'une fois ceux-ci envoyés (à partir de la version
+  1.4.23). Le collaborateur confirme d'abord les heures, puis vient le code QR : le montant est ainsi correct.
 - Le code QR demande du réseau : CleanOps retient quel code le client a vu, pour que la facture reçoive la même communication.
 
 S'il manque quelque chose, l'application le dit : par exemple *Il n'y a pas encore de montant à payer*, ou que le nom ou l'IBAN
