@@ -26,6 +26,16 @@ hetzelfde icoon. Wijs een icoon aan om de naam te zien.
 
 U ziet enkel de snelkoppelingen naar schermen die u mag openen. Op een telefoon staan ze er niet; gebruik daar het menu.
 
+## Een melding dat er iets misging
+
+Hapert de verbinding even, dan blijft uw scherm staan met wat u intypte, en verschijnt rechtsonder een melding. Ze blijft staan
+tot u ze sluit.
+
+| Wat de melding zegt | Wat u doet |
+|---|---|
+| De gegevens konden niet geladen worden. | De lijst hoort misschien nog bij uw vorige keuze. Kies opnieuw, bijvoorbeeld de week of de filter. |
+| Deze actie is misschien niet gelukt. | Kijk eerst na of het al gebeurd is, en probeer dan pas opnieuw. |
+
 ## Hulp in de app zelf
 
 Rechtsboven in CleanOps staat een **?**-knop. Die opent een lade met uitleg bij het scherm waar u op dat
